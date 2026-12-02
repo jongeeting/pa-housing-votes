@@ -1,0 +1,46 @@
+memo_id,chamber,lane,theme,prior_bills,bipartisan,note
+49748,senate,supply,missing_middle,HB 2185; HB 2045; SB 1126,no,Starter Home Zoning: duplexes to fourplexes by right scaled to local density (Saval Kearney)
+49710,senate,supply,adu,SB 1346; HB 2186; Senate Memo 48019,yes,ADU Reform by right on single-family lots; Rothman (R) again; HB 2186 passed House 139-62
+49697,senate,supply,occupancy,SB 1263; HB 2109,no,Golden Girls Law: ends limits on unrelated roommates; HB 2109 passed House 123-78
+49503,senate,supply,single_stair;study,SR 348; HB 1988; Senate Memo 47956,no,Single-Exit Stairwells study resolution (Street Saval A. Williams Boscola)
+49765,house,supply,process,HB 375,no,Subdivision signage rule (Ciresi): adds a notice step to every subdivision or land development
+49611,senate,stability,eviction_records,SB 549; HB 1095,yes,Fair Records for Renters (Saval Bartolotta (R) Costa Schwank)
+49712,house,stability,eviction_records,,no,Sealing eviction records (Smith-Wade-El Fiedler Krajewski J. Harris); House companion to 49611
+49462,senate,stability,manufactured_housing,SB 745; SB 746,no,Manufactured Homeowner Equity Preservation Package (Schwank)
+49451,house,stability,manufactured_housing,,no,Protecting Residents of Manufactured Home Communities (Hanbidge and 3); House passed it 144-59 last session; Senate did not concur
+49589,senate,stability,fair_housing,,no,Fair Chance Housing: arrest/conviction records under the PHRA (Saval)
+49591,house,stability,fair_housing,,no,Source-of-income housing discrimination (Smith-Wade-El)
+49693,senate,stability,credit_reporting,,no,Rent and utility credit reporting (Saval Pisciottano)
+49691,house,stability,tenant_protection,,no,Protecting tenants in cases of violence (Borowski)
+49594,house,stability,homelessness,,no,Ending the criminalization of homelessness (Smith-Wade-El)
+49595,house,stability,homelessness;study,,no,Cost study of criminalizing homelessness (Smith-Wade-El)
+49915,senate,stability,homelessness,,no,Shelter First Act: indoor shelter required before enforcing camping bans (Saval and 4)
+49858,house,stability,consumer_protection,,yes,Home equity sharing agreements (Bloam Venkat Powell Twardzik (R))
+49745,house,subsidy,funding,,yes,PA Home Preservation Program: $50M home repair (Powell Markosek Twardzik (R))
+49850,house,subsidy,homeownership,,yes,First-Time Homebuyer Tax Credit (Davidson Kutz (R))
+49880,senate,subsidy,homeownership,,yes,First-Time Homebuyers Savings Accounts (N. Miller Picozzi (R))
+49927,house,subsidy,funding,HB 614,yes,SHARE shared-housing program (Khan Major (R) Carroll Powell)
+49428,house,subsidy,land_disposition,,no,State land to counties for affordable housing (Conklin)
+49426,house,subsidy,land_disposition,,yes,Procedure for sale of prison land (Conklin Kephart (R))
+49739,house,subsidy,tod,,no,Redevelopment authority flexibility in TRIDs (Powell)
+49754,house,subsidy,funding,,no,More eligible projects in tax increment financing districts (Powell)
+49555,senate,subsidy,funding,SB 214; HB 273,no,Municipal codes enforcement grant program (N. Miller)
+49627,senate,subsidy,governance,SB 87,no,Housing authority commissioner training (N. Miller)
+49430,house,subsidy,investor_tax,HB 2391,no,Real estate investor cost changes (Conklin); HB 2391 passed House last session
+49737,senate,subsidy,property_tax,SB 94,no,PTRR retiree income loophole (Phillips-Hill (R))
+49543,senate,subsidy,property_tax,,no,LOOP expansion (Boscola N. Miller)
+49508,senate,subsidy,property_tax,,no,Homestead deduction for state income tax (Boscola)
+49516,senate,subsidy,property_tax,,no,Senior citizens property tax freeze (Boscola)
+49519,senate,subsidy,property_tax,,no,Homestead and farmstead property tax elimination (Boscola)
+49716,senate,subsidy,property_tax,,no,Table game revenue for property tax relief (Boscola)
+49629,senate,subsidy,property_tax,,no,Constitutional amendment to eliminate school property taxes (Gebhard (R))
+49666,senate,subsidy,property_tax,,no,Disabled veterans real estate tax exemption expansion (N. Miller)
+49761,house,subsidy,property_tax,HB 2116,no,Expanding PTRR (Ciresi)
+49790,house,subsidy,property_tax,,no,PTRR widow and widower age limit (Rader (R))
+49800,house,subsidy,property_tax,,no,PTRR filing deadline extension (Rader (R))
+49424,house,subsidy,property_tax;study,,no,Study on exempting seniors from property taxes (Conklin)
+49896,house,subsidy,property_tax,,no,Property tax relief for families of fallen first responders (Ciresi O'Mara)
+49908,house,subsidy,property_tax,HB 310,no,School property tax elimination amendment (Stambaugh (R))
+49946,house,subsidy,property_tax,,no,Mental illness in disabled veteran property tax exemption (Kazeem)
+50014,house,supply,building_code;against,HB 2010,no,"Requires fire sprinklers in new single- and two-family homes, repealing the 2010 exemption; raises the cost of new homes (Scott)"
+50012,house,subsidy,property_tax,HB 2153,no,"Data Center Homestead Exclusion: new data-center property tax goes to homestead relief (Olsommer, R)"

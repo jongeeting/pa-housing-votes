@@ -1,0 +1,608 @@
+memo_id,chamber,area_id,score,title,sponsors,parties,basis
+49407,house,safety_justice,1,Helping First Responders Protect Our Children,1,D,rules
+49408,house,transport,3,K-9 Heat-detection Devices in Emergency Vehicles,1,D,rules
+49409,senate,labor,3,Responsible Increase to Minimum Wage,1,R,rules
+49410,house,business_econ,1,Protecting Communities and Property from Arsonists,1,D,rules
+49411,senate,transport,3,Vehicle Emissions Reform,1,R,rules
+49412,house,govt_ethics,2,Permitting County Humane Officers,1,D,rules
+49413,senate,business_econ,1,Data Center Transparency,1,R,rules
+49414,house,safety_justice,1,"Save Lives, Track the Whereabouts of Domestic Abusers",1,D,rules
+49415,house,safety_justice,1,Playoff Reform for the PIAA,1,D,rules
+49416,house,education,3,Separate PIAA Playoffs for Public Schools and Private and Charter Schools,1,D,rules
+49417,house,business_econ,1,Well Operation Response Team Act,1,D,rules
+49418,house,env_energy,3,Environmental Protection through Community Awareness,1,D,rules
+49419,senate,business_econ,3,Establishing a Cannabis Control Board,1,R,rules
+49420,house,business_econ,1,Allowing Wineries to Offer Small Games of Chance,1,D,rules
+49421,house,business_econ,3,Establishing Consumer Protections for Automatic Contract Renewals,1,D,rules
+49422,house,govt_ethics,1,Providing Baby Diaper Changing Stations in Restrooms,1,D,rules
+49423,house,safety_justice,1,Parole Consideration for Second Degree Murder,1,D,rules
+49424,house,tax_budget,3,Study on Exempting Seniors from Property Taxes,1,D,hand: PA Housing Votes list
+49425,house,transport,3,Protecting Students Riding in School Vehicles,1,D,rules
+49426,house,housing_land,2,Establishing Procedure for Sale of Prison Land,2,DR,hand: PA Housing Votes list
+49427,house,tax_budget,1,Updating Disposition of Estates Without Probate,1,D,rules
+49428,house,housing_land,3,Providing Land to Counties for Affordable Housing,1,D,hand: PA Housing Votes list
+49429,house,business_econ,3,Stablecoin Licensing,1,D,rules
+49430,house,housing_land,3,Housing Affordability Initiative Lower Investment Costs for Real Estate Investors,1,D,hand: PA Housing Votes list
+49431,house,business_econ,1,The Credit Union Modernization Act,1,D,rules
+49432,house,transport,3,Recreational Vehicle Law Updates,1,D,rules
+49433,senate,govt_ethics,3,Continuing the Push for Government Transparency,3,R,rules
+49434,senate,labor,3,Aligning PA Wage & Hour Law with Federal Law,1,R,rules
+49435,senate,education,3,School Meals for All: No child should experience hunger in school,2,D,rules
+49436,senate,safety_justice,1,Extreme Risk Protection Order,1,D,rules
+49437,senate,business_econ,3,Prohibits the Gaming Industry from Marketing Individuals on Self-Exclusion Lists,1,D,rules
+49438,senate,business_econ,3,Prohibiting the Use of Credit Cards for iGaming,1,D,rules
+49439,senate,tax_budget,1,EMS Transport & Reimbursement to Alternative Locations,1,R,rules
+49440,senate,business_econ,1,Upgrading Pennsylvania Money Match: Automatic Return of Unclaimed Property,1,R,rules
+49441,senate,govt_ethics,3,Combatting Cybersecurity Risks and Artificial Intelligence Right-to-Know Requests,1,R,rules
+49442,senate,other,0,Banning Nudification Applications in Pennsylvania,1,R,rules
+49443,senate,business_econ,3,Kratom Consumer Protection - Controlled Substance Act,1,R,rules
+49444,senate,safety_justice,1,Modernizing Pennsylvania’s Invasion of Privacy Law for AI-Generated Images,1,R,rules
+49445,senate,safety_justice,1,Requiring Social Media Platforms to Remove Unauthorized Intimate Images,1,R,rules
+49446,senate,tax_budget,3,Realty Transfer Tax Credit for First Responders’ Surviving Families,1,R,rules
+49447,senate,education,1,Cyber Charter Residency Verification,1,R,rules
+49448,senate,safety_justice,1,Felony Murder,2,R,rules
+49449,senate,safety_justice,1,Child Sexual Abuse Statute of Limitations,1,R,rules
+49450,house,safety_justice,3,Background Checks for Firearms,1,D,rules
+49451,house,housing_land,1,Protecting Residents of Manufactured Home Communities,4,D,hand: PA Housing Votes list
+49452,house,transport,3,Petition EPA to Remove Lycoming County from Vehicle Emissions Inspection and Maintenance Program,1,R,rules
+49453,house,transport,2,Automated Speed Enforcement - Calibration of timing devices,1,R,rules
+49454,house,tax_budget,3,Elimination of Pennsylvania Inheritance Tax,1,R,rules
+49455,house,tax_budget,3,Creating a Floor for the Pennsylvania Inheritance Tax,1,R,rules
+49456,house,education,3,Reducing Education Requirement for Substitute Teachers From 4-Year to 2-Year Degree,1,R,rules
+49457,house,tax_budget,1,State Improper Payment Act,1,R,rules
+49458,house,safety_justice,3,Resolution to Study Court Transcript Accuracy using AI,1,R,rules
+49459,house,safety_justice,3,Court of Common Pleas - Selection of President Judges,1,R,rules
+49460,house,labor,3,Excluding Retirement Savings Accounts from the MAWD Resource Limit,1,R,rules
+49461,house,safety_justice,3,Permit Local Police Departments to Use RADAR/LIDAR Devices for Speed Enforcement,1,R,rules
+49462,senate,housing_land,3,Manufactured Homeowner Equity Preservation Package,1,D,hand: PA Housing Votes list
+49463,senate,business_econ,3,Establishing Dedicated Licensing for Kinship Caregivers in Pennsylvania,1,D,rules
+49464,house,tax_budget,3,Compensation Suspension During Budget Impasse,1,R,rules
+49465,senate,education,1,Advancing Food Allergy Safety in Pennsylvania Restaurants,1,D,rules
+49466,senate,env_energy,2,Instituting the NTSB Recommendations Made Following the R.M. Palmer Co. Natural Gas Explosion,2,D,rules
+49467,house,health_human,1,Requiring Age Verification To Pornographic Websites To Prevent Children From Gaining Access,2,DR,rules
+49468,senate,env_energy,3,Establishing a Binding Ratepayer Referendum Approval for Municipal Water/Wastewater Sales,1,D,rules
+49469,house,education,1,Mandatory Shop Class,1,R,rules
+49470,house,business_econ,1,Change Swearing-in Day to December 1,1,R,rules
+49471,house,transport,1,Hunting for a Solution – Suburban Deer Populations,1,R,rules
+49472,house,tax_budget,3,Preventing Medical Debt – Accessibility of Hospital-Based Financial Assistance Programs,9,DR,rules
+49473,house,education,3,Pennsylvania Dual Credit Higher Education Directory,1,R,rules
+49474,house,education,1,Dual Credit Access and Awareness,1,R,rules
+49475,house,env_energy,3,Advancing Geothermal Energy Development,3,D,rules
+49476,house,education,1,Transparency in Branch and Campus Closure Determinations.,1,R,rules
+49477,house,health_human,3,Regulation of the Use of Artificial Intelligence in Healthcare,6,DR,rules
+49478,house,health_human,1,Food Allergy Safety,2,DR,rules
+49479,house,safety_justice,1,Expanding Tuition Assistance for Children of Military Servicemembers,3,DR,rules
+49480,house,business_econ,1,Dual Recognition for Physician Assistants,2,DR,rules
+49481,house,other,0,Authorizing Pennsylvania to Join the Audiology & Speech-Language Pathology Interstate Compact,2,DR,rules
+49482,house,env_energy,3,Homeowner Association Solar Access,1,D,hand
+49483,house,env_energy,3,Removing Obstacles to Small-Scale Energy Production,3,D,rules
+49484,house,business_econ,1,Protecting Vaccine Access in Pennsylvania,3,D,rules
+49485,house,health_human,3,Protecting Insurance Coverage of Preventive Medical Care,3,D,rules
+49486,house,safety_justice,3,Allowing All Second Class Townships to Increase Funding for Fire and Emergency Services,2,D,rules
+49487,house,env_energy,1,The Native Habitats at Commonwealth Facilities Act,1,D,rules
+49488,house,business_econ,1,Eliminating State Subsidies for Union Busting,1,D,rules
+49489,house,env_energy,1,Protect Our Native Species,1,D,hand
+49490,house,env_energy,3,Encouraging the Adoption of Thermal Energy Networks (TENs),1,D,rules
+49491,house,business_econ,3,Reciprocal Agreements Regarding Hunting and Fishing Licenses for Military Personnel and Disabled Veterans,1,D,rules
+49492,house,env_energy,3,Strengthening Pennsylvania's Energy Markets,1,D,rules
+49493,house,env_energy,3,Restricting Data Centers from Obtaining Public Utility Status,5,D,rules
+49494,house,safety_justice,3,Data Center Emergency Preparedness,1,D,rules
+49495,house,safety_justice,1,Extending Civil Statute of Limitations for Childhood Sexual Assault Survivors,4,D,rules
+49496,house,tax_budget,1,Data Centers Decommissioning,1,D,rules
+49497,house,tax_budget,1,H2A Visa Holder UC Exemption,1,D,rules
+49498,house,business_econ,3,Click to Cancel and Consumer Protections for Recurring Subscriptions,1,D,rules
+49499,house,safety_justice,1,Mandated Reporting of Suspected Animal Cruelty,1,D,rules
+49500,house,env_energy,3,Eliminating Unneeded Energy Transmission Costs,2,D,rules
+49501,senate,labor,3,Prohibiting Employment Discrimination Based on Unemployment Status,1,D,rules
+49502,senate,business_econ,1,Office of New Pennsylvanians,1,D,rules
+49503,senate,housing_land,1,Single-Exit Stairwells,4,D,hand: PA Housing Votes list
+49504,senate,transport,3,Traffic Safety and Congestion Reduction Study of State-controlled Roads in Philadelphia,1,D,rules
+49505,senate,safety_justice,3,"Renaming the Pennsylvania Judicial Center as the Chief Justice Robert N. C. Nix, Jr. Judicial Center",1,D,rules
+49506,senate,ceremonial,3,Dr. Constance E. Clayton Way,3,D,rules
+49507,senate,other,0,Protecting Our Sacred Spaces,4,DR,rules
+49508,senate,tax_budget,3,Homestead Property Tax Deduction for State Income Taxes,1,D,hand: PA Housing Votes list
+49509,senate,education,3,School Corridor Funding,1,D,rules
+49510,senate,govt_ethics,1,Legal Representation in Forfeiture Proceedings,1,D,rules
+49511,senate,tax_budget,3,Job Creating Tax Credits,1,D,rules
+49512,senate,education,1,Black Studies in K-12 Curriculum,1,D,rules
+49513,senate,transport,3,10 Year Statute of Limitations of Parking Violations in Cities of the First Class,1,D,rules
+49514,senate,health_human,1,Tyler’s Law,1,R,rules
+49515,senate,education,3,Defunding Antisemitism on Pa. University Campuses,1,R,rules
+49516,senate,tax_budget,3,Senior Citizens Property Tax Freeze,1,D,hand: PA Housing Votes list
+49517,house,health_human,3,Medical Assistance Accountability Act,2,D,rules
+49518,senate,education,3,Holocaust Education Bill,1,R,rules
+49519,senate,tax_budget,3,Homestead and Farmstead Property Tax Elimination,1,D,hand: PA Housing Votes list
+49520,senate,education,3,Improving Curriculum Transparency in K-12 Schools,1,R,rules
+49521,senate,govt_ethics,3,Flexibility for Local Government Advertising and Notice Requirements,1,R,rules
+49522,senate,govt_ethics,3,Procedure for Counting In-Person Provisional Ballots When Mail-In Ballots are Rejected Due to Defect,1,D,rules
+49523,senate,parks_arts,3,"Funding Philadelphia’s Arts, Culture, and Community Assets",1,D,rules
+49524,senate,labor,1,Two-Gender Protection,1,R,rules
+49525,senate,safety_justice,1,Right To Bear Arms Act,1,R,rules
+49526,house,labor,3,Investigations of Correctional Officers and Forensic Employees,1,D,rules
+49527,house,health_human,3,Protecting Pennsylvania Health Services and Facilities,12,D,rules
+49528,senate,labor,3,Employee Time Off to Vote,1,D,rules
+49529,senate,safety_justice,1,Alice's Law: Establishment of a Statewide Elder Abuse Registry,1,R,rules
+49530,senate,business_econ,1,Protecting the Rights of Concealed Carry Permit Holders Traveling Across State Lines,1,R,rules
+49531,senate,business_econ,3,Insurance Coverage for Infertility Treatments,1,D,rules
+49532,house,health_human,1,Patient Test Results,1,D,rules
+49533,senate,other,0,Pennsylvania Daylight Protection Act - Adopting Atlantic Standard Time,1,D,rules
+49534,senate,tax_budget,3,Tax Return Relief for Senior Citizens,1,R,rules
+49535,house,safety_justice,3,Moms' Court,1,D,rules
+49536,senate,business_econ,1,Protecting LGBTQ+ Individuals from Discrimination in the Credit Service Industry,1,D,hand
+49537,senate,business_econ,3,Resident Tax Credit for Small Businesses,1,R,rules
+49538,senate,transport,3,Public Transit Funding for Growing Counties,2,D,rules
+49539,house,business_econ,1,Funding Public Transportation in All 67 Counties,1,D,rules
+49540,senate,govt_ethics,3,Open Primaries for Independent & Unaffiliated Voters,3,DR,rules
+49541,house,health_human,3,Protecting Our Hospital Security Employees,2,D,rules
+49542,senate,safety_justice,3,Checking-In of Firearms in Municipal Buildings,1,D,rules
+49543,senate,tax_budget,3,Expanding the Longtime Owner Occupant Program (LOOP) to Provide Property Tax Relief to More Pennsylvanians,2,D,hand: PA Housing Votes list
+49544,house,safety_justice,1,Protecting Pennsylvanians’ Rights Against Unlawful Searches and Seizures,1,D,rules
+49545,house,env_energy,3,Reducing Barriers to Plug-in Solar,2,D,rules
+49546,senate,tax_budget,3,Establishing a Back-to-School Sales Tax Holiday,1,D,rules
+49547,house,env_energy,3,Electric Distribution System Capacity Maps,2,D,rules
+49548,house,tax_budget,3,Severance Tax on Natural Gas Production,3,D,rules
+49549,senate,business_econ,3,Legislation to Permit the Purchase of Wine and Liquor on Credit for Licensees,1,D,rules
+49550,senate,education,3,Requiring the Pennsylvania School Board Association be Subject to the Right-to-Know Law,1,R,rules
+49551,senate,labor,3,Modernizing the Poll Worker Selection Process,1,D,rules
+49552,senate,tax_budget,3,A Two-Year Budget,1,D,rules
+49553,house,health_human,3,Law Enforcement – Opioid Overdose Reversal Agents,1,D,rules
+49554,senate,business_econ,1,Partnering Limited Wineries and BYOBs,1,D,rules
+49555,senate,housing_land,1,Municipal Codes Enforcement Program,1,D,hand: PA Housing Votes list
+49556,house,ceremonial,3,"Resolution Designating January 17–23, 2027, as “Vulvar Cancer Awareness Week” in Pennsylvania",1,D,rules
+49557,senate,other,0,Allowing Food Service at Funeral Homes,1,D,rules
+49558,house,tax_budget,3,Re-Aligning the Child and Dependent Care Enhancement Tax Credit with Federal Changes,2,D,rules
+49559,house,ceremonial,3,Eating Disorders Awareness Week,1,R,rules
+49560,senate,health_human,3,PA Universal Healthcare Act,1,D,rules
+49561,senate,other,0,Increased Penalties for Abuse and Neglect of Care Dependent People,1,R,rules
+49562,house,business_econ,2,"Kratom Standards, Labeling, and Consumer Protection Act",4,D,rules
+49563,house,business_econ,3,Protecting Consumer Information and Privacy,1,D,rules
+49564,house,business_econ,1,Saving Our 911 EMS Providers,4,DR,rules
+49565,house,health_human,1,Survey to Assess Maternal and Infant Outcome Measures (PRAMS),1,D,rules
+49566,senate,transport,3,Modernizing Proof of Vehicle Registration,1,D,rules
+49567,senate,labor,3,Employment History Review for Individuals Seeking Positions Involving Direct Care with Older Adults,1,R,rules
+49568,house,safety_justice,3,Protecting Our State Funding for Pennsylvania Police Departments from Federal Immigration Use,1,D,rules
+49569,house,env_energy,1,Pennsylvania State Animal Response Team (PASART) Funding,1,D,rules
+49570,senate,env_energy,3,Establishing the Low-Income Household Water Assistance Program (LIHWAP),1,D,rules
+49571,house,other,0,AI Spam Phone Calls,2,D,rules
+49572,senate,other,0,Improvements to the PA Unclaimed Property Process,1,R,rules
+49573,house,transport,3,Updating Pennsylvania’s Highway Transfer Turnback Program,1,D,rules
+49574,senate,govt_ethics,3,Special Elections,1,D,rules
+49575,house,business_econ,1,Modernizing the Second Stage Loan Program,1,D,rules
+49576,senate,business_econ,3,Grid-Scale Battery Storage Technology to Lower Consumer Costs,2,D,rules
+49577,house,education,3,Keeping Vape Shops Away from Schools,1,D,rules
+49578,senate,business_econ,1,Utilizing NIST Standards in Contracts for IT,1,R,rules
+49579,senate,tax_budget,1,Offering Reduced-Credit Bachelor's Degrees in Pennsylvania,1,R,rules
+49580,house,business_econ,1,Protecting Children with AI Chatbot Safety Regulations,1,D,rules
+49581,senate,education,3,Simplifying Civics Assessments for Pennsylvania Schools,1,R,rules
+49582,house,govt_ethics,3,Extending the Mail-In Ballot Deadline,2,D,rules
+49583,house,health_human,3,Prohibiting Artificial Intelligence (AI) for Student Mental Health Services,1,D,rules
+49584,house,safety_justice,1,Making it Easier to Access Act 101 Death Benefits for Survivors of Firefighters with Cancer,1,D,rules
+49585,senate,labor,3,Modernizing Workers’ Compensation Burial Benefits,2,D,rules
+49586,house,safety_justice,3,Allowing Binding Arbitration for All Police,1,D,rules
+49587,house,other,0,Reducing the Risks of Paraquat Exposure,2,D,rules
+49588,house,transport,3,Permitting Light Bars on Armed Probation Officer’s Vehicles in Allegheny County,1,D,rules
+49589,senate,housing_land,3,Fair Chance Housing,1,D,hand: PA Housing Votes list
+49590,house,safety_justice,1,Reproductive Freedom Act (Formerly HB26),1,D,rules
+49591,house,housing_land,3,Preventing Housing Discrimination,1,D,hand: PA Housing Votes list
+49592,house,business_econ,3,Modernizing PA Liquor Code to allow premixed cocktails on tap.,1,D,rules
+49593,house,govt_ethics,1,Addressing Catastrophic Risks from Frontier Artificial Intelligence Models,2,D,rules
+49594,house,housing_land,3,Ending the Criminalization of Homelessness,1,D,hand: PA Housing Votes list
+49595,house,housing_land,3,Criminalization of Homelessness Cost Study,1,D,hand: PA Housing Votes list
+49596,senate,safety_justice,1,Reproductive Freedom Act,2,D,rules
+49597,senate,education,1,Building & Construction Trades Pre-Apprenticeship Initiative,1,D,rules
+49598,house,labor,1,Equal Pay,2,D,rules
+49599,senate,education,3,Educators Not AI: Human students need human educators,1,D,rules
+49600,senate,tax_budget,3,Protecting Taxpayers and Healthcare Professionals from Medicaid Fraud,1,R,rules
+49601,senate,govt_ethics,3,Addressing AI Deepfakes in Elections,1,D,rules
+49602,house,education,3,Establishing Procedures to Protect Public School Students' Right to Read and Learn,1,D,rules
+49603,house,tax_budget,1,Ensuring Access to Loan Forgiveness for Adjunct Faculty,1,D,rules
+49604,senate,business_econ,1,Strengthening Wildlife Protections Against Animal Cruelty,1,D,rules
+49606,senate,education,3,Increasing Student Success with More School Counselor Support,1,D,rules
+49607,senate,tax_budget,3,Individual Tax Deduction for Tuition Support from Employers,1,D,rules
+49608,house,health_human,3,Creating Opioid Overdose Awareness Materials,2,DR,rules
+49609,house,health_human,1,Menopause and the Prevention of Osteoporosis Complications,3,D,rules
+49611,senate,housing_land,1,Fair Records for Renters,4,DR,hand: PA Housing Votes list
+49612,senate,education,3,Upholding Students’ Civil Rights in Education,1,D,rules
+49613,house,health_human,1,Universal Pre-K in PA,10,D,rules
+49614,senate,business_econ,1,Protecting Pennsylvanians from the Misuse of Automated Surveillance Systems,1,D,rules
+49615,house,health_human,3,Reducing Medicaid Costs for GLP-1 Medications for Obesity,1,D,rules
+49616,house,labor,3,Increase Penalties for Child Labor Act Violations (Former HB 118),1,D,rules
+49617,house,govt_ethics,3,Resolution directing the Joint State Government Commission to conduct a study on the utilization of the 340B Drug Pricing Program in this Commonwealth,1,R,rules
+49618,senate,labor,3,Unemployment Compensation Eligibility for Striking Workers,1,D,rules
+49619,senate,parks_arts,1,Ending Live Pigeon Shoots,2,D,rules
+49620,house,education,3,Giving School Administrators in Pittsburgh the Right to Collectively Bargain,1,D,rules
+49621,house,health_human,3,Medical Assistance Pending,1,D,rules
+49622,senate,safety_justice,1,Statewide Registry for Domestic Violence Predators (Robin's Law),1,D,rules
+49623,senate,education,3,Crisis Prevention Hotline on College IDs,1,D,rules
+49624,house,labor,1,Cancer Screenings for Firefighters,1,D,rules
+49625,house,env_energy,3,Extending Pennsylvania’s Lemon Law to Cover Farm Equipment,1,R,rules
+49626,house,business_econ,3,State Photo Identification Renewal Fee Exemption for Older Pennsylvanians Who Have Given Up Their Driver’s License for Medical Reasons,2,D,rules
+49627,senate,housing_land,3,Comprehensive Housing Commissioners Training,1,D,hand: PA Housing Votes list
+49628,senate,business_econ,1,Prohibiting Surveillance Pricing,1,D,rules
+49629,senate,tax_budget,3,Constitutional Amendment to Eliminate School Property Taxes,1,R,hand: PA Housing Votes list
+49630,senate,ceremonial,3,Marine Corps Day 2027,1,R,rules
+49631,senate,env_energy,3,Appliance Energy Efficiency Standards,1,D,rules
+49632,senate,safety_justice,3,Disabled Veteran Hunting Event Permits,1,R,rules
+49633,house,govt_ethics,2,Urging the Federal Government to Retore USAID Funding,10,D,rules
+49634,house,safety_justice,1,Home Improvement Fraud Protections for Vulnerable Persons (Former HB 1928),1,D,rules
+49635,senate,business_econ,1,Electronic Pull Tabs (E-Tabs),1,R,rules
+49636,house,business_econ,2,Saving Taxpayers Money with Insurance Coverage for Vaginal Estrogen during Menopause,3,D,rules
+49637,house,business_econ,1,Ensuring MMJ Products are Properly Tested,1,D,rules
+49638,house,business_econ,1,Annual Menopause Wellness Appointment,3,D,rules
+49639,senate,tax_budget,3,Commonwealth Fraud Prevention Act for Taxpayer Accountability,1,D,rules
+49640,senate,health_human,3,Primary Care Preceptorship Program for Community Health Centers,1,R,rules
+49641,house,business_econ,3,Ryan’s Law – Compassionate Access to Medical Cannabis Act,1,D,rules
+49642,house,labor,3,Expanding Workers’ Compensation for Permanent Disfigurement,2,D,rules
+49643,senate,business_econ,1,Buy American Grant Program,1,D,rules
+49644,house,business_econ,3,Encouraging Health Care Professionals to take CMEs on Menopause,3,D,rules
+49645,house,tax_budget,3,Student Debt Tax Relief,2,D,rules
+49646,house,transport,3,Local Option for Automated Speed Enforcement,3,D,rules
+49647,house,safety_justice,1,Protecting Children from AI Generated Nudification Applications,1,D,rules
+49648,house,business_econ,1,The Patient Trust Act,1,D,rules
+49649,house,tax_budget,3,First Responder Line of Duty Death Tax Credit,2,D,rules
+49650,senate,other,0,Requiring Disclosure of AI in Political Advertisements,1,D,rules
+49651,house,health_human,1,Adding Pumping Protections to the Freedom to Breastfeed Act,2,D,rules
+49652,house,transport,1,Preserving Access to Reproductive Efforts – Non-Traditional Act – the PARENT Act,4,D,rules
+49653,house,education,3,Executive Functioning Skills School Grant Program,1,D,rules
+49654,house,health_human,3,Repeal of Medical Loan Assistance Program Provisions,1,D,rules
+49655,house,safety_justice,3,Private Equity in Emergency Services Equipment,3,D,rules
+49656,house,health_human,3,Updating the Membership of the State Board of Pharmacy,2,DR,rules
+49657,house,health_human,2,Inflammatory Breast Cancer Education for Medical Providers – Marnie’s Law,4,D,rules
+49658,senate,transport,3,Local Use of RADAR for Road Safety,3,DR,rules
+49659,house,business_econ,1,Protect Our Games Act,1,D,rules
+49660,house,business_econ,1,Pennsylvania WARN Act,1,D,rules
+49661,house,transport,1,Mileage-Based User Fee Pilot Program For EVs and PHEVs,1,D,rules
+49662,house,env_energy,3,Local Control for Non-Agriculture Pesticide Spraying,1,D,rules
+49663,house,safety_justice,1,Establishing the Offense of Grooming of a Minor,1,R,rules
+49664,house,other,3,Honoring Donor Intent Act,2,D,hand
+49665,house,business_econ,3,Increasing Access to Driver's Licenses & ID Cards for Individuals Living with Disabilities,1,D,rules
+49666,senate,tax_budget,3,Expanding the Disabled Veterans’ Real Estate Tax Exemption Program,1,D,hand: PA Housing Votes list
+49667,house,tax_budget,1,The Better Bargaining for Better Drug Prices Act,2,D,rules
+49668,house,govt_ethics,1,Early Voting,1,D,rules
+49669,house,safety_justice,1,Extreme Risk Protection Orders,1,D,rules
+49670,house,health_human,3,Healthy Outdoor Public Spaces (Former HB 2812),1,D,rules
+49671,senate,safety_justice,1,Fire & EMS Grant Program Enhancements,1,R,rules
+49672,senate,tax_budget,3,HazMat Eligibility for Local Tax Credits,1,R,rules
+49673,senate,tax_budget,1,EMS Reimbursement: Treat No Transport,3,R,rules
+49674,senate,tax_budget,1,National Guard Loan Repayment Option,1,R,rules
+49675,house,env_energy,3,Saving Taxpayers Money by Limiting Excessive Profits for Utility Monopolies,2,D,rules
+49676,house,env_energy,3,Creating a User-Friendly Public Record of Utility Rate Increases,1,D,rules
+49677,house,other,0,Mandatory Testing for Toxic Metals in Baby Food,1,D,rules
+49678,house,labor,3,Protecting Workers from Captive Audience Meetings,11,D,rules
+49679,house,business_econ,3,Uniform Consumer Debt Default Judgements,1,D,rules
+49680,house,health_human,3,Incentivizing Pharmaceutical & Biomedical Innovation in PA,3,DR,rules
+49681,house,tax_budget,1,Children’s Literacy Program,2,D,rules
+49682,house,health_human,1,Promoting Recovery-Oriented Language,1,D,rules
+49683,house,education,3,Ensuring High-Quality Cyber Education Options for Students,1,D,rules
+49684,house,education,3,Prohibition of Artificial Intelligence-Led Charter Schools,1,D,rules
+49685,house,parks_arts,1,"Making Rosh Hashanah, Eid al-Fitr, Yom Kippur, and Eid al-Adha Official Holidays of the Commonwealth of Pennsylvania",10,D,rules
+49686,house,tax_budget,3,Educator Classroom Supplies Tax Credit,2,D,rules
+49687,house,health_human,1,Pennsylvania Support Through Loss Act,2,D,rules
+49688,house,labor,3,Traveling Sales Crew Worker Misclassification Act,1,D,rules
+49689,house,transport,3,Increasing the Time to Appeal an EZPass Toll Violation for Rental,1,D,hand
+49690,house,business_econ,2,Insurance Coverage for Menopause,3,D,rules
+49691,house,housing_land,3,Protecting Tenants in Cases of Violence,1,D,hand: PA Housing Votes list
+49692,house,env_energy,1,Prohibiting BPA in Baby Bottles,1,D,rules
+49693,senate,housing_land,3,Rent and Utility Credit Reporting,2,D,hand: PA Housing Votes list
+49694,house,education,2,Menopause Education,3,D,rules
+49695,house,env_energy,3,Limiting Light Pollution,1,D,rules
+49696,house,health_human,3,Prohibiting Unilateral Changes to Contracts Between Health Insurers and Healthcare Providers,1,D,rules
+49697,senate,housing_land,1,The Golden Girls Law,1,D,hand: PA Housing Votes list
+49698,house,business_econ,3,Safeguarding Health Care Protections from Insurance Coverage Limits,1,D,rules
+49699,house,safety_justice,3,Prohibiting Firearm Purchases for Terrorists and Suspected Terrorists,1,D,rules
+49700,house,env_energy,3,Driving Tractors to Agricultural Related Educational Events,4,D,rules
+49701,house,health_human,3,Child Care Subsidies for Child Care Workers,2,D,rules
+49702,house,health_human,3,Updating Pennsylvania’s Health Care Decisions Law,1,D,rules
+49703,house,health_human,3,Universal Child Care Task Force,1,D,rules
+49704,house,health_human,3,Supporting the Education of our Health Care Workforce,7,D,rules
+49705,house,other,0,Expired Naloxone,1,D,rules
+49706,house,tax_budget,3,Commuter and Commerce Tolls Tax Credits,1,D,rules
+49707,house,safety_justice,3,Anti-Hate Crimes Package,2,D,rules
+49708,house,business_econ,1,Consolidating PA’s Utilization Management Laws,2,DR,rules
+49709,house,business_econ,3,Expanding Unemployment Compensation for Education Support Professionals,1,D,rules
+49710,senate,housing_land,3,Accessory Dwelling Unit Reform,3,DR,hand: PA Housing Votes list
+49711,house,safety_justice,3,Allowing all First Class Townships to Increase Funding for Fire and Emergency Medical Services,2,D,rules
+49712,house,housing_land,3,Fair Housing Access: Sealing Eviction Records to Protect Tenants & Communities,4,D,hand: PA Housing Votes list
+49713,house,safety_justice,3,Civil Liability for Failure to Report Lost and Stolen Firearms,1,D,rules
+49714,senate,other,0,Combatting Ransomware Attacks on Commonwealth Agencies,1,R,rules
+49715,house,other,0,REINS Act-Amends the Regulatory Review Act,1,R,rules
+49716,senate,tax_budget,3,Table Game Tax Revenue for Property Tax Relief,1,D,hand: PA Housing Votes list
+49717,house,business_econ,3,Insurance Denial of Medically Necessary Care Should Have Consequences,4,D,rules
+49718,senate,govt_ethics,3,Election Day Registration,1,D,rules
+49719,senate,govt_ethics,3,Voter Registration Eligibility Notification for Younger Pennsylvanians,1,D,rules
+49720,house,health_human,3,Prescription Privileges for Psychologists,1,D,rules
+49721,senate,govt_ethics,3,Constitutional Amendment for Citizen Ballot Initiatives & Referendums,1,D,rules
+49722,senate,ceremonial,3,Resolution - Designating January 2027 as National Blood Donor Month in Pennsylvania,1,D,rules
+49723,house,business_econ,1,Cruelty to Animals: Ending Live Pigeon Shoots,1,D,rules
+49724,senate,transport,1,Resolution - Calling on Congress to Establish a National Infrastructure Bank,1,D,rules
+49725,senate,govt_ethics,3,Anti-discrimination Constitutional Amendment,1,D,rules
+49726,house,education,3,Adrenaline Insufficiency Medication In Schools,1,D,rules
+49727,house,tax_budget,3,Preventing Municipal Fiscal Distress,1,D,rules
+49728,house,other,0,Lowering the Jury Duty Exemption Age to 70 (Former HB 2777),1,D,rules
+49729,house,safety_justice,3,Ensuring Air Travel Safety: The TSA Firearm Compliance Act,1,D,rules
+49730,house,labor,3,Protect Workers from Training Repayment Agreement Provisions (TRAPs),7,D,rules
+49731,house,govt_ethics,2,Empowering Local Governments to Protect Their Residents,1,D,rules
+49732,senate,education,3,The Student Data Privacy and Protection Act,1,R,rules
+49733,house,business_econ,1,Preventing Abuse of Older Pennsylvanians (Former HB588),8,DR,rules
+49734,senate,env_energy,1,Regulatory Compliance Officer,1,R,rules
+49735,senate,safety_justice,1,Combating SNAP Skimming & Electronic Benefit Theft,1,D,rules
+49736,house,education,1,CTE Curriculum Modernization Grant Program,1,D,rules
+49737,senate,tax_budget,3,Removing a Loophole Hurting Retirees from Qualifying for a Property Tax Rent Rebate,1,R,hand: PA Housing Votes list
+49738,house,govt_ethics,3,Allowing Local Governments to use Public-Private Partnerships (P3s) for Transportation Projects,1,D,rules
+49739,house,housing_land,1,Flexibility for Redevelopment Authorities in TRIDs,1,D,hand: PA Housing Votes list
+49740,house,business_econ,3,Coverage for Abortions through Pennsylvania’s Health Insurance Exchange (Pennie),1,D,rules
+49741,house,business_econ,3,Flood Insurance Disclosure,1,D,rules
+49742,senate,tax_budget,1,Local Hire Requirements,1,R,rules
+49743,senate,other,0,REINS Act,1,R,rules
+49744,house,health_human,3,Removing Barriers to Health Care Coverage in School Settings,1,D,rules
+49745,house,housing_land,1,PA Home Preservation Program,3,DR,hand: PA Housing Votes list
+49747,house,safety_justice,1,Freedom of Access to Clinic Entrances Act,1,D,rules
+49748,senate,housing_land,3,Starter Home Zoning,2,D,hand: PA Housing Votes list
+49749,house,tax_budget,3,Corporate Net Income Tax Reduction (CNIT),1,R,rules
+49750,house,labor,3,Raise the Minimum Wage,2,D,rules
+49751,house,business_econ,3,Medical Debt Consumer Protection Act,2,D,rules
+49752,house,business_econ,3,Advisory Opinions from Licensing Boards (Former HB1290),1,R,rules
+49753,house,labor,3,"Designating April 18, 2027, as ""Lineworker's Appreciation Day"" in Pennsylvania",1,R,rules
+49754,house,housing_land,3,Expanding Eligible Projects for Tax Increment Financing Districts,1,D,hand: PA Housing Votes list
+49756,house,business_econ,1,Prohibiting Remote Stalking,1,D,rules
+49757,house,safety_justice,1,Preventing Gift Card Scams,1,D,rules
+49758,house,business_econ,3,Preventing Government Mandates from Increasing Health Insurance Premiums,1,R,rules
+49759,house,labor,1,Impact of AI on our Workforce (Former HR653),1,D,rules
+49760,house,health_human,3,Protecting Behavioral Health Facility Workers,1,R,rules
+49761,house,tax_budget,3,Expanding Property Tax and Rent Relief in Pennsylvania,1,D,hand: PA Housing Votes list
+49762,senate,safety_justice,3,Anti-Hate Crimes Package,1,D,rules
+49763,house,health_human,3,Pharmacy Prescription Transfer,1,D,rules
+49764,senate,other,0,Cancer Screenings for Firefighters,2,DR,rules
+49765,house,housing_land,1,Signage Requirements for Subdivision and Land Development,1,D,hand: PA Housing Votes list
+49766,house,safety_justice,1,Increasing Civil Jurisdictional Limit for Magisterial District Judges,2,R,rules
+49767,house,business_econ,3,Coverage for Abortion in Commonwealth Insurance Policies (State Employee Policies),1,D,rules
+49768,house,govt_ethics,1,"Ending Automatic Pay Raises for Legislators, Judges, and Executive Officials",1,R,rules
+49769,house,env_energy,3,Residential Electric Car Charging Stations (Former HB2463),1,D,rules
+49770,house,business_econ,3,Modernization of the Professional Nursing Law (Former HB 739),3,DR,rules
+49771,house,safety_justice,1,Revisions to the Child Protective Services Law,3,D,rules
+49772,senate,tax_budget,3,Realty Transfer Tax Credit for First Responders' Surviving Families,2,R,rules
+49773,senate,health_human,1,Protecting Children from Harmful AI Chat Interactions,2,DR,rules
+49774,senate,transport,3,Bernard Gribbins Law - Protecting Transit Operators,1,R,rules
+49775,senate,education,3,Mandate Waivers for Public Schools,1,R,rules
+49776,house,env_energy,3,Energy Bank of Pennsylvania,4,D,rules
+49777,house,health_human,1,Raising PACENET Income Limits (Former HB 654),1,D,rules
+49778,house,tax_budget,2,Advanced Clean Manufacturing Tax Credit,3,D,rules
+49779,house,education,3,Adding administrative space to the aggregate building standard in schools (Former HB2250),1,D,rules
+49780,senate,safety_justice,1,Paramedic-EMT Cost-Of-Living Adjustments,1,R,rules
+49781,house,business_econ,3,Local Business Forgivable Loan Program (Former HB 2813),1,D,rules
+49782,house,business_econ,1,Made in PA: Growing and Supporting Manufacturing Jobs,1,D,rules
+49783,house,tax_budget,1,Expanding the Voting Rights of United States Citizens Born Abroad (Former HB2074),1,D,rules
+49784,house,health_human,1,Discrimination Based on Marital Status and Family Caregiver Status (Former HB 2871),1,D,hand
+49785,house,ceremonial,3,"Designating September 18, 2027, as ""U.S. Air Force Birthday"" in Pennsylvania",3,DR,rules
+49786,senate,env_energy,1,Protecting Pennsylvania Communities: Statewide Moratorium on Data Center Development,1,D,rules
+49787,senate,env_energy,3,Protecting Ratepayers from Large-Load Energy Costs (Pennsylvania Ratepayer Protection Act),1,D,rules
+49788,senate,env_energy,3,Prohibiting Data Centers from Obtaining Public Utility Status,1,D,rules
+49789,senate,tax_budget,3,Repealing the Computer Data Center Sales and Use Tax Exemption Program,1,D,rules
+49790,house,tax_budget,3,Eliminating the Age Limit on Widow & Widowers for Property Tax Rent Rebate Program,1,R,hand: PA Housing Votes list
+49791,house,other,0,HOA Declaration Amendments,1,R,rules
+49792,house,tax_budget,3,Dedicated Municipal Property Tax for Police Departments - Second Class Townships,1,R,rules
+49793,house,tax_budget,3,"Dedicated Municipal Property Tax for Police Departments - Boroughs, Incorporated Towns & Cities",1,R,rules
+49794,house,tax_budget,3,Dedicated Municipal Property Tax for Police Departments - First Class Townships,1,R,rules
+49795,house,other,0,Reduced Registration for Fire and EMS,1,R,rules
+49796,house,env_energy,3,Data Centers Water Usage Recycling,1,R,rules
+49797,house,tax_budget,3,Supporting Our Military Servicemembers Through Fitness Tax Incentives (Former HB 1126),2,D,rules
+49798,house,business_econ,1,Privacy Protections for Genetic Data Testing (Former HB 1530),1,D,rules
+49799,house,transport,1,Telecom Line – Tree Limb Remediation,1,R,rules
+49800,house,tax_budget,3,Extending the Deadline for Filing Property Tax/Rent Rebate Applications,1,R,hand: PA Housing Votes list
+49801,house,business_econ,3,Modernizing Proof of Hunting and Furtaking Licenses,1,R,rules
+49802,house,ceremonial,3,"Recognizing the U.S. Army Birthday – June 14, 2027",11,DR,rules
+49803,house,labor,3,Raise the Minimum Wage to $15 (Former HB1150),4,D,rules
+49804,senate,other,0,Paraquat Ban,2,DR,rules
+49805,house,safety_justice,3,Brain Scans for Veterans Suffering a Traumatic Brain Injury or Post-Traumatic Stress Injury (Former HB 2872),1,D,rules
+49806,house,ceremonial,3,Recognizing Green Star Families in Pennsylvania,1,D,rules
+49807,house,business_econ,3,LBFC Study on the Budgetary Impact of Health Insurance Mandates,1,R,rules
+49809,house,env_energy,3,Requiring Site Visits for Atypical Water Consumption,1,R,rules
+49810,house,env_energy,3,Comprehensive Utility Audit,1,R,rules
+49811,house,other,0,Surveillance Pricing Act (Former HB 1942),2,D,rules
+49812,house,env_energy,3,Standing Up for Rate Payers - Restoring Fairness and Accountability in How Our Public Water Systems are Managed. (Former HB 1964),1,D,rules
+49813,house,env_energy,3,Public Utility Depreciation Reform (Former HB 2739),1,D,rules
+49814,senate,safety_justice,1,Records for Returning Pennsylvanians,1,D,hand
+49815,house,env_energy,3,Ensuring Fair Rates for Utility Customers and Companies (Former HB 2740),1,D,rules
+49816,house,health_human,3,Child Care Facility Notice of Closure,1,D,rules
+49817,house,safety_justice,2,Permitting Additional Information for Jurors in Judicial Proceedings (Former HB1913),1,D,rules
+49818,senate,business_econ,1,Statewide Stewardship Program for Safe Lithium-Ion Battery Disposal,1,D,rules
+49819,house,tax_budget,1,Studying the Impact of Creating a Vulnerable Populations Abuse Registry (Former HR285),1,D,rules
+49820,house,business_econ,1,Establishing Virtual Power Plant Programs,2,D,rules
+49821,house,business_econ,3,Decriminalizing Cannabis (Former HB 758),1,D,rules
+49822,house,business_econ,1,Improving the Pennsylvania Instant Check System (PICS),1,D,rules
+49823,house,safety_justice,3,Upskirting: Justice for Children Victimized in Schools and Elsewhere (Former HB 1329),1,R,rules
+49824,house,business_econ,3,Blood Type Inclusion on Driver’s Licenses and Identification Cards (Former HB 907),1,D,rules
+49825,house,env_energy,1,Restructuring MS4 Fees,1,R,hand
+49826,house,health_human,3,Health Care Worker Platforms (Former HB 1166),1,D,rules
+49827,house,safety_justice,1,Updating Epinephrine Options in State Law for Treatment of Serious Allergic Reactions or Anaphylaxis,8,DR,rules
+49828,house,health_human,3,Pharmacy Benefit Managers Prohibition on Pharmacy Permits (Former HB 2050),1,D,rules
+49829,house,health_human,3,Tri-Share for Child Care,2,D,rules
+49830,house,transport,3,Redirecting PSP Traffic Ticket Money to Regionalization and Accreditation Grants (Former HB1341),1,D,rules
+49831,house,transport,1,Contingency Management Support Grant Program,2,DR,rules
+49832,house,safety_justice,3,Volunteer Emergency Services Sustainability Fund Act,1,R,rules
+49833,house,housing_land,1,Increasing Data Transparency of Common Interest Ownership Communities (HB1377),1,D,rules
+49834,senate,labor,1,General Contractor Responsibility,2,D,rules
+49835,house,env_energy,1,Fresh Food Financing Initiative (Former HB 764 - 2025-26),1,D,rules
+49836,house,business_econ,1,Lay Midwifery Informed Consent Notice,1,D,rules
+49837,house,business_econ,1,CDL Safety & Compliance Act,1,R,rules
+49838,house,health_human,3,Strengthening Accountability in Foster Care and Enhancing Child Welfare (SAFE Child Welfare Act),3,D,rules
+49839,house,safety_justice,1,Theft and Sale of Human Remains,1,R,rules
+49840,house,labor,2,Volunteer Firefighter Pension Service Award,1,D,rules
+49841,house,tax_budget,1,Providing Release Opportunities for Aging Incarcerated People (Former HB 1550 - 2025-26),1,D,rules
+49842,house,safety_justice,3,Prohibiting Firearms at Polling Places (Former HB1114),1,D,rules
+49843,house,govt_ethics,3,Facilitating Voter Participation Act (Former HB 2287),1,D,rules
+49844,house,other,0,Artificial Intelligence Training Disclosure Act (Former HB 2288),1,D,rules
+49845,house,health_human,3,Freedom to Share Healthcare Act (Former HB 2289),1,D,rules
+49846,house,env_energy,1,Keystone Fresh Act (Former HB 1768 - 2025-26),1,D,rules
+49847,house,health_human,3,Medical Assistance Integrity Waivers (former HB 298),1,R,rules
+49848,house,govt_ethics,3,Protecting Private Parties and Public Safety in Right-to-Know Requests (Former HB974),1,D,rules
+49849,house,ceremonial,3,Recognizing Dominican Republic Independence Day (Former HR 51),1,D,rules
+49850,house,housing_land,3,First-Time Homebuyer Tax Credit,2,DR,hand: PA Housing Votes list
+49851,house,env_energy,1,Performance Audit of the Tobacco Policy and Control Program (Former HR 244),1,D,rules
+49852,house,safety_justice,3,Police Accreditation and Consolidation Program (Former HB973),1,D,rules
+49853,house,health_human,3,Ensuring Access to Non-Opioid Treatment for Pain (Former HB 2060 - 2025-26),1,D,rules
+49854,house,tax_budget,1,Modernizing PennDOT Practices (former HR 320),1,R,rules
+49855,house,other,0,Hispanic Heritage Month in Pennsylvania (Former HR 296),1,D,rules
+49856,house,tax_budget,3,Returning Heroes Employment Tax Credit (Former HB 2877),1,D,rules
+49857,house,business_econ,1,Study on Law Enforcement Local Coverage (Former HR136),1,D,rules
+49858,house,housing_land,1,Updating the Loan Interest and Protection Law,4,DR,hand: PA Housing Votes list
+49859,house,health_human,3,Improving Access to Healthcare via International Doctors (former HB 2121 - 2025-26),1,D,rules
+49860,house,health_human,1,Requiring that Defibrillators be in Every State Building (Former HB193),1,D,rules
+49861,house,tax_budget,1,Effectively Deterring Trespassing on Private Property (former HR 184),1,R,rules
+49862,house,labor,3,Protecting the Rights of Workers and Removing Language Barriers to Access Workers’ Compensation (Former HB1621),2,D,rules
+49863,house,business_econ,1,Regulation of Skill Games in the Commonwealth of Pennsylvania (Former HB 2213 - 2025-26),1,D,rules
+49864,senate,safety_justice,3,Authorizing Lifetime No-Contact Orders for Victims - Kayleigh's Law,1,R,rules
+49865,house,health_human,3,"Expanding Access to Safe, Non-Opioid Pain Treatment Through Physical Therapy",3,DR,rules
+49866,house,safety_justice,3,Healthcare Human Trafficking Screening and Prevention Act (Former HB 2368 - 2025-26),1,D,rules
+49867,house,business_econ,1,Protecting Pennsylvanians from Landslides,1,D,rules
+49868,house,health_human,1,Studying the Commonwealth’s Response to Infants Born with Prenatal Substance Exposure (Former HR78),2,D,rules
+49869,senate,safety_justice,3,Sentencing for Attempted Murder of a Law Enforcement Officer,1,R,rules
+49870,house,business_econ,1,Regulation of Prediction Markets in the Commonwealth of Pennsylvania (Former HB 2497 -2025-26),1,D,rules
+49871,house,business_econ,1,Removing Administrative Burdens for Chiropractors,4,D,rules
+49872,house,safety_justice,3,Strengthening Pennsylvania's Response to Human Trafficking - Asset Forfeiture,1,D,rules
+49873,house,safety_justice,3,Urging Congress to Pass the PTSD Treatment Act for Veterans,2,DR,rules
+49874,house,env_energy,3,Helping Residents Take Control of their Energy Costs,2,D,rules
+49875,house,govt_ethics,1,Term Limits for Members of the General Assembly (former HB 301),1,R,rules
+49876,house,safety_justice,1,Reclaiming the Future of Pennsylvania’s Delinquent Youth,2,D,rules
+49877,house,health_human,3,Juvenile Justice Behavioral Health Reform,3,D,rules
+49878,house,safety_justice,2,Banning the Housing of Juveniles in Adult Facilities,3,D,hand
+49879,house,health_human,3,Pelvic Floor Health Insurance Coverage and Education,4,D,rules
+49880,senate,housing_land,1,First-Time Homebuyers Savings Accounts,2,DR,hand: PA Housing Votes list
+49881,house,business_econ,3,Insurance Coverage of Hearing Aids,2,D,rules
+49882,house,health_human,1,Reduced Photocopying’s Fees for Next-of-Kin,1,D,rules
+49883,senate,health_human,3,Prohibiting Artificial Intelligence for Student Mental Health Services,1,D,rules
+49884,senate,env_energy,3,Solar-Ready Warehouses,2,D,rules
+49885,house,parks_arts,2,Encouraging Greater Safety Standards at Recreational Facilities (Former HB2462),2,D,rules
+49886,house,health_human,3,Right-to-Know Law Disability Accommodations Exception,1,D,rules
+49887,house,transport,1,Law Enforcement Use of Force Training,1,D,rules
+49888,house,education,3,Improving Pennsylvania’s Civics Education,2,D,rules
+49889,house,education,3,RACP for Schools,4,D,rules
+49890,house,business_econ,3,Cannabis Legalization: State Stores,1,D,rules
+49891,senate,tax_budget,1,Recovering Unpaid Turnpike Tolls,1,D,rules
+49892,house,env_energy,3,Agricultural Preservation Funds Use (Former HB1059),2,DR,rules
+49894,senate,education,1,PA Robotics Team Support Grant Program,2,DR,rules
+49895,house,env_energy,1,Workplace Heat Protections,2,D,rules
+49896,house,tax_budget,3,Property Tax Relief for Families of Fallen First Responders,2,D,hand: PA Housing Votes list
+49897,house,labor,3,Labor Broker Registration Act,1,D,rules
+49898,house,health_human,1,(Peri)Menopause and Workplace Protections and Accommodations Act,3,D,rules
+49899,house,env_energy,3,Water Usage Red Flags,2,D,rules
+49900,house,business_econ,3,Establishing Artificial Intelligence Guidelines for State Licensed Professionals,1,R,rules
+49901,house,env_energy,3,Pennsylvania Agricultural Linked (Agri-Link) Investment Program Improvements,1,R,rules
+49902,house,education,3,Limiting Book Bans in Public Schools,3,D,rules
+49903,house,safety_justice,1,Unlawfully Entering Zoo Enclosures,1,D,rules
+49904,house,safety_justice,3,Veterans Entering the Sustainability Sector Program,2,D,rules
+49905,house,other,0,Scalp Cooling Treatment for Cancer Patients,2,DR,rules
+49906,house,education,1,Establishing a Framework for Independent Verification of Frontier AI Models to Guard Against Safety Risks and Harm,2,D,rules
+49907,house,health_human,3,Rural Healthcare Grant Program - Prior Session House Bill 157,2,DR,rules
+49908,house,tax_budget,3,School Property Tax Elimination Constitutional Amendment (former HB 310),1,R,hand: PA Housing Votes list
+49909,house,tax_budget,1,Modernizing Our Marriage Ceremony Laws,2,D,rules
+49910,house,safety_justice,3,Prohibiting Firearms in Court Buildings,1,D,rules
+49911,senate,transport,1,Meal and Rest Breaks for All,1,D,rules
+49912,house,govt_ethics,3,"Designating Flag Day, Constitution Day, and Charter Day (former HB 299)",1,R,rules
+49913,house,education,3,Supporting Students Experiencing Homelessness with Homeless Education AWARDS,3,D,rules
+49914,house,education,1,Ensuring Access to Loan Forgiveness for Adjunct Faculty,1,D,rules
+49915,senate,housing_land,1,The Shelter First Act,5,D,hand: PA Housing Votes list
+49916,senate,tax_budget,3,Protecting Taxpayers and Healthcare Professionals from Medicaid Fraud,1,R,rules
+49917,senate,business_econ,1,Utilizing NIST Standards in Contracts for IT,1,R,rules
+49918,house,health_human,1,Ensuring Parental Access to Current Vaccine Information Act,5,D,rules
+49919,senate,education,3,Requiring the Pennsylvania School Board Association be Subject to the Right-to-Know Law,1,R,rules
+49920,house,govt_ethics,3,Giving Independent Voters a Voice in Primary Elections,5,DR,rules
+49921,house,tax_budget,1,Making the Littering Acknowledgment Easier to Understand,1,D,rules
+49922,house,safety_justice,1,Increasing Response Times for Search Warrants,1,D,rules
+49923,senate,business_econ,1,ID/A Market Index for DSP Services,2,D,rules
+49924,house,transport,3,Ensuring Proper Use of Electric Vehicle Charging Spots,1,D,rules
+49925,house,safety_justice,3,"Recognizing National Vietnam War Veterans Day—March 29, 2027",1,D,rules
+49926,senate,safety_justice,1,Marriage Equality,1,D,rules
+49927,house,housing_land,3,Increasing Access to Affordable Housing with the Shared Housing and Resource Exchange (SHARE) Program (Former HB614),4,DR,hand: PA Housing Votes list
+49928,house,health_human,1,Investing in Primary Care,1,D,rules
+49929,senate,parks_arts,3,Save Women’s Sports Act,2,R,rules
+49930,house,business_econ,1,Protecting Individuals from Unlawful Detentions,1,D,rules
+49931,house,safety_justice,1,Supporting the Wellness of Our First-Responders (Former HB676),5,DR,rules
+49932,house,safety_justice,3,Gun Violence Awareness Month – June 2027,2,D,rules
+49933,house,business_econ,2,Secure Consumer Technology for SNAP Benefits,3,D,rules
+49934,house,education,1,Study on Law Enforcement Trauma-Informed Care Training,1,D,rules
+49935,house,health_human,3,Improving Safety for Officer and Individuals Experiencing Mental Health Crises,1,D,rules
+49936,house,ceremonial,3,Designating Eid al-Fitr as a State Holiday,1,D,rules
+49937,house,labor,3,Supporting Local Workers on State Transportation Projects,1,D,rules
+49938,house,safety_justice,1,Protecting Military Families from Child Abuse,1,D,rules
+49939,house,health_human,3,Expanding Child Care Works to Help More Families,1,D,rules
+49940,house,safety_justice,3,School-Based Youth Courts Pilot Program,3,D,rules
+49941,house,education,3,Charter School Reporting on Enrollment Changes of Students,1,D,rules
+49942,house,safety_justice,3,Emergency Protection from Abuse (PFA) Orders,2,D,rules
+49943,house,safety_justice,3,Increasing Stipends for Veterans in Need,1,D,rules
+49944,house,safety_justice,1,Urging Congress to End Legal Slavery,1,D,rules
+49945,house,education,3,Charter School Enrollment Caps,1,D,rules
+49946,house,tax_budget,3,Including Mental Illness for Disabled Veteran Property Tax Exemption,1,D,hand: PA Housing Votes list
+49947,house,business_econ,3,School Professional Seizure Recognition and First Aid Training,1,D,rules
+49948,house,parks_arts,1,Animal Drawn Carriages,1,D,rules
+49949,house,health_human,3,Mental Health Bed Registry,1,D,rules
+49950,house,env_energy,1,Small Personal Care Homes,1,D,rules
+49951,house,env_energy,3,PUC Oversight During the Sale of Public Water Systems Owned by Distressed Municipalities,1,D,rules
+49952,house,business_econ,3,The Prohibiting Insurance Discrimination for Persons on PrEP and PEP Act,10,D,rules
+49953,house,env_energy,3,Water Bottle Refilling Stations in Commonwealth Buildings,1,D,rules
+49954,house,env_energy,3,Municipality Approval of Sale of Public Water Systems Owned by Act 47 Distressed Municipalities,1,D,rules
+49955,house,ceremonial,3,Designating October 2027 as “William Penn Landing Site in Chester Month”,1,D,rules
+49956,house,health_human,1,Birthing Equity Act,4,D,rules
+49957,house,safety_justice,3,Prison Oversight Act,1,D,rules
+49958,house,safety_justice,3,Improving Emergency Responses for Individuals with Disabilities,3,D,rules
+49959,house,govt_ethics,1,Prohibiting the Misuse of Artificial Intelligence in Campaigns (Former HB811),5,DR,rules
+49960,house,health_human,3,Protecting Hospital Workers from Workplace Violence (Former HB812),7,D,rules
+49961,house,health_human,3,Improving Pennsylvania Older Adults’ Housing Choices Under Medicaid (Former HB821),2,DR,rules
+49962,house,health_human,1,Juvenile Detention Facilities Reform,1,D,rules
+49963,house,health_human,1,Improving Playground Accessibility (Former HB824),4,DR,rules
+49964,house,env_energy,3,The Pennsylvania Environmental Cleanup and Responsibility Act (ECRA),1,D,rules
+49965,senate,health_human,1,Supporting LGBTQ+ Communities,1,D,rules
+49966,house,health_human,1,"Protecting Children in Foster Care/Adoption -- Grace Packer (Former House Bills 1367, 1368 and 1369",1,R,rules
+49967,house,tax_budget,3,Closing the Gap in Pennsylvania’s Child and Dependent Care Tax Credit for Working Families,1,D,rules
+49968,house,safety_justice,1,Child Interrogation Protection Act,1,D,rules
+49969,senate,govt_ethics,3,"erm Limits for Members of the Pa. Supreme Court, Superior Court or Commonwealth Court",1,R,hand
+49970,senate,education,3,Education Opportunity Accounts for Military Families,1,R,rules
+49971,senate,business_econ,1,Pennsylvania Divestment from the Chinese Communist Party,1,R,hand
+49972,senate,tax_budget,1,Optional Entity-Level SALT Cap Workaround,1,R,hand
+49973,senate,env_energy,3,PA Energy Independence Act,1,R,rules
+49974,senate,env_energy,1,Smart-Meter Opt-out Option,1,R,hand
+49975,senate,health_human,1,Allowing Ivermectin for Over-The-Counter Use,1,R,rules
+49976,senate,env_energy,1,Banning FPR's (Food Processing Residuals) in Pennsylvania,1,R,rules
+49977,senate,govt_ethics,1,Ensuring U.S. and Pennsylvania Flags Procured by the Commonwealth Are Made in America,1,R,hand
+49978,house,business_econ,1,Moratorium on AI Chatbots in Children’s Toys,1,D,hand
+49979,house,labor,3,Regulating “Robo-Bosses:” Establishing Safeguards on the Use of AI in Employment Decisions,1,D,rules
+49980,house,business_econ,1,Did You Buy It: Clarifying Ownership in Digital Goods,1,D,rules
+49981,senate,env_energy,1,Predatory Pricing Repeal,1,D,rules
+49982,house,business_econ,1,Strengthening Safeguards for Virtual Currency Kiosks,2,D,rules
+49983,house,tax_budget,3,Extending State Tax Relief to all Uniformed Services (Former HB 1177),1,D,rules
+49984,house,education,3,Save Mansfield University Act,5,DR,rules
+49985,house,safety_justice,3,Fee Waivers for Victims of Domestic Violence,1,D,rules
+49986,house,env_energy,1,Allowing Pennsylvanians to Dry Their Clothes Outside,1,D,hand
+49987,house,education,3,The Jack Reid Law – Bullying Protection in Nonpublic Schools (Former HB 2816),1,D,rules
+49988,house,env_energy,3,Protecting Pennsylvanians from “Slamming” – An Unauthorized Switch in Utility Suppliers,2,DR,rules
+49989,house,env_energy,3,Appliance Energy Efficiency Standards,2,DR,rules
+49990,house,education,3,Teacher Certification GPA Requirement (Former HB 1401),1,D,rules
+49991,senate,env_energy,3,Water Ratepayer Bill of Rights,1,D,rules
+49992,house,ceremonial,1,Urging Congress to designate February 1st as “Blue Star Mothers of America Day”,2,DR,hand
+49993,house,health_human,1,Reproductive Freedom Act (Formerly HB26),1,D,hand
+49994,house,safety_justice,1,Wildlife - Animal Cruelty,1,D,hand
+49995,house,safety_justice,3,Regulating Automated License Plate Readers,2,D,hand
+49996,house,safety_justice,1,Juvenile Justice Facilities Package,1,D,hand
+49997,house,education,3,Parental Choice Regarding Mask Mandates in School (Former HB 94),1,R,rules
+49998,house,health_human,1,Establishing a Firefighter Cancer Registry,1,D,hand
+49999,house,ceremonial,3,Recognizing November 2027 “Diabetes Awareness Month in Pennsylvania”,1,D,rules
+50000,house,govt_ethics,1,Authorizing Pennsylvania to Join the National Popular Vote Interstate Compact,2,D,rules
+50001,house,health_human,3,Parental Consent and Access to Medical Records of Minor Children (Former HB 110),1,R,rules
+50002,house,health_human,1,Redrafted Bill: Michael's Law —Admission Fairness for Persons with Care Attendants in the PA Human Relations Commission Act (Former HB826) (Former HB826),7,DR,hand
+50003,house,business_econ,1,Personal Privacy Protection Act,2,DR,hand
+50004,senate,safety_justice,3,Pennsylvania Preemption Statute Regarding Firearms and Ammunition,1,R,rules
+50005,house,env_energy,3,Stormwater Fees (Former HB1308),2,D,rules
+50006,house,transport,3,Parking-Protected Bicycle Lanes,1,D,rules
+50007,senate,safety_justice,1,Global War on Terror Bonus,2,R,rules
+50008,senate,safety_justice,3,Veterans Traumatic Brain Injury Treatment Pilot,1,R,rules
+50009,house,transport,3,Electronic Driver’s Licenses and ID Cards,1,D,hand
+50010,house,transport,3,Free Millings for Municipalities (Former HB 2080),1,R,hand
+50011,house,safety_justice,2,Scheduling Medetomidine as a Schedule III Controlled Substance,2,D,rules
+50012,house,tax_budget,1,Data Center Homestead Exclusion (Former HB 2153),1,R,phv
+50013,house,transport,3,Allowing Local Governments to use Public-Private Partnerships (P3s) for Transportation Projects,1,D,hand
+50014,house,housing_land,1,Protecting New Family Homes by Requiring Fire Sprinklers,1,D,phv
+50015,house,health_human,3,Health Benefits for Surviving Families of Municipal Firefighters and EMS Workers Who Die in the Line of Duty,2,D,rules
+50016,house,transport,3,PA Air Act – Aviation Investment and Reform,1,D,rules
+50017,house,business_econ,1,Prohibiting Excessively Loud Commercials on Video Streaming Services,3,DR,rules
+50018,house,health_human,3,Mental Health Reporting Requirements,1,D,rules
+50019,house,labor,1,Building & Construction Trades Pre-Apprenticeship Initiative,3,DR,hand
