@@ -1,8 +1,20 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
+50088,house,roads_pricing_ev,4,,1.00,Co-location of high voltage transmission lines along state highway rights-of-way
+49418,house,,1,land_use_local,1.00,Environmental Protection through Community Awareness
 49516,senate,,1,land_use_local,1.00,Senior Citizens Property Tax Freeze
-49586,house,,1,street_safety,1.00,Allowing Binding Arbitration for All Police
+49586,house,,1,street_safety,0.99,Allowing Binding Arbitration for All Police
 49594,house,,1,housing_supply,1.00,Ending the Criminalization of Homelessness
 49665,house,,1,housing_supply,1.00,Increasing Access to Driver's Licenses & ID Cards for Individuals Living with Disabilities
-49831,house,,1,transit,1.00,Contingency Management Support Grant Program
+49709,house,,1,transit,1.00,Expanding Unemployment Compensation for Education Support Professionals
+49827,house,,1,street_safety,0.95,Updating Epinephrine Options in State Law for Treatment of Serious Allergic Reactions or Anaphylaxis
+49831,house,,1,transit,0.97,Contingency Management Support Grant Program
 49837,house,,1,street_safety,1.00,CDL Safety & Compliance Act
 49921,house,,1,street_safety,1.00,Making the Littering Acknowledgment Easier to Understand
+50046,house,,1,land_use_local,1.00,Office Spaces for Local Tax Collectors
+50078,house,,1,land_use_local,1.00,Fee for Municipalities on Pennsylvania State Police Coverage (Former HB2284)
+50084,senate,,1,street_safety,1.00,Reinforcing Commercial Vehicle Safety
+50090,house,,1,transit,1.00,Tomb of the Unknown Soldier Specialty Plate
+50101,house,,1,land_use_local,1.00,Protecting Riparian Buffers
+50106,house,,1,roads_pricing_ev,0.96,Road Salt Management
+50124,house,,1,land_use_local,1.00,Increasing Automobile Property Damage Minimums
+50133,house,,1,roads_pricing_ev,0.97,Legislation Amending Title 75 -- Multipurpose Agricultural Vehicles (Former HB 189)
