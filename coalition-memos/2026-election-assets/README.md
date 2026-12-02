@@ -4,9 +4,9 @@ Source files for `coalition-memos/BPN-PA-2026-election-housing-impact.pdf`,
 a branded Build Philly Now memo on how the Nov 3, 2026 general election
 changed Pennsylvania's housing-reform vote math.
 
-> **Preliminary.** The flip sets and seat counts are the unofficial,
-> morning-after (Nov 4, 2026) results. Update as races are called and
-> re-verify against certified PA Dept. of State returns before publishing.
+> **Updated 2026-12-02.** All races called; flip sets and seat counts match the
+> 2027–28 rosters in CPUF's `pa-legislature-data`. Still unofficial until
+> certification, so re-verify against PA Dept. of State returns before publishing.
 
 ## Files
 - `memo.html` — the layout/content (BPN brand tokens, 4 letter pages).
