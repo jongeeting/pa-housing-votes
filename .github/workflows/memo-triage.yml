@@ -1,0 +1,73 @@
+# Triage new co-sponsorship memos from CPUF into PA Housing Votes' review queues.
+#
+# CPUF's memos workflow (phila-urban-future/pa-legislature-data) harvests palegis at :17 past the
+# hour. Half an hour later this reads CPUF's committed memos, gives each new memo a subject by
+# CPUF's rules, and rewrites the housing and urbanism review queues (pipeline/scripts/triage_memos.py).
+# It commits only when something changed, with [skip netlify] since the site doesn't read these files.
+#
+# Nothing here labels a memo as housing or urbanism: those calls are Jon's, made by moving a queued
+# memo into housing-memos / urbanism-memos (accept) or the matching exclusions file (reject).
+#
+# On a pull request that touches the triage, it runs without committing.
+name: memo-triage
+
+on:
+  schedule:
+    - cron: "47 12-23 * * 1-5"   # 30 minutes after CPUF's memo refresh, 7am to 6pm Eastern (EST)
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - pipeline/scripts/triage_memos.py
+      - pipeline/scripts/classify_urbanism.py
+      - .github/workflows/memo-triage.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memo-triage
+  cancel-in-progress: false
+
+env:
+  SESSION: "2027"
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out CPUF's memos
+        uses: actions/checkout@v4
+        with:
+          repository: phila-urban-future/pa-legislature-data
+          path: cpuf
+          sparse-checkout: |
+            memos/${{ env.SESSION }}
+            taxonomy
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Triage
+        run: python pipeline/scripts/triage_memos.py --cpuf cpuf --session "$SESSION"
+
+      - name: Commit and push
+        if: github.event_name != 'pull_request'
+        run: |
+          git add src/data/memos pipeline/data/memos pipeline/data/urbanism
+          if git diff --cached --quiet; then
+            echo "no triage changes"
+            exit 0
+          fi
+          git config user.name "phv-triage-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Memo triage $(date -u +%Y-%m-%dT%H:%MZ) [skip netlify]"
+          for attempt in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          echo "could not push the triage commit after 3 tries" >&2
+          exit 1
