@@ -1,0 +1,41 @@
+memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
+49538,senate,transit,transit_funding,SB 390,no,2,,Public transit funding for growing counties (Boscola N. Miller)
+49539,house,transit,transit_funding,,no,1,,Funding public transportation in all 67 counties (Neilson)
+49774,senate,transit,transit_operations,SB 210,no,1,,Bernard Gribbins Law: protecting transit operators (Picozzi (R))
+49738,house,transit,transportation_finance,,no,1,,Public-private partnerships (P3s) for local transportation projects (Powell)
+49937,house,transit,transportation_finance,,no,1,,Local hiring on state transportation projects (Kazeem)
+49504,senate,street_safety,complete_streets;study,,no,1,,JSGC study of daylighting protected bike lanes traffic calming and congestion on PennDOT roads in Philadelphia (Street); Tartaglione listed at noon and since removed
+49658,senate,street_safety,speed_enforcement,SB 1237,yes,3,,Local police use of RADAR (N. Miller Santarsiero Rothman (R))
+49646,house,street_safety,speed_enforcement,,no,3,,Local option for automated speed enforcement (Khan Nelson Kenyatta)
+49461,house,street_safety,speed_enforcement,,no,1,,RADAR/LIDAR for local police (Cooper (R))
+49453,house,street_safety,speed_enforcement,,no,1,,Automated speed enforcement: calibration of timing devices (Flick (R)); may add friction to speed cameras
+49513,senate,roads_pricing_ev,parking,SB 32; SB 73; SB 103; SB 327; SB 1273,no,1,,10-year statute of limitations on parking violations in cities of the first class (Street); memo cites earlier versions
+49661,house,roads_pricing_ev,road_pricing,,no,1,,Mileage-based user fee pilot for EVs and PHEVs (Frankel)
+49706,house,roads_pricing_ev,road_pricing,,no,1,,Commuter and commerce toll tax credits (Warren); offsets tolls rather than pricing roads
+49769,house,roads_pricing_ev,ev_charging,HB 2463,no,1,,Residential EV charging stations (Brennan)
+49924,house,roads_pricing_ev,ev_charging,HB 948,no,1,,Proper use of EV charging spots (Ciresi)
+49573,house,roads_pricing_ev,penndot,,no,1,,Highway transfer turnback program updates (Shusterman)
+49854,house,roads_pricing_ev,penndot,HR 320,no,1,,Modernizing PennDOT practices (Stambaugh (R))
+49739,house,land_use_local,tod;tax_increment,,no,1,,Redevelopment authority flexibility in TRIDs (Powell)
+49754,house,land_use_local,tax_increment,,no,1,,More eligible projects in TIF districts (Powell)
+49727,house,land_use_local,municipal_finance,,no,1,,Preventing municipal fiscal distress: local revenue tools and tax-exempt property (Smith-Wade-El)
+49765,house,housing_supply,process,HB 375,no,1,,Subdivision and land development signage (Ciresi); adds a notice step
+49521,senate,land_use_local,process,SB 194,no,1,,Flexible public notice options beyond printed newspapers (Mastriano (R))
+49670,house,land_use_local,public_space,HB 2812,no,1,,Healthy outdoor public spaces (Parker)
+49825,house,land_use_local,stormwater,,no,1,,Restructuring MS4 stormwater fees (Pugh (R))
+50006,house,street_safety,bike_lanes,,no,1,,Parking-protected bicycle lanes; cites Dr. Barbara Friedes's death in a Center City bike lane (Neilson)
+50005,house,land_use_local,stormwater,HB 1308,no,2,,Stormwater fees: affirms municipal and authority fee power (Fleming Madsen)
+49748,senate,housing_supply,missing_middle,HB 2185; HB 2045; SB 1126,no,2,,Starter Home Zoning: duplexes to fourplexes by right (Saval Kearney)
+49710,senate,housing_supply,adu,SB 1346; HB 2186,yes,3,,ADU Reform by right (Saval Kearney Rothman R)
+49697,senate,housing_supply,occupancy,SB 1263; HB 2109,no,1,,Golden Girls Law: ends limits on unrelated roommates (Saval)
+49503,senate,housing_supply,single_stair;study,SR 348; HB 1988,no,4,,Single-Exit Stairwells study (Street Saval A. Williams Boscola)
+50014,house,housing_supply,building_code;against,HB 2010,no,1,,Fire sprinklers in new 1-2 family homes; raises costs (Scott)
+50050,house,housing_supply,occupancy,HB 2109,yes,12,,Golden Girls Law House version (Khan + 11 incl. Major R)
+50098,senate,housing_supply,building_code;against,,no,1,,More elevators in multi-story residential; raises costs (Picozzi R)
+50092,senate,transit,funding,,no,1,,Accelerating the Future of SEPTA: long-term funding (Picozzi R)
+50093,senate,transit,fares,,no,1,,Free SEPTA passes for Philly 7-12 students (Picozzi R)
+50094,senate,transit,safety,SB 140 (Act 40 of 2023),no,1,,Reauthorize SEPTA special prosecutor (Picozzi R)
+50035,house,roads_pricing_ev,ev,,no,1,,EV direct sales (Scott)
+50108,house,roads_pricing_ev,ev,,no,1,,Low- and zero-emission vehicles
+50055,house,land_use_local,stormwater,,no,1,,Stormwater legislation (R)
+50109,house,land_use_local,stormwater,,no,1,,Comprehensive stormwater management
