@@ -1,0 +1,148 @@
+{
+  "session": "2023-0",
+  "chamber": "senate",
+  "kind": "committee",
+  "committeeCode": 19,
+  "rollCallId": 2,
+  "sourceUrl": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=2&sessYr=2023&sessInd=0",
+  "fetchedAt": "2026-11-11T01:34:55+00:00",
+  "bill": {
+    "id": "SB121",
+    "label": "SB 121"
+  },
+  "tallies": {
+    "yea": 9,
+    "nay": 5,
+    "notVoting": 0,
+    "leave": 0,
+    "missing": 0
+  },
+  "members": [
+    {
+      "bioId": "69",
+      "slug": "david-g-argall",
+      "displayName": "David G. Argall",
+      "lastName": "Argall",
+      "party": "R",
+      "district": "29",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1698",
+      "slug": "camera-bartolotta",
+      "displayName": "Camera Bartolotta",
+      "lastName": "Bartolotta",
+      "party": "R",
+      "district": "46",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1197",
+      "slug": "james-brewster",
+      "displayName": "James Brewster",
+      "lastName": "Brewster",
+      "party": null,
+      "district": null,
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1200",
+      "slug": "rosemary-m-brown",
+      "displayName": "Rosemary M. Brown",
+      "lastName": "Brown",
+      "party": "R",
+      "district": "40",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1765",
+      "slug": "john-disanto",
+      "displayName": "John DiSanto",
+      "lastName": "DiSanto",
+      "party": null,
+      "district": null,
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1626",
+      "slug": "marty-flynn",
+      "displayName": "Marty Flynn",
+      "lastName": "Flynn",
+      "party": "D",
+      "district": "22",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1925",
+      "slug": "john-i-kane",
+      "displayName": "John I. Kane",
+      "lastName": "Kane",
+      "party": "D",
+      "district": "9",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1800",
+      "slug": "timothy-p-kearney",
+      "displayName": "Timothy P. Kearney",
+      "lastName": "Kearney",
+      "party": "D",
+      "district": "26",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1733",
+      "slug": "greg-rothman",
+      "displayName": "Greg Rothman",
+      "lastName": "Rothman",
+      "party": "R",
+      "district": "34",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1697",
+      "slug": "patrick-j-stefano",
+      "displayName": "Patrick J. Stefano",
+      "lastName": "Stefano",
+      "party": "R",
+      "district": "32",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1189",
+      "slug": "elder-a-vogel",
+      "displayName": "Elder A. Vogel",
+      "lastName": "Vogel",
+      "party": "R",
+      "district": "47",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1803",
+      "slug": "lindsey-m-williams",
+      "displayName": "Lindsey M. Williams",
+      "lastName": "Williams",
+      "party": "D",
+      "district": "38",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1188",
+      "slug": "kim-l-ward",
+      "displayName": "Kim L. Ward",
+      "lastName": "Ward",
+      "party": "R",
+      "district": "39",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1764",
+      "slug": "wayne-langerholc",
+      "displayName": "Wayne Langerholc",
+      "lastName": "Langerholc",
+      "party": "R",
+      "district": "35",
+      "vote": "Yea"
+    }
+  ]
+}

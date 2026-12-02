@@ -1,0 +1,319 @@
+{
+  "session": "2025-0",
+  "chamber": "house",
+  "kind": "committee",
+  "committeeCode": 67,
+  "rollCallId": 1096,
+  "sourceUrl": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=67&rollcallid=1096&sessYr=2025&sessInd=0",
+  "fetchedAt": "2026-11-11T01:35:01+00:00",
+  "bill": {
+    "id": "HB1788",
+    "label": "HB 1788"
+  },
+  "tallies": {
+    "yea": 19,
+    "nay": 14,
+    "notVoting": 0,
+    "leave": 0,
+    "missing": 0
+  },
+  "members": [
+    {
+      "bioId": "1161",
+      "slug": "matthew-bradford",
+      "displayName": "Matthew Bradford",
+      "lastName": "Bradford",
+      "party": "D",
+      "district": "70",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1619",
+      "slug": "ryan-bizzarro",
+      "displayName": "Ryan Bizzarro",
+      "lastName": "Bizzarro",
+      "party": "D",
+      "district": "3",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1622",
+      "slug": "mary-jo-daley",
+      "displayName": "Mary Jo Daley",
+      "lastName": "Daley",
+      "party": "D",
+      "district": "148",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1204",
+      "slug": "tina-davis",
+      "displayName": "Tina Davis",
+      "lastName": "Davis",
+      "party": "D",
+      "district": "141",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1685",
+      "slug": "jason-dawkins",
+      "displayName": "Jason Dawkins",
+      "lastName": "Dawkins",
+      "party": "D",
+      "district": "179",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1861",
+      "slug": "elizabeth-fiedler",
+      "displayName": "Elizabeth Fiedler",
+      "lastName": "Fiedler",
+      "party": "D",
+      "district": "184",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "84",
+      "slug": "dan-frankel",
+      "displayName": "Dan Frankel",
+      "lastName": "Frankel",
+      "party": "D",
+      "district": "23",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1081",
+      "slug": "patrick-harkins",
+      "displayName": "Patrick Harkins",
+      "lastName": "Harkins",
+      "party": "D",
+      "district": "1",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1633",
+      "slug": "jordan-harris",
+      "displayName": "Jordan Harris",
+      "lastName": "Harris",
+      "party": "D",
+      "district": "186",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1866",
+      "slug": "bridget-kosierowski",
+      "displayName": "Bridget Kosierowski",
+      "lastName": "Kosierowski",
+      "party": "D",
+      "district": "114",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1735",
+      "slug": "leanne-krueger",
+      "displayName": "Leanne Krueger",
+      "lastName": "Krueger",
+      "party": "D",
+      "district": "161",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1173",
+      "slug": "robert-matzie",
+      "displayName": "Robert Matzie",
+      "lastName": "Matzie",
+      "party": "D",
+      "district": "16",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1734",
+      "slug": "joanna-mcclinton",
+      "displayName": "Joanna McClinton",
+      "lastName": "McClinton",
+      "party": "D",
+      "district": "191",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1793",
+      "slug": "jeanne-mcneill",
+      "displayName": "Jeanne McNeill",
+      "lastName": "McNeill",
+      "party": "D",
+      "district": "133",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1920",
+      "slug": "darisha-k-parker",
+      "displayName": "Darisha K. Parker",
+      "lastName": "Parker",
+      "party": "D",
+      "district": "198",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1849",
+      "slug": "benjamin-sanchez",
+      "displayName": "Benjamin Sanchez",
+      "lastName": "Sanchez",
+      "party": "D",
+      "district": "153",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1649",
+      "slug": "michael-schlossberg",
+      "displayName": "Michael Schlossberg",
+      "lastName": "Schlossberg",
+      "party": "D",
+      "district": "132",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1851",
+      "slug": "melissa-shusterman",
+      "displayName": "Melissa Shusterman",
+      "lastName": "Shusterman",
+      "party": "D",
+      "district": "157",
+      "vote": "Yea"
+    },
+    {
+      "bioId": "1681",
+      "slug": "jesse-topper",
+      "displayName": "Jesse Topper",
+      "lastName": "Topper",
+      "party": "R",
+      "district": "78",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "215",
+      "slug": "kerry-benninghoff",
+      "displayName": "Kerry Benninghoff",
+      "lastName": "Benninghoff",
+      "party": "R",
+      "district": "171",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1105",
+      "slug": "bryan-cutler",
+      "displayName": "Bryan Cutler",
+      "lastName": "Cutler",
+      "party": "R",
+      "district": "100",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1167",
+      "slug": "sheryl-delozier",
+      "displayName": "Sheryl Delozier",
+      "lastName": "Delozier",
+      "party": "R",
+      "district": "88",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1752",
+      "slug": "jonathan-fritz",
+      "displayName": "Jonathan Fritz",
+      "lastName": "Fritz",
+      "party": "R",
+      "district": "111",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1022",
+      "slug": "rob-kauffman",
+      "displayName": "Rob Kauffman",
+      "lastName": "Kauffman",
+      "party": "R",
+      "district": "89",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1694",
+      "slug": "kate-klunk",
+      "displayName": "Kate Klunk",
+      "lastName": "Klunk",
+      "party": "R",
+      "district": "169",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1955",
+      "slug": "thomas-kutz",
+      "displayName": "Thomas Kutz",
+      "lastName": "Kutz",
+      "party": "R",
+      "district": "87",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1215",
+      "slug": "john-lawrence",
+      "displayName": "John Lawrence",
+      "lastName": "Lawrence",
+      "party": "R",
+      "district": "13",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1797",
+      "slug": "timothy-j-o-neal",
+      "displayName": "Timothy J. O'Neal",
+      "lastName": "O'Neal",
+      "party": "R",
+      "district": "48",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1796",
+      "slug": "clint-owlett",
+      "displayName": "Clint Owlett",
+      "lastName": "Owlett",
+      "party": "R",
+      "district": "68",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "97",
+      "slug": "tina-pickett",
+      "displayName": "Tina Pickett",
+      "lastName": "Pickett",
+      "party": "R",
+      "district": "110",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1871",
+      "slug": "david-rowe",
+      "displayName": "David Rowe",
+      "lastName": "Rowe",
+      "party": "R",
+      "district": "85",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1835",
+      "slug": "james-struzzi",
+      "displayName": "James Struzzi",
+      "lastName": "Struzzi",
+      "party": "R",
+      "district": "62",
+      "vote": "Nay"
+    },
+    {
+      "bioId": "1732",
+      "slug": "martina-white",
+      "displayName": "Martina White",
+      "lastName": "White",
+      "party": "R",
+      "district": "170",
+      "vote": "Yea"
+    }
+  ]
+}
