@@ -53,8 +53,13 @@ LANES = {
         r"\bparking\b", r"mileage-based", r"user fee", r"\btolls?\b", r"congestion",
         r"electric vehicle|\bEVs?\b|charging station", r"\bPennDOT\b", r"turnback", r"highway",
     ],
+    "housing_supply": [
+        r"\bzoning\b", r"accessory dwelling|\bADUs?\b", r"by[- ]right", r"starter homes?", r"missing middle",
+        r"duplex|triplex|fourplex", r"single[- ](?:exit|stair)", r"unrelated (?:persons|individuals|roommates)",
+        r"fire sprinklers?", r"minimum lot", r"parking minimums?", r"construction code",
+    ],
     "land_use_local": [
-        r"\bzoning\b", r"land development", r"subdivision", r"planning code", r"\bTRIDs?\b",
+        r"land development", r"subdivision", r"planning code", r"\bTRIDs?\b",
         r"tax increment", r"redevelopment authorit", r"municipal fiscal", r"public spaces?",
         r"stormwater|\bMS4\b", r"public notice|advertis(?:e|ing) .*notice",
     ],

@@ -105,7 +105,7 @@ card2 = f'''
   <p class="dek">Share of each party’s memos in each subject. Democrats filed {tot["D"]} memos, Republicans {tot["R"]}.</p>
   <div class="leg"><span><i class="sw d"></i>Share of Democratic memos</span><span><i class="sw r"></i>Share of Republican memos</span></div>
   {srows}
-  <p class="note">No Republican circulated a housing or land-use memo. Republicans joined eight housing memos as sponsors, and filed property-tax memos counted under taxes.</p>
+  <p class="note">Republicans led one housing memo, Sen. Picozzi’s elevator mandate, plus property-tax memos counted under taxes. They joined nine Democratic housing memos as sponsors.</p>
   <p class="src">Subjects from subject-area rules applied to memo titles and text, housing checked by hand; approximate. Not shown: other, ceremonial, and parks and arts. Source: palegis.us.</p>
   <img class="logo" src="assets/cpuf-logomark-color.svg" alt="">
 </section>'''

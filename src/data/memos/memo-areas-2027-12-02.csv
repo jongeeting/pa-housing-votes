@@ -606,3 +606,130 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50017,house,business_econ,1,Prohibiting Excessively Loud Commercials on Video Streaming Services,3,DR,rules
 50018,house,health_human,3,Mental Health Reporting Requirements,1,D,rules
 50019,house,labor,1,Building & Construction Trades Pre-Apprenticeship Initiative,3,DR,hand
+50020,house,govt_ethics,3,Optional Abolishment of the Office of Elected Auditor in Second Class Townships,1,R,rules
+50021,house,business_econ,1,Pay the Price You See - Junk Fee Transparency,1,D,rules
+50022,house,education,1,Full Day Kindergarten,1,D,hand
+50023,house,education,3,School District Reorganization Study,1,D,rules
+50024,house,labor,3,"Supporting Future Social Workers, Therapists, and Counselors",1,D,rules
+50025,house,education,3,School Libraries in all Public Schools,1,D,rules
+50026,house,health_human,1,Protecting Community Integration,1,D,hand
+50027,house,business_econ,1,Labeling Requirements for Lab-Grown Meat,1,D,rules
+50028,house,govt_ethics,1,Legislation for an Earlier Presidential Primary Date in Pennsylvania,1,R,rules
+50029,house,labor,1,Right to Organize,2,D,rules
+50030,house,labor,1,Right to Disconnect,1,D,hand
+50031,house,tax_budget,3,Increased Fairness of Our Income Tax System (Former HB833),10,D,rules
+50032,house,env_energy,3,Disposal of Waste Tires and Short Dumping,1,D,rules
+50033,house,env_energy,1,BPA Free Food and Beverage Containers,2,D,rules
+50034,house,env_energy,3,Maintenance of Private Lateral Lines and Municipal Water and Sewer Systems,1,D,rules
+50035,house,transport,3,Bringing Fairness to the Electric Vehicle Market,1,D,rules
+50036,house,labor,1,Artificial Intelligence’s Impact on the Workforce,2,D,rules
+50037,house,business_econ,3,Insurance Claims During Disasters (Former HB 2876),3,D,rules
+50038,house,health_human,1,Pennsylvania Orders for Life-Sustaining Treatment (POLST) (Former HB1254),5,D,hand
+50039,house,health_human,1,Improving Pennsylvanians’ Access to HIV Prevention (Former HB1301),6,D,hand
+50040,house,housing_land,3,Prohibiting Evictions During Times of Extreme Weather,1,D,phv
+50041,house,housing_land,3,Prohibiting Landlords from Charging Tenants Court Fees for Withdrawn Eviction Cases,1,D,phv
+50042,house,housing_land,1,Tangled Titles,1,D,phv
+50043,house,health_human,3,School-Based Health Centers (Former HB1376),8,D,rules
+50044,house,housing_land,3,Department of Housing and Community Development,1,D,phv
+50045,house,housing_land,1,Titling Manufactured Homes As Real Property,1,D,phv
+50046,house,govt_ethics,3,Office Spaces for Local Tax Collectors,1,D,hand
+50047,house,health_human,3,Hospital Price Transparency and Prohibition on Certain Collection Actions (Former HB1469),5,DR,rules
+50048,house,health_human,3,Preventing Opioid Overdose and Supporting Long-Term Recovery (Former HB 1721),5,DR,rules
+50049,house,business_econ,1,The Pennsylvania All-Payer Claims Database (Former HB1739),2,D,rules
+50050,house,housing_land,1,The Golden Girls Law (Former HB2109),12,DR,phv
+50051,house,education,3,Supporting Students with Pancreatic Conditions at School (Former HB2267),2,DR,rules
+50052,house,safety_justice,3,Accountability Without Barriers: Reforming Pennsylvania’s Prison Medical Co-Pay (Former HB2297),7,D,rules
+50053,senate,business_econ,3,Special License Plate to Support Mental Health Funding,1,R,rules
+50054,house,govt_ethics,3,Restoring Public Trust by Banning Gifts to Governmental Figures,4,DR,rules
+50055,house,env_energy,3,Stormwater Legislation,1,R,rules
+50056,house,education,3,School Board Member Conflicts of Interest,1,R,rules
+50057,house,tax_budget,3,Taxation on Non-Qualified Deferred Compensation Plans,1,D,hand
+50058,house,tax_budget,2,Income Tax Exemption for Social Safety Net Benefits,1,D,rules
+50059,house,govt_ethics,3,Making Election Day a Legal Holiday,1,D,rules
+50060,house,govt_ethics,1,Certificate of Nomination for Incumbent State Legislators,1,D,rules
+50061,house,govt_ethics,0,Appointees to Fill Legislative Vacancies,1,D,hand
+50062,house,govt_ethics,0,Ensuring the Safety of the General Assembly,1,D,hand
+50063,house,education,3,Providing Free School Meals for all Pennsylvania Students,3,D,rules
+50064,house,tax_budget,1,Redevelopment Assistance Capital Project (RACP) Transparency Improvements,1,D,hand
+50065,house,safety_justice,1,Let Us Pray in Peace Act (Former HB2376),10,D,hand
+50066,house,govt_ethics,3,Allowing Counties to Canvass Ballots at Multiple Offices,1,D,rules
+50067,house,env_energy,3,Protecting our Waterways from Microplastics Pollution,6,D,rules
+50068,house,business_econ,3,Protecting Consumers from Having their Health Insurance Coverage Changed During Their Contract (Former HB2648),2,DR,rules
+50069,senate,govt_ethics,2,Strengthening State Government Cybersecurity,1,R,rules
+50070,senate,govt_ethics,1,Pennsylvania Human Relations Commission Reforms,1,R,hand
+50071,house,govt_ethics,1,Stopping Insider Trading on Prediction Markets (Former HB2711),7,DR,rules
+50073,house,env_energy,1,Renewable Gasoline from Pennsylvania Hardwoods (Former HB2849),3,DR,hand
+50074,house,transport,3,Vehicle Registration Fee Waiver for Volunteer First Responders,1,D,rules
+50075,house,education,3,Nondiscrimination Policies to Protect All Students (Former HB 2873),6,D,rules
+50076,house,business_econ,3,Preventing Confusion in EMS Insurance Payments,1,D,rules
+50077,house,business_econ,1,The Family Care Act,3,D,rules
+50078,house,safety_justice,3,Fee for Municipalities on Pennsylvania State Police Coverage (Former HB2284),1,D,rules
+50079,house,tax_budget,3,Sales and Use Tax Exemption on Firearms and Ammunition (Former HB 582),1,R,rules
+50080,house,tax_budget,1,Exempting Length of Service Awards for Volunteer Firefighters from Income (Former HB1306),2,DR,rules
+50081,house,tax_budget,3,Elimination of the Personal Income Tax (Former HB 1742),1,R,rules
+50082,senate,labor,3,Wage Equity,1,D,rules
+50083,house,housing_land,3,Stabilizing Rent Prices in Pennsylvania (Former HB914),3,D,phv
+50084,senate,transport,3,Reinforcing Commercial Vehicle Safety,1,R,rules
+50085,house,ceremonial,0,Replacing the State Song,1,D,hand
+50086,house,health_human,0,Resolution to Direct LBFC to Study Blindness Services in the Commonwealth,2,DR,hand
+50087,house,business_econ,3,"Non-Motor-Powered Boat Registration, Launch Permit and License Exemption (Former HB 187)",1,R,rules
+50088,house,env_energy,3,Co-location of high voltage transmission lines along state highway rights-of-way,1,D,hand
+50089,house,business_econ,1,Keeping Privately-Owned Campgrounds Affordable,3,DR,rules
+50090,house,safety_justice,1,Tomb of the Unknown Soldier Specialty Plate,1,R,rules
+50091,senate,health_human,3,Ryan's Law - The Compassionate Access to Medical Cannabis Act,1,D,hand
+50092,senate,transport,1,Accelerating the Future of SEPTA,1,R,rules
+50093,senate,transport,1,Expanding Access to SEPTA,1,R,hand
+50094,senate,transport,1,Reauthorizing SEPTA Special Prosecutor,1,R,rules
+50095,senate,env_energy,3,Protecting Public Health From Industrial Harm: Statewide Minimum Setback for Hyperscale Data Centers,1,D,hand
+50096,senate,env_energy,3,Protecting Public Health and Ensuring Fairness by Closing Pennsylvania’s Hazardous Oil and Gas Waste Loophole,1,D,rules
+50097,house,business_econ,3,Small Business Healthcare Premiums Contribution Tax Credit,3,D,rules
+50098,senate,housing_land,1,Expansion of Elevator Access in Multi-Story Residential Buildings,1,R,phv
+50099,house,env_energy,1,Extreme Weather Recovery Act,1,D,rules
+50100,house,env_energy,3,Study on Economic Costs of Flooding of Residences and Businesses,1,D,hand
+50101,house,env_energy,1,Protecting Riparian Buffers,1,D,hand
+50102,house,env_energy,1,Studying Sustainable Building Products in Construction Projects,1,D,rules
+50103,house,env_energy,3,Close the Leachate Loophole: Keeping Radium Out of Our Drinking Water,1,D,rules
+50104,house,env_energy,3,Climate and Resilience Study,1,D,rules
+50105,house,env_energy,3,Radiation Detection at Oil and Gas Wells,1,D,rules
+50106,house,transport,3,Road Salt Management,2,D,rules
+50107,house,env_energy,1,Superfund Leaching Testing,1,D,rules
+50108,house,transport,3,Low-Emission and Zero-Emission Vehicles,1,D,rules
+50109,house,env_energy,3,Comprehensive Storm Water Management,1,D,rules
+50110,house,env_energy,1,"Creating Strict, Enforceable Controls on Data Center Development in Pennsylvania",1,D,hand
+50111,house,env_energy,1,Data Center Community Obligations and Oversight,1,D,hand
+50112,senate,env_energy,3,Electric Generation Choice Standard Offer Program Reforms,1,D,rules
+50113,house,business_econ,1,Protecting Older Pennsylvanians from Financial Exploitation,5,D,rules
+50114,house,health_human,1,The Protection of Trans Kids and their Families Act,1,D,hand
+50115,house,health_human,0,TANF Eligibility for Nonparent Families (Former HB 2695),2,D,hand
+50116,house,safety_justice,3,Oversight of Minors in Volunteer Emergency Services,1,R,rules
+50117,house,business_econ,1,Standing Up for Older Adults Who Have Been Ripped Off,5,D,hand
+50118,house,govt_ethics,3,Mandatory Retirement for Members of the General Assembly,1,D,hand
+50119,house,tax_budget,1,COLA Formula Change (Former HB2687),6,R,rules
+50120,house,education,3,School Armed Guard Protection Act (Former HB 579),1,R,rules
+50121,house,health_human,1,Early Detection Saves Lives Act: Colorectal Cancer Screening at 40,6,D,rules
+50122,house,env_energy,3,Reducing utility bills by utilizing grid-scale battery storage,3,D,rules
+50123,house,govt_ethics,3,Constitutional Amendment Recognizing Only Male and Female in Pennsylvania (Former HB 1745),1,R,rules
+50124,house,business_econ,1,Increasing Automobile Property Damage Minimums,2,DR,rules
+50125,house,business_econ,3,Protecting Pennsylvanians Who Are Trying To Quit Gambling,4,DR,rules
+50126,house,env_energy,0,Forest Fire Prevention Package,1,R,hand
+50127,senate,health_human,3,Rural Emergency Health designation,1,R,hand
+50128,senate,health_human,1,Child Lead Testing,1,R,rules
+50129,senate,business_econ,1,Athletic Trainer Compact,1,R,rules
+50130,senate,business_econ,1,Protecting the identities of PA Lottery prizewinners,1,R,rules
+50131,house,business_econ,3,Keeping Gambling Companies from Driving Pennsylvanians Deeper into Debt,4,DR,rules
+50132,house,transport,3,Protecting Tow Truck Operators on Pennsylvania Roadways,1,R,rules
+50133,house,transport,3,Legislation Amending Title 75 -- Multipurpose Agricultural Vehicles (Former HB 189),1,R,rules
+50134,house,business_econ,3,Protecting the Health of Pennsylvania Consumers in Online Gambling,4,DR,rules
+50135,house,business_econ,3,A Regulated Approach to Adult Use Marijuana Legalization in Pennsylvania,1,D,rules
+50136,senate,env_energy,3,Close the Leachate Loophole: Keeping Radium Out of Our Drinking Water,1,D,rules
+50137,house,transport,3,Modernizing Junior Driver Curfew Exceptions for School-Sponsored Activities,1,R,rules
+50138,house,govt_ethics,3,Protecting Voter Privacy and Pennsylvania Elections from Political Interference,18,D,rules
+50139,house,labor,3,Summer Youth Employment Grant Program,1,D,rules
+50140,house,business_econ,0,Micro-Enterprise Home Kitchen Operations,1,R,hand
+50141,house,health_human,0,Heartbeat Bill (Former HB 1740),1,R,hand
+50142,house,tax_budget,3,Improving Our Personal Income Tax Poverty Exemption,1,D,rules
+50143,senate,safety_justice,1,Death Penalty Repeal,2,D,hand
+50144,senate,safety_justice,1,"Ending Incarceration of Indigent Unable to Pay Fines, Fees, or Restitution",1,D,hand
+50145,senate,safety_justice,3,Parole Eligibility for Life Sentences,1,D,rules
+50146,senate,safety_justice,1,Parole Reform Study,1,D,rules
+50147,house,business_econ,1,Updates to the Entertainment Economic Enhancement Program,1,D,rules

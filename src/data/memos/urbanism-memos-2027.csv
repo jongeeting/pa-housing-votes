@@ -19,9 +19,23 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 49739,house,land_use_local,tod;tax_increment,,no,1,,Redevelopment authority flexibility in TRIDs (Powell)
 49754,house,land_use_local,tax_increment,,no,1,,More eligible projects in TIF districts (Powell)
 49727,house,land_use_local,municipal_finance,,no,1,,Preventing municipal fiscal distress: local revenue tools and tax-exempt property (Smith-Wade-El)
-49765,house,land_use_local,process,HB 375,no,1,,Subdivision and land development signage (Ciresi); adds a notice step
+49765,house,housing_supply,process,HB 375,no,1,,Subdivision and land development signage (Ciresi); adds a notice step
 49521,senate,land_use_local,process,SB 194,no,1,,Flexible public notice options beyond printed newspapers (Mastriano (R))
 49670,house,land_use_local,public_space,HB 2812,no,1,,Healthy outdoor public spaces (Parker)
 49825,house,land_use_local,stormwater,,no,1,,Restructuring MS4 stormwater fees (Pugh (R))
 50006,house,street_safety,bike_lanes,,no,1,,Parking-protected bicycle lanes; cites Dr. Barbara Friedes's death in a Center City bike lane (Neilson)
 50005,house,land_use_local,stormwater,HB 1308,no,2,,Stormwater fees: affirms municipal and authority fee power (Fleming Madsen)
+49748,senate,housing_supply,missing_middle,HB 2185; HB 2045; SB 1126,no,2,,Starter Home Zoning: duplexes to fourplexes by right (Saval Kearney)
+49710,senate,housing_supply,adu,SB 1346; HB 2186,yes,3,,ADU Reform by right (Saval Kearney Rothman R)
+49697,senate,housing_supply,occupancy,SB 1263; HB 2109,no,1,,Golden Girls Law: ends limits on unrelated roommates (Saval)
+49503,senate,housing_supply,single_stair;study,SR 348; HB 1988,no,4,,Single-Exit Stairwells study (Street Saval A. Williams Boscola)
+50014,house,housing_supply,building_code;against,HB 2010,no,1,,Fire sprinklers in new 1-2 family homes; raises costs (Scott)
+50050,house,housing_supply,occupancy,HB 2109,yes,12,,Golden Girls Law House version (Khan + 11 incl. Major R)
+50098,senate,housing_supply,building_code;against,,no,1,,More elevators in multi-story residential; raises costs (Picozzi R)
+50092,senate,transit,funding,,no,1,,Accelerating the Future of SEPTA: long-term funding (Picozzi R)
+50093,senate,transit,fares,,no,1,,Free SEPTA passes for Philly 7-12 students (Picozzi R)
+50094,senate,transit,safety,SB 140 (Act 40 of 2023),no,1,,Reauthorize SEPTA special prosecutor (Picozzi R)
+50035,house,roads_pricing_ev,ev,,no,1,,EV direct sales (Scott)
+50108,house,roads_pricing_ev,ev,,no,1,,Low- and zero-emission vehicles
+50055,house,land_use_local,stormwater,,no,1,,Stormwater legislation (R)
+50109,house,land_use_local,stormwater,,no,1,,Comprehensive stormwater management

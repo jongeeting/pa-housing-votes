@@ -44,3 +44,11 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 49946,house,subsidy,property_tax,,no,Mental illness in disabled veteran property tax exemption (Kazeem)
 50014,house,supply,building_code;against,HB 2010,no,"Requires fire sprinklers in new single- and two-family homes, repealing the 2010 exemption; raises the cost of new homes (Scott)"
 50012,house,subsidy,property_tax,HB 2153,no,"Data Center Homestead Exclusion: new data-center property tax goes to homestead relief (Olsommer, R)"
+50050,house,supply,occupancy,HB 2109; SB 1263,yes,"Golden Girls Law, House version: ends limits on unrelated roommates; Khan with 11 cosponsors incl. Major (R); HB 2109 passed House 123-78"
+50098,senate,supply,building_code;against,,no,"More elevators required in multi-story residential buildings; raises the cost of mid-rise housing (Picozzi, R)"
+50040,house,stability,eviction,,no,Prohibits evictions during extreme weather (Scott)
+50041,house,stability,eviction,,no,Landlords can't charge tenants court fees for withdrawn eviction cases (Scott)
+50042,house,stability,title,,no,Tangled titles: helps heirs clear title to family homes (Scott)
+50045,house,stability,manufactured_housing,,no,Titling manufactured homes as real property (Scott)
+50083,house,stability,rent_regulation,HB 914,no,"Rent stabilization (Prokopiak, Guenst, Gerlach)"
+50044,house,subsidy,governance,,no,Creates a state Department of Housing and Community Development (Scott)
