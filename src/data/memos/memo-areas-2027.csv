@@ -916,3 +916,114 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50330,house,transport,3,Stabilize Funding for Pennsylvania’s Aviation Industry,1,D,rules
 50331,senate,labor,1,Prohibiting Split Rates,1,D,rules
 50332,senate,govt_ethics,1,Prohibiting NDAs in Data Center Development,1,D,rules
+50333,senate,tax_budget,3,Disabled Veterans Property Tax Relief,2,R,rules
+50334,senate,transport,3,Road Safety Monitoring Systems in School Zones,1,R,rules
+50335,senate,safety_justice,3,Prison Industry Enhancement,1,R,rules
+50336,senate,business_econ,3,Veteran-Owned Business Logo,1,R,rules
+50337,house,business_econ,3,Prohibiting Political Expenditures by Corporations,4,D,rules
+50338,house,govt_ethics,3,Stopping Foreign Interference in Elections,1,D,rules
+50339,house,safety_justice,1,Improving Campaign Finance Transparency and Fairness,1,D,rules
+50340,house,labor,1,Reduce the Time it Takes to Vote,1,D,rules
+50341,house,govt_ethics,3,Increase Voter Registration Among Formerly Incarcerated Individuals,1,D,rules
+50342,house,tax_budget,1,Correctly Enforcing Pennsylvania’s Seat Belt Law for Minors,1,D,rules
+50343,house,labor,1,Ensuring Fully Staffed Polling Places,1,D,rules
+50344,house,tax_budget,3,Preventing Municipal Fiscal Distress,2,DR,rules
+50345,house,govt_ethics,3,"One Voter, One Ballot Application",1,D,rules
+50346,house,safety_justice,3,Encouraging Voter Registration Among Our Veterans,1,D,rules
+50347,house,govt_ethics,3,Implementing the Bipartisan Joint State Government Commission Report Regarding Mail-in Ballots,1,D,rules
+50348,house,govt_ethics,1,Establishing Limitations on Campaign Contributions,1,D,rules
+50349,house,govt_ethics,3,Feasibility of Computational Redistricting in Pennsylvania,1,D,rules
+50350,house,labor,1,All Hands on Deck,1,D,rules
+50351,house,govt_ethics,3,Election Website Domain Requirements,1,D,rules
+50352,house,env_energy,3,Expanding the Use of Mechanical Insulation in Energy Efficiency and Conservation Programs (Former HB 543),3,DR,rules
+50353,house,business_econ,3,Removing the State Police from the Motor License Fund,2,DR,rules
+50354,house,housing_land,3,Student Bill of Rights for Off-Campus Housing,1,D,rules
+50355,house,tax_budget,3,Extending School Budget Deadlines in State Budget Impasses,1,D,rules
+50356,house,safety_justice,3,Making Veterans Day a School Holiday,1,D,rules
+50357,house,education,3,Cross-filed School Board Petition Circulation,1,D,rules
+50358,house,safety_justice,3,Fair Criminal Record Screening (Former HB 2814),1,D,rules
+50359,house,tax_budget,1,Charter Board Representation,1,D,rules
+50360,house,education,3,One Certified Librarian per Public School Building,1,D,rules
+50361,house,tax_budget,1,Paying Down PSERS and SERS Unfunded Liabilities,1,D,rules
+50362,house,safety_justice,3,Emergency Instructional Flexibility for School Districts,1,D,rules
+50363,house,education,3,National Board Certified Teacher Pilot Grant Program,2,DR,rules
+50364,house,tax_budget,3,Repealing the Intangible Personal Property Tax Act (Act 335 of 1913),1,R,rules
+50365,house,tax_budget,3,Aligning the State Tax Code with Federal Law on Installment Sales,1,R,rules
+50366,house,govt_ethics,3,Abolishment of the Office of Elected Auditor in Second Class Townships,1,R,rules
+50367,house,business_econ,3,State Workers’ Insurance Fund Investment Authority,1,D,rules
+50368,house,tax_budget,3,Establishing a Floor for the Pennsylvania Inheritance Tax,1,R,rules
+50369,senate,safety_justice,3,Enhancing Programs for Service Member Veterans and Their Families,1,R,rules
+50370,house,govt_ethics,1,Aimee's Law - Establishing an Animal Abuse Registry,1,D,rules
+50371,house,business_econ,3,Updating Negative Options to Protect PA Consumers,1,D,rules
+50372,senate,health_human,3,Subject: Mental Health Treatment - Database for Availability of Services,1,R,rules
+50373,senate,health_human,3,Eliminating Medical Co-pays for Incarcerated Individuals,1,R,rules
+50374,senate,govt_ethics,3,Making HOAs subject to the Right-to-Know law,1,R,rules
+50375,house,business_econ,3,Providing People Transitioning from Incarceration with Drivers Licenses and Work Permits Prior to Re-Entry (formerly HB 728),1,D,rules
+50376,house,safety_justice,3,Protecting Firearms Purchase Data (former HB 483),1,R,rules
+50377,house,tax_budget,1,Study on Changing the PA General Assembly to a Part-Time Legislature (HR 77),1,R,rules
+50378,house,transport,3,Allowing Farm Vehicles to Drive at Night (former HB 313),1,R,rules
+50379,house,env_energy,3,Municipal and Emergency Responder Solar Grant Program Act,4,D,rules
+50380,house,tax_budget,3,Reduction of the Mutual Thrift Institutions Tax,1,D,rules
+50381,senate,tax_budget,3,Establishing a Supplemental Tax on Online Adult Content Purchases,1,D,rules
+50382,senate,business_econ,1,Expanding Awareness and Participation in the Blood Stem Cell Donor Registry,1,D,rules
+50383,senate,education,3,Expanding Community Access to Swimming Facilities at Pennsylvania’s Public Universities,1,D,rules
+50384,senate,health_human,1,Enhancing Child Safety in Day Care Facilities,1,D,rules
+50385,senate,health_human,3,Mental Health First Aid Student Support,1,D,rules
+50386,senate,business_econ,3,Protecting Consumer Privacy in Retail Loyalty and Data-for-Discount Programs,1,D,rules
+50387,senate,tax_budget,1,Expanding Economic Development Opportunities Through the CRIZ Program,1,D,rules
+50388,senate,safety_justice,1,Holding Artificial Intelligence Companies Accountable for Child Sexual Abuse Material,1,D,rules
+50389,senate,business_econ,1,Protecting Pennsylvania Ratepayers from the Impacts of Large-Scale Data Centers,1,D,rules
+50390,senate,transport,1,District Office Placard and Plate Issuance,1,D,rules
+50391,house,safety_justice,1,Compensation for the Wrongfully Convicted (Former HB 545),1,D,rules
+50392,house,labor,3,Resolution directing an early retirement study,1,D,rules
+50393,house,ceremonial,3,"Resolution recognizing April 18, 2027 as Erie Day in Pennsylvania",3,D,rules
+50394,house,health_human,3,Increasing Access to High-Quality Child Care and Pre-k for Working Pennsylvania Families (Former HB2527),2,D,rules
+50395,house,govt_ethics,3,Establishing an Independent Congressional Redistricting Commission,2,DR,rules
+50396,senate,safety_justice,1,Reproductive Freedom Act,2,D,rules
+50397,house,safety_justice,3,"Supporting Military Members, Veterans, and Families at Fort Indiantown Gap (Former HB1264)",6,DR,rules
+50398,senate,other,0,Ensuring Reliable Funding for Pennsylvania’s 911 System,1,D,rules
+50399,house,health_human,3,A Resolution Directing the Joint State Government Commission to conduct a Behavioral Health Crisis Study (Former HR551),1,D,rules
+50400,house,business_econ,3,Direct Support Professionals-Tax Credit (Former HB2536),1,D,rules
+50401,senate,tax_budget,3,"Exempting the First $100,000 from Being Subject to the Inheritance Tax for Family Members",1,R,rules
+50402,house,transport,3,"Supporting our Roads, Bridges, and Public Transportation (Former HB1868)",7,D,rules
+50403,house,tax_budget,1,The Institutional Assistance Grants program (Former HB2525),1,D,rules
+50404,house,ceremonial,3,"Designating October 20, 2027 as ""Pennsylvania Career Development Day"" (Former HR651)",1,D,rules
+50405,house,transport,3,Increasing Incentives for the Highway Transfer Turnback Program (Former HB1060),7,D,rules
+50406,senate,tax_budget,3,Phasing out of the Inheritance Tax for Family Members,1,R,rules
+50407,senate,govt_ethics,2,Requiring RACP Rescope Awards to Remain in Original County,1,R,rules
+50408,house,env_energy,3,Lightning Plan Community Energy,1,D,rules
+50409,senate,tax_budget,1,Reinstating Fire Trucks and Firefighting Equipment as an Eligible RACP Project,1,R,rules
+50410,house,tax_budget,3,The Child Adoption Tax Credit (Former HB 2195),2,DR,rules
+50411,senate,safety_justice,3,Support for Surviving Children of Victims of Homicide by Vehicle while DUI,1,D,rules
+50412,senate,govt_ethics,1,Food Additive Safety Act,1,D,rules
+50413,senate,tax_budget,3,Strengthening Pennsylvania’s Historic Preservation Tax Credit Program,1,D,rules
+50414,senate,transport,1,Jetsons Act,1,D,rules
+50415,senate,business_econ,3,Keystone Cannabis Act,1,D,rules
+50416,senate,health_human,1,Notification of False Negative results in Lyme Disease Lab Testing,1,D,rules
+50417,senate,safety_justice,3,"Scheduling Medetomidine as a Schedule III Controlled Substance in PA and Criminalizing the Illicit Possession, with Veterinary Use Exemptions",2,R,rules
+50418,house,business_econ,3,Reduced driver’s license and identification card fees for qualifying retirees,1,D,rules
+50419,senate,business_econ,3,Development and Deployment of Mobile Driver's Licenses and Identification Cards,1,D,rules
+50420,house,tax_budget,1,Little Tykes Act: Making Learning More Affordable for Families,4,D,rules
+50421,senate,health_human,1,PIAA Playoff Reform and Competitive Equity,1,D,rules
+50422,senate,safety_justice,3,Repealing the Statutory Cap on Pennsylvania State Police Troopers,1,D,rules
+50423,house,housing_land,1,HOA Native Landscaping (HB 1878),2,D,rules
+50424,senate,health_human,3,Medetomidine Testing in Hospitals,2,R,rules
+50425,senate,safety_justice,3,Fee Waivers for Victims of Domestic Violence,1,D,rules
+50426,house,business_econ,1,Updating Pennsylvania's Slot Machine Regulations,1,D,rules
+50427,house,safety_justice,1,Preventing Executive Agencies from Re-Interpreting Statues Enacted by the General Assembly (Formerly HB 585),1,R,rules
+50428,senate,transport,1,Establishing Sustainable Funding for Pennsylvania’s Public Transportation Systems,1,D,rules
+50429,senate,transport,3,Vehicle Recycling Titling Reform,1,D,rules
+50430,senate,tax_budget,3,Property Tax Constitutional Amendment for Seniors,1,D,rules
+50431,senate,env_energy,3,Expanding Access to Utility Customer Assistance Programs for Renters,1,D,rules
+50432,house,tax_budget,1,Electronic Lien Filing Modernization (HB 2610),2,D,rules
+50433,house,education,3,Hunting and Trapping Education in Schools,2,D,rules
+50434,senate,safety_justice,3,Alternative Sentences for Victims of Domestic & Sexual Violence,1,D,rules
+50435,house,env_energy,3,Resolution directing the Joint State Government Commission to study the feasibility and potential benefits of the development of offshore renewable energy generation systems in Lake Erie.,1,D,rules
+50436,senate,health_human,3,Medical and Geriatric Parole Justice Act,2,D,rules
+50437,senate,transport,3,Improving Roadway Safety by Increasing Line Paint Standards on State Roadways,2,R,rules
+50438,house,tax_budget,3,Establishing a Social Media Amusement Tax in Pennsylvania,1,D,rules
+50439,house,health_human,3,Child Care Affordability Program,1,D,rules
+50440,house,ceremonial,3,"Recognizing January 17, 2027, as ""Barcelona Liberty Boat Incident Day"" in Pennsylvania",1,R,rules
+50441,house,education,3,Transparency and Accountability Standards for Institutions of Higher Education,2,D,rules
+50442,senate,safety_justice,3,Expanding Access to Life-Saving Treatment Courts,4,D,rules
+50443,house,safety_justice,3,Emergency Volunteer Service Training (HB1861 2025-2026),1,R,rules

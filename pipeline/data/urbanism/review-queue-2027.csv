@@ -1,1 +1,9 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
+50405,house,roads_pricing_ev,7,roads_pricing_ev,1.00,Increasing Incentives for the Highway Transfer Turnback Program (Former HB1060)
+50334,senate,street_safety,5,street_safety,1.00,Road Safety Monitoring Systems in School Zones
+50428,senate,transit,4,transit,1.00,Establishing Sustainable Funding for Pennsylvania’s Public Transportation Systems
+50402,house,transit,3,roads_pricing_ev,0.99,"Supporting our Roads, Bridges, and Public Transportation (Former HB1868)"
+50344,house,,2,land_use_local,1.00,Preventing Municipal Fiscal Distress
+50364,house,,1,land_use_local,1.00,Repealing the Intangible Personal Property Tax Act (Act 335 of 1913)
+50378,house,,1,roads_pricing_ev,0.92,Allowing Farm Vehicles to Drive at Night (former HB 313)
+50382,senate,,1,housing_supply,0.94,Expanding Awareness and Participation in the Blood Stem Cell Donor Registry
