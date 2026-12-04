@@ -743,10 +743,10 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50155,house,education,3,Ensuring the Right to Free Speech at our Public Colleges,1,R,rules
 50156,senate,business_econ,3,Professional Nursing Law Modernization,2,DR,rules
 50157,house,safety_justice,1,The Follow the Money Act – Taking on Dark Money in Pennsylvania Politics,7,D,rules
-50158,house,housing_land,1,Building Public Wealth for the People of Pennsylvania,2,D,rules
+50158,house,housing_land,1,Building Public Wealth for the People of Pennsylvania,2,D,phv
 50159,senate,business_econ,3,DUI Relating to Medical Cannabis Use,1,R,rules
 50160,house,tax_budget,3,Limiting Interest on Medical Debt (Former HB1302),9,D,rules
-50161,house,housing_land,3,Building More Housing That Working Pennsylvanians Can Afford,8,D,rules
+50161,house,housing_land,3,Building More Housing That Working Pennsylvanians Can Afford,8,D,phv
 50162,house,env_energy,1,Keeping Forever Chemicals Off Our Playing Fields,8,DR,rules
 50164,senate,tax_budget,1,Jonny's Law - Anti-Bullying Legislation,1,R,rules
 50165,senate,tax_budget,1,EMS Reimbursement: Treat No Transport,1,R,rules
@@ -758,11 +758,11 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50171,senate,safety_justice,1,Condemning the Global Persecution and Religious Genocide of Christians,1,R,rules
 50172,senate,ceremonial,3,Designating The Day of Prayer and Fasting,1,R,rules
 50173,house,business_econ,3,Creating a Public Health Insurance Option for Pennsylvania,10,D,rules
-50174,house,housing_land,1,Putting People Before AI in Property Management,3,D,rules
+50174,house,housing_land,1,Putting People Before AI in Property Management,3,D,phv
 50175,house,business_econ,1,Josh’s Law,2,R,rules
 50176,house,transport,3,Exempting Beaver County from Vehicle Emissions Inspections,2,R,rules
 50177,house,other,0,Gold Star Family Plate Fee Removal,1,R,rules
-50178,house,tax_budget,3,Establishing a process for the pre-approval for the Disabled Veterans’ Real Estate Tax Exemption Program,1,R,rules
+50178,house,tax_budget,3,Establishing a process for the pre-approval for the Disabled Veterans’ Real Estate Tax Exemption Program,1,R,phv
 50179,house,env_energy,3,Facilitating Public Participation in Utility Rate Cases,1,D,rules
 50180,house,tax_budget,3,Third Class Cities Emergency Services Tax,1,R,rules
 50181,house,govt_ethics,1,Requiring Transparency in Data Center Development,1,D,rules
@@ -775,11 +775,11 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50188,house,tax_budget,1,Uniformity Clause Repeal,4,D,rules
 50189,house,business_econ,3,Professional License Applications—Paper Applications – Former HB 92,1,R,rules
 50190,house,ceremonial,3,Resolution designating the third week of January in 2027 as Security Technician Week,1,D,rules
-50191,house,tax_budget,3,Optional Property Tax Freeze Program (Former HB286),1,D,rules
+50191,house,tax_budget,3,Optional Property Tax Freeze Program (Former HB286),1,D,phv
 50192,house,safety_justice,1,Drink Spiking Prevention Task Force,1,D,rules
 50193,house,other,0,Amending the Childhood Blood Lead Test Act,1,D,rules
 50194,house,business_econ,1,Protecting Pennsylvanians’ Votes with Stronger Campaign Violation Penalties,1,D,rules
-50195,house,housing_land,3,Sales Tax Exemption for Affordable Housing Building Materials,1,D,rules
+50195,house,housing_land,3,Sales Tax Exemption for Affordable Housing Building Materials,1,D,phv
 50196,house,business_econ,1,Cosmetology Salons - Change in Location,1,R,rules
 50197,house,tax_budget,3,Wireless Equipment Sales Tax Exemption Clarification (Fromer HB1503),3,DR,rules
 50198,house,parks_arts,3,Creating a License Plate for the Arts,1,D,rules
@@ -807,9 +807,9 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50220,senate,business_econ,1,Protecting Pennsylvanians from the Misuse of Automated Surveillance Systems,1,D,rules
 50221,house,env_energy,3,Updating Personal Watercraft Safety Requirements in Pennsylvania,1,D,rules
 50222,house,safety_justice,1,Prohibiting Trespassing with a Drone,1,D,rules
-50223,house,housing_land,3,Increasing Affordable Housing Availability (Former HB529),1,D,rules
-50224,house,parks_arts,3,Supporting the Rehabilitation & Preservation of Historic Homes,2,DR,rules
-50225,house,housing_land,3,Affordable Housing for Moderate Income Individuals (Former HB1293),1,D,rules
+50223,house,housing_land,3,Increasing Affordable Housing Availability (Former HB529),1,D,phv
+50224,house,housing_land,3,Supporting the Rehabilitation & Preservation of Historic Homes,2,DR,phv
+50225,house,housing_land,3,Affordable Housing for Moderate Income Individuals (Former HB1293),1,D,phv
 50226,house,govt_ethics,1,Older Building Redevelopment Assistance Grant Program,1,D,rules
 50227,house,business_econ,3,Creating a Pediatric Palliative Care License (Former HB2893),3,D,rules
 50228,house,other,0,Ensuring the Review of Suspicious Elder Deaths,1,R,rules
@@ -829,13 +829,13 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50242,senate,transport,3,Recreational Vehicle Law Updates,1,D,rules
 50243,senate,safety_justice,1,Grandfamily Assistance Program,1,D,rules
 50244,senate,transport,3,Vehicle Choice,1,R,rules
-50245,senate,business_econ,3,Gaming Expansion for Property Tax Relief,1,R,rules
+50245,senate,tax_budget,3,Gaming Expansion for Property Tax Relief,1,R,phv
 50246,senate,business_econ,1,Neighborhood Assistance Program Expansion,2,DR,rules
 50247,senate,health_human,1,Preventing Childhood-Onset Food Allergies,1,R,rules
 50248,house,health_human,1,Electronic Monitoring in Long-Term Care Facilities (Esther's Law),1,R,rules
 50249,house,govt_ethics,3,Transparency in Government Authorities,1,D,rules
 50250,senate,tax_budget,3,Taxpayer Protection Act – Constitutional Amendment,1,R,rules
-50251,house,housing_land,1,Permanently Excluding Social Security COLA Increases from PTRR,1,D,rules
+50251,house,tax_budget,1,Permanently Excluding Social Security COLA Increases from PTRR,1,D,phv
 50252,house,safety_justice,3,Establishing a Uniform Approach to Remote Participation in Local Court Proceedings,3,D,rules
 50253,house,business_econ,3,Residential Hunting Licenses for Out of State College Students,1,D,rules
 50254,house,tax_budget,3,Exemption from Local Income Taxes for Non-Military Spouses of Active Duty Military,1,D,rules
@@ -872,11 +872,11 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50286,house,labor,3,Prevailing Wage in Keystone Opportunity Zones,1,D,rules
 50287,house,housing_land,1,Improving Compensation for Our Constables,1,D,rules
 50288,house,business_econ,1,Denied Claims Accountability for Insurers (previously 2611),2,D,rules
-50289,house,govt_ethics,1,Municipal Codes Enforcement Grant Program,1,D,rules
+50289,house,housing_land,1,Municipal Codes Enforcement Grant Program,1,D,phv
 50290,house,labor,3,Workers’ Comp for PTSI for 911 Dispatchers and Corrections Officers,8,D,rules
 50291,house,labor,3,Prohibiting Non-Compete Agreements for Broadcast Workers,2,D,rules
 50292,house,env_energy,1,The C.R.E.A.M Initiative,1,R,rules
-50293,house,tax_budget,3,Expanding the Disabled Veterans Real Estate Tax Exemption Program (Former HB 1257),1,D,rules
+50293,house,tax_budget,3,Expanding the Disabled Veterans Real Estate Tax Exemption Program (Former HB 1257),1,D,phv
 50294,house,tax_budget,3,"Property Tax Pension Obligation Disclosure Act (Prior HB 51, 2025-2026)",1,R,rules
 50295,house,health_human,1,"Minor Consent to Treat (Prior HB 83, 2025-2026)",1,R,rules
 50296,house,education,3,"State Board of Education Academic Standards Review Schedule (Prior HB 228, 2025-26)",1,R,rules

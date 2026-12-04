@@ -19,9 +19,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 # CPUF memos sheet (pull pa-legislature-data first); PA Housing Votes subject file for the same day
 MEMOS = os.path.expanduser("~/Projects/pa-legislature-data-2027/memos/2027")
-ASOF = "2026-12-02"
-SPAN = "Dec. 1–2, 2026"
-AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-02.csv")
+ASOF = "2026-12-03"
+SPAN = "Dec. 1–3, 2026"
+AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-03.csv")
 OUT = os.path.expanduser("~/Desktop")
 
 M = {}
@@ -62,8 +62,8 @@ def chamber_block(ch, label):
 card1 = f'''
 <section class="card" id="c1">
   <p class="kicker">PA co-sponsorship memos · {SPAN}</p>
-  <h1>Democrats wrote more than three in four memos</h1>
-  <p class="dek">{N} memos circulated in the first two days of the 2027–28 session, counted by the party of the member who circulated each one.</p>
+  <h1>Democrats wrote nearly three in four memos</h1>
+  <p class="dek">{N} memos circulated in the first three days of the 2027–28 session, counted by the party of the member who circulated each one.</p>
   <div class="big">
     <div><span class="n d-t">{tot["D"]}</span><span class="l">Democratic · {tot["D"] / N:.0%}</span></div>
     <div><span class="n r-t">{tot["R"]}</span><span class="l">Republican · {tot["R"] / N:.0%}</span></div>
@@ -105,7 +105,7 @@ card2 = f'''
   <p class="dek">Share of each party’s memos in each subject. Democrats filed {tot["D"]} memos, Republicans {tot["R"]}.</p>
   <div class="leg"><span><i class="sw d"></i>Share of Democratic memos</span><span><i class="sw r"></i>Share of Republican memos</span></div>
   {srows}
-  <p class="note">Republicans led one housing memo, Sen. Picozzi’s elevator mandate, plus property-tax memos counted under taxes. They joined nine Democratic housing memos as sponsors.</p>
+  <p class="note">Republicans led one housing memo, Sen. Picozzi’s elevator mandate, plus property-tax memos counted under taxes. They joined ten Democratic housing memos as sponsors.</p>
   <p class="src">Subjects from subject-area rules applied to memo titles and text, housing checked by hand; approximate. Not shown: other, ceremonial, and parks and arts. Source: palegis.us.</p>
   <img class="logo" src="assets/cpuf-logomark-color.svg" alt="">
 </section>'''

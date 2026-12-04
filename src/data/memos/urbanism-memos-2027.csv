@@ -39,3 +39,13 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50108,house,roads_pricing_ev,ev,,no,1,jon 2026-12-02,Low- and zero-emission vehicles
 50055,house,land_use_local,stormwater,,no,1,jon 2026-12-02,Stormwater legislation (R)
 50109,house,land_use_local,stormwater,,no,1,jon 2026-12-02,Comprehensive stormwater management
+50223,house,housing_supply,zoning_incentive,HB 529,no,1,claude 2026-12-03,Zoning update incentives for municipalities (Prokopiak)
+50166,house,street_safety,bike_rules,,no,6,claude 2026-12-03,Idaho Stop: bicyclists may treat stop signs as yield signs (Khan + 5)
+50175,house,street_safety,speed_enforcement,,no,2,claude 2026-12-03,Josh's Law: automated speed enforcement in work zones (Kozak (R) Kail (R))
+50259,house,roads_pricing_ev,ev_charging,,no,1,claude 2026-12-03,C-PACE financing for EV charging infrastructure (Ciresi)
+50265,house,roads_pricing_ev,ev,,no,1,claude 2026-12-03,Helping buyers afford hybrid and alternative fuel vehicles (Ciresi)
+50260,senate,roads_pricing_ev,road_funding;against,SB 728,no,1,claude 2026-12-03,"Eliminates the gas tax, which funds roads and bridges (Mastriano (R))"
+50314,house,land_use_local,stormwater,HB 1204,no,1,claude 2026-12-03,Stormwater responsibility (Zimmerman (R))
+50158,house,land_use_local,public_land,,no,2,claude 2026-12-03,Public wealth fund: lease state land to fund housing and transit (Khan Webster)
+50226,house,land_use_local,redevelopment,,no,1,claude 2026-12-03,Older building redevelopment grants to bring vacant downtown buildings up to code (Ciresi)
+50246,senate,land_use_local,community_development,SB 1487,yes,2,claude 2026-12-03,Neighborhood Assistance Program cap increase (N. Miller Yaw (R))

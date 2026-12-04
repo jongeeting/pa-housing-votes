@@ -52,3 +52,16 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 50045,house,stability,manufactured_housing,,no,Titling manufactured homes as real property (Scott)
 50083,house,stability,rent_regulation,HB 914,no,"Rent stabilization (Prokopiak, Guenst, Gerlach)"
 50044,house,subsidy,governance,,no,Creates a state Department of Housing and Community Development (Scott)
+50223,house,supply,zoning_incentive,HB 529,no,Zoning update incentives: state funding for municipalities that rewrite zoning to allow more housing (Prokopiak)
+50174,house,stability,tenant_protection,,no,Putting People Before AI in Property Management: tenants get a human; AI can't decide evictions alone (Khan Krajewski Griffin-Shelley)
+50161,house,subsidy,funding,,no,"Workforce Housing Loan Program: 3% loans for building, rehab and vacant-building conversion in exchange for 20 years of affordability (Khan Inglis + 6)"
+50158,house,subsidy,land_disposition,,no,Public wealth fund: keep state land in public hands and lease it to fund housing and transit (Khan Webster)
+50225,house,subsidy,funding,HB 1293,no,"Lets housing authorities build moderate-income housing, up to 120% of area median income (Prokopiak)"
+50195,house,subsidy,funding,,no,Sales tax exemption for affordable housing building materials (Prokopiak)
+50224,house,subsidy,funding,,yes,Historic preservation tax credit for owner-occupied historic homes (Ciresi James (R))
+50289,house,subsidy,funding,,no,Municipal codes enforcement grant program (Merski)
+50191,house,subsidy,property_tax,HB 286,no,Optional property tax freeze for PTRR-eligible long-time owners (Prokopiak)
+50245,senate,subsidy,property_tax,,no,Gaming expansion for property tax relief (Phillips-Hill (R))
+50251,house,subsidy,property_tax,,no,Exclude Social Security COLA increases from PTRR income (Merski)
+50178,house,subsidy,property_tax,,no,Pre-approval for the disabled veterans' real estate tax exemption (Kozak (R))
+50293,house,subsidy,property_tax,HB 1257,no,Expanding the disabled veterans' real estate tax exemption (Probst)

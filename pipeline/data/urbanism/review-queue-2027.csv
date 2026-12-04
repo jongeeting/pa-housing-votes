@@ -1,19 +1,1 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
-50166,house,street_safety,4,street_safety,1.00,Making Our Roads Safer for Bicyclists (Idaho Stop)
-50184,house,roads_pricing_ev,3,roads_pricing_ev,1.00,Extending Deadlines to Appeal Turnpike V-Tolls
-50234,house,transit,3,,0.98,Keeping School Bus Stops Away from Sex Offenders
-50259,house,roads_pricing_ev,3,roads_pricing_ev,1.00,Expanding C-PACE to Include Electric Vehicle Charging Infrastructure
-50314,house,land_use_local,3,land_use_local,1.00,"Stormwater Responsibility (prior HB 1204, 2025-2026)"
-50158,house,,2,transit,1.00,Building Public Wealth for the People of Pennsylvania
-50123,house,,1,housing_supply,0.93,Constitutional Amendment Recognizing Only Male and Female in Pennsylvania (Former HB 1745)
-50175,house,,1,street_safety,1.00,Josh’s Law
-50177,house,,1,roads_pricing_ev,0.94,Gold Star Family Plate Fee Removal
-50204,house,,1,roads_pricing_ev,1.00,Prohibiting Additional Paper Account Statement Fees
-50205,house,,1,transit,1.00,The Jake Schwab Worker Safety Bill
-50223,house,,1,housing_supply,1.00,Increasing Affordable Housing Availability (Former HB529)
-50244,senate,,1,roads_pricing_ev,1.00,Vehicle Choice
-50249,house,,1,land_use_local,1.00,Transparency in Government Authorities
-50265,house,,1,roads_pricing_ev,1.00,Helping Pennsylvanians Afford Hybrid and Alternative Fuel Vehicles
-50290,house,,1,transit,1.00,Workers’ Comp for PTSI for 911 Dispatchers and Corrections Officers
-50308,house,,1,transit,1.00,Employer Tax Credits for First Responders
-50313,house,,1,housing_supply,1.00,Reasonable Independence for Children
