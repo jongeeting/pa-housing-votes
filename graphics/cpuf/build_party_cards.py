@@ -19,9 +19,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 # CPUF memos sheet (pull pa-legislature-data first); PA Housing Votes subject file for the same day
 MEMOS = os.path.expanduser("~/Projects/pa-legislature-data-2027/memos/2027")
-ASOF = "2026-12-03"
-SPAN = "Dec. 1–3, 2026"
-AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-03.csv")
+ASOF = "2026-12-04"
+SPAN = "Dec. 1–4, 2026"
+AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-04.csv")
 OUT = os.path.expanduser("~/Desktop")
 
 M = {}
@@ -63,7 +63,7 @@ card1 = f'''
 <section class="card" id="c1">
   <p class="kicker">PA co-sponsorship memos · {SPAN}</p>
   <h1>Democrats wrote nearly three in four memos</h1>
-  <p class="dek">{N} memos circulated in the first three days of the 2027–28 session, counted by the party of the member who circulated each one.</p>
+  <p class="dek">{N:,} memos circulated in the first week of the 2027–28 session, counted by the party of the member who circulated each one.</p>
   <div class="big">
     <div><span class="n d-t">{tot["D"]}</span><span class="l">Democratic · {tot["D"] / N:.0%}</span></div>
     <div><span class="n r-t">{tot["R"]}</span><span class="l">Republican · {tot["R"] / N:.0%}</span></div>
@@ -135,7 +135,7 @@ card3 = f'''
 <section class="card" id="c3">
   <p class="kicker">PA co-sponsorship memos · {SPAN}</p>
   <h1>Where the parties meet</h1>
-  <p class="dek"><b>{len(bi)}</b> of {N} memos ({len(bi) / N:.0%}) list sponsors from both parties: {bi_d} led by Democrats, {len(bi) - bi_d} by Republicans.</p>
+  <p class="dek"><b>{len(bi)}</b> of {N:,} memos ({len(bi) / N:.0%}) list sponsors from both parties: {bi_d} led by Democrats, {len(bi) - bi_d} by Republicans.</p>
   <div class="two">
     <div><h3>Republicans who joined Democratic memos most</h3>{who}</div>
     <div><h3>Bipartisan memos by subject</h3>{subs}</div>

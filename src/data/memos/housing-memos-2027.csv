@@ -65,3 +65,8 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 50251,house,subsidy,property_tax,,no,Exclude Social Security COLA increases from PTRR income (Merski)
 50178,house,subsidy,property_tax,,no,Pre-approval for the disabled veterans' real estate tax exemption (Kozak (R))
 50293,house,subsidy,property_tax,HB 1257,no,Expanding the disabled veterans' real estate tax exemption (Probst)
+50333,senate,subsidy,property_tax,SB 133,no,"Expanding the disabled veterans' property tax exemption, constitutional amendment (Bartolotta (R) Vogel (R))"
+50430,senate,subsidy,property_tax,,no,"Lets local governments give seniors property tax relief, constitutional amendment (Flynn)"
+50444,house,subsidy,property_tax,,no,Requires counties to reassess property periodically (Mazzocco Kinkead)
+50431,senate,stability,utilities,,no,Opens utility customer assistance programs to income-qualified renters (Flynn)
+50354,house,stability,tenant_protection,,no,Student bill of rights for off-campus housing (Ciresi)

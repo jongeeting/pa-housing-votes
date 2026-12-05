@@ -916,7 +916,7 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50330,house,transport,3,Stabilize Funding for Pennsylvania’s Aviation Industry,1,D,rules
 50331,senate,labor,1,Prohibiting Split Rates,1,D,rules
 50332,senate,govt_ethics,1,Prohibiting NDAs in Data Center Development,1,D,rules
-50333,senate,tax_budget,3,Disabled Veterans Property Tax Relief,2,R,rules
+50333,senate,tax_budget,3,Disabled Veterans Property Tax Relief,2,R,phv
 50334,senate,transport,3,Road Safety Monitoring Systems in School Zones,1,R,rules
 50335,senate,safety_justice,3,Prison Industry Enhancement,1,R,rules
 50336,senate,business_econ,3,Veteran-Owned Business Logo,1,R,rules
@@ -937,7 +937,7 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50351,house,govt_ethics,3,Election Website Domain Requirements,1,D,rules
 50352,house,env_energy,3,Expanding the Use of Mechanical Insulation in Energy Efficiency and Conservation Programs (Former HB 543),3,DR,rules
 50353,house,business_econ,3,Removing the State Police from the Motor License Fund,2,DR,rules
-50354,house,housing_land,3,Student Bill of Rights for Off-Campus Housing,1,D,rules
+50354,house,housing_land,3,Student Bill of Rights for Off-Campus Housing,1,D,phv
 50355,house,tax_budget,3,Extending School Budget Deadlines in State Budget Impasses,1,D,rules
 50356,house,safety_justice,3,Making Veterans Day a School Holiday,1,D,rules
 50357,house,education,3,Cross-filed School Board Petition Circulation,1,D,rules
@@ -1013,8 +1013,8 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50427,house,safety_justice,1,Preventing Executive Agencies from Re-Interpreting Statues Enacted by the General Assembly (Formerly HB 585),1,R,rules
 50428,senate,transport,1,Establishing Sustainable Funding for Pennsylvania’s Public Transportation Systems,1,D,rules
 50429,senate,transport,3,Vehicle Recycling Titling Reform,1,D,rules
-50430,senate,tax_budget,3,Property Tax Constitutional Amendment for Seniors,1,D,rules
-50431,senate,env_energy,3,Expanding Access to Utility Customer Assistance Programs for Renters,1,D,rules
+50430,senate,tax_budget,3,Property Tax Constitutional Amendment for Seniors,1,D,phv
+50431,senate,housing_land,3,Expanding Access to Utility Customer Assistance Programs for Renters,1,D,phv
 50432,house,tax_budget,1,Electronic Lien Filing Modernization (HB 2610),2,D,rules
 50433,house,education,3,Hunting and Trapping Education in Schools,2,D,rules
 50434,senate,safety_justice,3,Alternative Sentences for Victims of Domestic & Sexual Violence,1,D,rules
@@ -1027,7 +1027,7 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50441,house,education,3,Transparency and Accountability Standards for Institutions of Higher Education,2,D,rules
 50442,senate,safety_justice,3,Expanding Access to Life-Saving Treatment Courts,4,D,rules
 50443,house,safety_justice,3,Emergency Volunteer Service Training (HB1861 2025-2026),1,R,rules
-50444,house,tax_budget,1,Requiring Periodic Property Reassessments,2,D,rules
+50444,house,tax_budget,1,Requiring Periodic Property Reassessments,2,D,phv
 50445,house,tax_budget,3,Ineligibility for School Directors with tax delinquencies (HB687 2025-2026),1,R,rules
 50446,house,labor,3,Remove the work permit requirements from the Child Labor Act (HB1726 2025-2026),1,R,rules
 50447,house,env_energy,1,Data Centers,1,D,rules

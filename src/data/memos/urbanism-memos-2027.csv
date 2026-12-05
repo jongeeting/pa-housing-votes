@@ -39,13 +39,19 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50108,house,roads_pricing_ev,ev,,no,1,jon 2026-12-02,Low- and zero-emission vehicles
 50055,house,land_use_local,stormwater,,no,1,jon 2026-12-02,Stormwater legislation (R)
 50109,house,land_use_local,stormwater,,no,1,jon 2026-12-02,Comprehensive stormwater management
-50223,house,housing_supply,zoning_incentive,HB 529,no,1,claude 2026-12-03,Zoning update incentives for municipalities (Prokopiak)
-50166,house,street_safety,bike_rules,,no,6,claude 2026-12-03,Idaho Stop: bicyclists may treat stop signs as yield signs (Khan + 5)
-50175,house,street_safety,speed_enforcement,,no,2,claude 2026-12-03,Josh's Law: automated speed enforcement in work zones (Kozak (R) Kail (R))
-50259,house,roads_pricing_ev,ev_charging,,no,1,claude 2026-12-03,C-PACE financing for EV charging infrastructure (Ciresi)
-50265,house,roads_pricing_ev,ev,,no,1,claude 2026-12-03,Helping buyers afford hybrid and alternative fuel vehicles (Ciresi)
-50260,senate,roads_pricing_ev,road_funding;against,SB 728,no,1,claude 2026-12-03,"Eliminates the gas tax, which funds roads and bridges (Mastriano (R))"
-50314,house,land_use_local,stormwater,HB 1204,no,1,claude 2026-12-03,Stormwater responsibility (Zimmerman (R))
-50158,house,land_use_local,public_land,,no,2,claude 2026-12-03,Public wealth fund: lease state land to fund housing and transit (Khan Webster)
-50226,house,land_use_local,redevelopment,,no,1,claude 2026-12-03,Older building redevelopment grants to bring vacant downtown buildings up to code (Ciresi)
-50246,senate,land_use_local,community_development,SB 1487,yes,2,claude 2026-12-03,Neighborhood Assistance Program cap increase (N. Miller Yaw (R))
+50223,house,housing_supply,zoning_incentive,HB 529,no,1,jon 2026-12-04,Zoning update incentives for municipalities (Prokopiak)
+50166,house,street_safety,bike_rules,,no,6,jon 2026-12-04,Idaho Stop: bicyclists may treat stop signs as yield signs (Khan + 5)
+50175,house,street_safety,speed_enforcement,,no,2,jon 2026-12-04,Josh's Law: automated speed enforcement in work zones (Kozak (R) Kail (R))
+50259,house,roads_pricing_ev,ev_charging,,no,1,jon 2026-12-04,C-PACE financing for EV charging infrastructure (Ciresi)
+50265,house,roads_pricing_ev,ev,,no,1,jon 2026-12-04,Helping buyers afford hybrid and alternative fuel vehicles (Ciresi)
+50260,senate,roads_pricing_ev,road_funding;against,SB 728,no,1,jon 2026-12-04,"Eliminates the gas tax, which funds roads and bridges (Mastriano (R))"
+50314,house,land_use_local,stormwater,HB 1204,no,1,jon 2026-12-04,Stormwater responsibility (Zimmerman (R))
+50158,house,land_use_local,public_land,,no,2,jon 2026-12-04,Public wealth fund: lease state land to fund housing and transit (Khan Webster)
+50226,house,land_use_local,redevelopment,,no,1,jon 2026-12-04,Older building redevelopment grants to bring vacant downtown buildings up to code (Ciresi)
+50246,senate,land_use_local,community_development,SB 1487,yes,2,jon 2026-12-04,Neighborhood Assistance Program cap increase (N. Miller Yaw (R))
+50402,house,transit,transit_funding,HB 1868,no,7,jon 2026-12-05,"Roads, bridges and public transportation funding (Brennan + 6)"
+50428,senate,transit,transit_funding,,no,1,jon 2026-12-05,Sustainable funding for public transportation (Flynn)
+50334,senate,street_safety,speed_enforcement,SB 1421,no,1,jon 2026-12-05,Automated road safety monitoring in school zones (Bartolotta (R))
+50437,senate,street_safety,road_design,,no,2,jon 2026-12-05,Line paint standards on state roads (Brooks (R) Bartolotta (R))
+50405,house,roads_pricing_ev,road_funding,HB 1060,no,7,jon 2026-12-05,Highway transfer turnback incentives (Brennan + 6)
+50344,house,land_use_local,municipal_finance,,yes,2,jon 2026-12-05,Preventing municipal fiscal distress (Smith-Wade-El Flick (R))
