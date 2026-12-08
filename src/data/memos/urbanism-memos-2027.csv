@@ -59,3 +59,6 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50458,house,transit,automated_transit,,no,1,draft 2026-12-07,Study expanding public transit with automated systems (Webster)
 50463,house,roads_pricing_ev,ev_planning,,no,1,draft 2026-12-07,Transportation electrification planning (Webster)
 50530,senate,housing_supply,tod,,no,2,draft 2026-12-07,Transit-Oriented Housing (Kearney Saval)
+50571,house,housing_supply,parking,HB 2155,no,2,draft 2026-12-08,Prohibit municipal parking minimums (Scott Inglis)
+50614,senate,housing_supply,grants,,no,1,draft 2026-12-08,Residential Economic Development District grants for large-scale housing near jobs (Picozzi R)
+50564,senate,transit,transit_funding,,no,1,draft 2026-12-08,County transportation funding options (Kearney)
