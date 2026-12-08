@@ -1131,3 +1131,93 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50547,house,housing_land,3,Assisting Municipalities in Addressing Blight and Ensuring Revitalization,1,D,phv
 50548,house,env_energy,3,"MS4 Farm Exemption Legislation (Prior HB 234 & 235, 2025-2026)",1,R,rules
 50549,house,govt_ethics,1,Ensuring Concurrent Jurisdiction on Military Installations,1,D,phv
+50550,house,safety_justice,3,Increasing Pensions for Veterans with Disabilities,1,D,rules
+50551,house,education,3,Combat to College Program,1,D,rules
+50552,house,labor,3,Protections for Employees at Warehouse Distribution Centers,1,D,rules
+50553,house,tax_budget,3,Real Estate Tax Deferral for Elderly Homeowners,1,D,rules
+50554,house,tax_budget,3,Property Tax Reform Package,6,R,rules
+50555,senate,business_econ,3,Reduced Hunting and Fishing License Fees for Law Enforcement,1,R,rules
+50556,house,housing_land,1,Ensuring Availability of Affordable Homes for Pennsylvanians,1,D,rules
+50557,house,tax_budget,3,Digital Advertising Tax,4,D,rules
+50558,house,tax_budget,1,Power of Attorney Exploitation Protection for Seniors,1,D,rules
+50559,house,housing_land,3,Amending the Taxpayer Relief Act relating to the Property Tax/Rent Rebate Program,1,D,rules
+50560,house,transport,1,Eliminating Sprinkler Stand-By Fees for Volunteer and Nonprofit First Responders,1,D,rules
+50561,house,env_energy,3,"Providing Public Utility Exemptions to Volunteer Fire Companies, EMS, Rescue Squads and Older Adult Centers",1,D,rules
+50562,house,other,0,Banning Chokeholds and Positional Asphyxia by Law Enforcement,1,D,rules
+50563,house,safety_justice,3,Banning Deceptive Tactics in Police Interrogations,1,D,rules
+50564,senate,govt_ethics,3,County Transportation Funding Options,1,D,rules
+50565,house,education,3,Parental Rights in Education (Former HB 581),1,R,rules
+50566,house,tax_budget,1,Probation Reform,1,D,rules
+50567,senate,parks_arts,3,Clarifying Pa’s Fantasy Sports Law and Raise Minimum Age to Participate in Paid Fantasy Contests,1,D,rules
+50568,house,govt_ethics,1,Prohibiting Cryptocurrency Corruption,1,D,rules
+50569,house,ceremonial,3,Recognizing January 27 as “International Holocaust Remembrance Day”,1,D,rules
+50571,house,transport,3,Prohibiting Municipal Parking Minimums,2,D,rules
+50572,house,env_energy,2,Protecting the Family Farm and Home and Simplifying the Transfer of Real Property to Heirs,1,D,rules
+50573,senate,tax_budget,1,Innovating PennDOT Project Delivery,1,R,rules
+50574,house,other,0,Protecting State Legislators’ Personal Information,2,D,rules
+50575,house,safety_justice,3,Requiring On-Site Physicians in Hospital Emergency Departments,1,D,rules
+50576,house,env_energy,1,Data Center Bill Package,1,R,rules
+50577,house,parks_arts,3,Clarifying Pennsylvania’s Fantasy Sports Law and Raising the Minimum Age to Participate in Paid Fantasy Contests,1,D,rules
+50578,house,housing_land,3,Preventing Housing Discrimination,1,D,rules
+50579,house,safety_justice,3,"Establishing the Prison Industry Enhancement (PIE) Authority to support victims, families and reduce recidivism.",1,D,rules
+50580,house,env_energy,3,Energy Efficient School Buses,1,D,rules
+50581,house,business_econ,3,Protecting Small Businesses Impacted by Road Construction,1,D,rules
+50582,house,tax_budget,3,Real Time Sales Tax Remittance,2,D,rules
+50583,house,other,0,Stopping “Digital Ghosts” Protecting Digital Identity After Death,1,D,rules
+50584,senate,env_energy,3,Protecting Pennsylvania Property Owners and Farmers Through Fair Eminent Domain Compensation,1,R,rules
+50585,house,health_human,1,Regulating AI for Children,3,D,rules
+50586,senate,education,3,Expanding Whole Milk Consumption in Pennsylvania Schools,1,R,rules
+50587,senate,other,0,Protecting Religious Worship,1,R,rules
+50588,senate,education,3,Increasing Safety for Institutions of Higher Education,1,R,rules
+50589,house,health_human,1,End of Life Options Act: Providing Compassionate End-of-Life Choices for Terminally Ill Pennsylvanians,4,D,rules
+50590,house,education,3,Combatting Antisemitism in Pennsylvania's Higher Educational System (Colleges Only) (FORMER HB 353),1,R,rules
+50591,house,safety_justice,3,"Women Veterans Day - June 12, 2027",3,DR,rules
+50592,house,tax_budget,1,Study and Report on Holocaust Curriculum and Instruction (Former HB792),1,R,rules
+50593,house,env_energy,3,Banning Utility Reconnection Fees,8,D,rules
+50594,house,education,3,Providing Holocaust Curriculum Transparency in Our Public Schools (Former HB793),1,R,rules
+50595,house,env_energy,1,Reauthorizing the General Assistance Program,4,D,rules
+50596,senate,govt_ethics,3,Democracy is Not for Sale: Stopping Corporate Super PAC Influence in Elections,1,D,rules
+50597,house,env_energy,1,Improved Child Abuse Recognition and Training Requirements,1,R,rules
+50598,house,other,0,Reforming the TANF Program,8,D,rules
+50599,house,housing_land,1,Studying the Public Assistance Benefits Cliff,1,D,rules
+50600,house,education,3,Require School Year to Begin after the Labor Day Holiday,1,D,rules
+50601,house,tax_budget,3,Child Tax Credit,4,D,rules
+50602,house,education,3,School Bus Video Monitoring,1,D,rules
+50603,house,safety_justice,1,Urging Congress to Exempt Puerto Rico from the Jones Act,1,D,rules
+50604,house,business_econ,3,Stopping Temporary License Plate Fraud,1,D,rules
+50605,house,business_econ,1,The Freedom Act,8,D,rules
+50606,senate,business_econ,1,Protecting Pennsylvanians from Scams,1,R,rules
+50607,house,tax_budget,3,Teacher Recruitment and Retention Tax Credits,1,D,rules
+50608,house,govt_ethics,3,Prohibiting Public Officials from Working for Lobbying Firms,2,D,rules
+50609,house,education,3,Hunger-Free College Campuses,2,D,rules
+50610,house,env_energy,3,Codification and Expansion of the Office of Environmental Justice,3,D,rules
+50611,house,govt_ethics,3,In-Person Early Voting and Ballot Pre-Canvassing,1,D,rules
+50612,house,safety_justice,1,Holding Local Elected Officials Accountable,1,D,rules
+50613,house,govt_ethics,3,Empowering Municipalities to Place a Moratorium on Data Center Development,1,R,rules
+50614,senate,housing_land,1,Residential Economic Development Grant Program,1,R,rules
+50615,senate,govt_ethics,3,Establishing an Independent Redistricting Commission in Pennsylvania,1,D,rules
+50616,house,safety_justice,3,Victim Notification During Prosecutorial Declination,1,D,rules
+50617,house,other,0,Authorizing Interim Action,1,D,rules
+50618,house,business_econ,2,Parade Insurance Indemnification for Elected Officials,1,R,rules
+50619,senate,health_human,1,End of Life Options Act: Providing Compassionate End-of-Life Choices for Terminally Ill Pennsylvanians,1,D,rules
+50620,house,safety_justice,1,Permanently Scheduling Nitazene Compounds,1,R,rules
+50621,senate,health_human,3,School-Based Health Center Funding,2,DR,rules
+50622,house,tax_budget,3,Protecting Pennsylvanians from Unexpected Real Estate Tax Increases,1,R,rules
+50623,senate,safety_justice,1,Eliminating the Residency Requirement for Corrections Officers,1,R,rules
+50624,house,parks_arts,3,Safety in Youth Sports,1,D,rules
+50625,house,tax_budget,2,"Promoting Transparency, Efficiency, and Saving Taxpayer Dollars by Requiring Electronic Filing of Campaign Finance Reports.",1,D,rules
+50626,house,govt_ethics,3,Constitutional Amendment Protecting the Life of the Unborn,1,R,rules
+50627,senate,labor,1,Changes to the Child Protective Services Law,1,D,rules
+50628,house,business_econ,3,Creating Firearm Eligibility Licenses,1,D,rules
+50629,house,safety_justice,1,So Every Body Can Move Act,3,D,rules
+50630,house,labor,3,Raising Workers’ Compensation Burial Benefits,4,DR,rules
+50631,house,tax_budget,3,Increasing the Research and Development Tax Credit,1,D,rules
+50632,house,env_energy,3,Farmland Preservation - Parcels Less than 10 Acres in Size,3,DR,rules
+50633,house,safety_justice,1,Post Release Supervision,1,R,rules
+50634,house,tax_budget,3,Senior Citizen Property Tax Freeze (Prior HB2727),1,R,rules
+50635,senate,health_human,3,Healthcare Workplace Violence Prevention Act,1,D,rules
+50636,house,safety_justice,3,Secure Storage of Firearms,1,D,rules
+50637,house,safety_justice,1,EMS Recruitment/Retention and Regulatory Relief (Prior HB 73),1,R,rules
+50638,house,tax_budget,1,EMS Reimbursement - Treat No Transport (Prior HB 857),1,R,rules
+50639,house,tax_budget,1,Office of EMS Commissioner,1,R,rules
+50640,house,safety_justice,3,Mandatory Jail Time for Illegal Possession of a Firearm (Former HB1508),1,R,rules
