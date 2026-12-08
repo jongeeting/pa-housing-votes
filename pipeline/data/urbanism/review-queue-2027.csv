@@ -1,1 +1,9 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
+50538,senate,transit,5,street_safety,1.00,Resolution Urging Congress to Pass American High Speed Rail Act
+50458,house,transit,4,transit,1.00,Exploring Options for Expanding Public Transit with Automated Systems
+50527,senate,roads_pricing_ev,4,roads_pricing_ev,1.00,Modernizing Electric Grid Infrastructure Through PennDOT and Turnpike Right-of-Way Co-Location
+50530,senate,transit,3,housing_supply,1.00,Transit-Oriented Housing
+50548,house,land_use_local,3,land_use_local,1.00,"MS4 Farm Exemption Legislation (Prior HB 234 & 235, 2025-2026)"
+50463,house,,2,roads_pricing_ev,1.00,Transportation Electrification Planning
+50498,house,,2,transit,1.00,Speeding up Transportation Projects with Design Build Best Value Procurement
+50484,senate,,1,transit,0.93,Fresh Food Financing Initiative
