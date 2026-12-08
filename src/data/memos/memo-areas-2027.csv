@@ -1034,3 +1034,100 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50448,house,tax_budget,1,Steel Mill Improvements and Industry Support,3,D,rules
 50449,house,education,3,Historical Display of the Creation of Law in Our Schools Act,1,R,rules
 50451,house,ceremonial,3,Recognizing June 2027 as “LGBTQ+ Pride Month”,8,D,rules
+50452,house,env_energy,3,"Supporting Farmers, Growing Pennsylvania (Former HB2468)",3,D,rules
+50453,house,business_econ,3,Guaranteed Health Insurance Coverage up to Age 26 (Former HB404),5,D,rules
+50454,house,other,0,Chimney Safety Checks in Real Estate Transfers,1,D,rules
+50455,house,housing_land,3,Supportive Housing Study,1,D,rules
+50456,house,housing_land,1,Granting First-Right-of-Refusal for Residents of Manufactured Home Communities,1,D,rules
+50457,house,housing_land,3,Assessing the Affordable Housing Development Potential of Surplus State-Owned Property,1,D,rules
+50458,house,transport,3,Exploring Options for Expanding Public Transit with Automated Systems,1,D,rules
+50459,house,business_econ,1,Limiting Bulk Billing for Internet Services,1,D,phv
+50460,house,housing_land,3,Real Estate Transfer Tax Deduction for Affordable Housing,1,D,rules
+50461,house,housing_land,1,Incentives to Build Affordable Homes,1,D,rules
+50462,house,housing_land,3,Examining “Housing First” Policies to Support Unhoused Pennsylvanians,1,D,rules
+50463,house,business_econ,1,Transportation Electrification Planning,1,D,rules
+50464,house,labor,3,Employee Misclassification Working Group,1,D,rules
+50465,house,env_energy,3,Pay Scale for Pennsylvania Game Commission Officers,1,D,rules
+50466,house,health_human,3,Guaranteeing Health and Safety Standards in Prison Kitchens,3,D,rules
+50467,house,business_econ,3,Modernizing Liquor Code Sales Hours and Establishing Event Permits,2,DR,rules
+50468,house,business_econ,3,Modernizing Liquor Code Sales Hours and Establishing Event Permits,2,DR,rules
+50469,senate,business_econ,3,Updating the Disabled Veteran Free Hunting License Program,1,R,rules
+50470,house,env_energy,3,Fish & Boat Commission: Right-to-Know Law (former HB 91),1,R,rules
+50471,house,health_human,3,Expanding the Perinatal Mental Health Workforce,4,D,rules
+50472,senate,safety_justice,3,Human Trafficking Screening of Delinquent Children,1,R,rules
+50473,house,business_econ,3,Booth Rental,1,R,phv
+50474,house,business_econ,1,Revising the Mechanics’ Lien Law of 1963,2,D,phv
+50475,house,tax_budget,3,Property Tax Installment Payments,1,R,rules
+50476,senate,tax_budget,1,Requiring DCED to Expand the CRIZ Program to More Communities,1,R,rules
+50477,senate,tax_budget,3,No Tax on Tips,1,R,rules
+50478,senate,tax_budget,3,Keeping More Inheritance Tax Proceeds Local,1,R,rules
+50479,house,labor,3,Updating the County Pension Law,2,D,rules
+50480,senate,business_econ,1,Continuing the Cleanup of Nuisance Scrap Tires,1,R,rules
+50481,senate,health_human,3,Health Care Practitioner Credential Act,1,R,rules
+50482,senate,safety_justice,1,Regulating the Practice of Leasing Dental Provider Networks,1,R,rules
+50483,senate,business_econ,1,Lactation Support Coverage,2,D,rules
+50484,senate,env_energy,1,Fresh Food Financing Initiative,1,R,rules
+50485,senate,health_human,3,Establishing a Remote Maternal Health Monitoring Program,3,DR,rules
+50486,senate,transport,3,Protecting Pennsylvania Roads Through Safety Notifications,1,D,rules
+50487,house,business_econ,3,A Bipartisan Path to Adult-Use Cannabis Legalization in Pennsylvania (HB 20),2,DR,rules
+50488,senate,business_econ,1,Airbag Fraud Prevention Act,1,D,rules
+50489,house,housing_land,3,Ending the Criminalization of Homelessness,1,D,phv
+50490,senate,safety_justice,1,Abortion Protections Package,2,D,rules
+50491,senate,transport,1,Allowing Aftermarket Brake Light Strips,1,R,rules
+50492,senate,business_econ,3,Intermunicipal Liquor License Transfer,1,R,rules
+50493,senate,business_econ,1,Assignment of Benefits,1,R,rules
+50494,senate,tax_budget,3,State Tax Credit for Volunteer Firefighters and Volunteer Emergency Medical Technicians,2,R,rules
+50495,senate,business_econ,3,Net Operating Loss for Small Business,2,R,rules
+50496,senate,env_energy,1,Workplace Accommodations for Pregnant Individuals,1,D,rules
+50497,senate,tax_budget,3,National Guard Service Tax Credit,1,R,rules
+50498,house,transport,1,Speeding up Transportation Projects with Design Build Best Value Procurement,2,DR,rules
+50499,house,ceremonial,3,Designating the Month of January 2027 as Stalking Awareness Month,1,R,rules
+50500,house,safety_justice,3,Strengthening Accountability for Public Officials Convicted of Crimes,2,D,rules
+50501,house,other,0,Banning Speculative Ticketing,1,D,rules
+50502,senate,other,0,Aimee’s Law – Establishing an Animal Abuser Registry,1,R,rules
+50503,house,ceremonial,3,Designating September 2027 as Alopecia Areata Awareness Month in Pennsylvania,1,R,rules
+50504,house,govt_ethics,1,Unraveling Socialism Act,1,R,rules
+50505,house,health_human,3,Reporting of Illegal Immigrant Health Care Costs,1,R,rules
+50506,house,ceremonial,3,Designating the Month of September 2027 as “Ovarian Cancer Awareness Month” in Pennsylvania,1,R,rules
+50507,house,education,3,Increasing the Signature Requirements for School Board Candidates,1,R,rules
+50508,senate,health_human,1,Recovery to Work Program,1,R,rules
+50509,house,env_energy,3,Electric Outage Notifications for Residents with Life-Sustaining Equipment,3,D,rules
+50510,house,labor,3,"Prevailing Wage – Raising the Threshold for Applicability (Prior HB 160, 2025-2026)",1,R,rules
+50511,house,education,3,Establishing Procedures to Protect Public School Students' Right to Read and Learn,1,D,rules
+50512,house,parks_arts,3,"Protect Women’s sports Act (HB 158, 2025-2026)",3,R,rules
+50513,house,education,3,Ensuring Lifesaving Asthma Medication is Available for Students,1,D,rules
+50514,house,education,3,Providing Employment Opportunities for Minors in Flexible Schooling Arrangements,1,R,rules
+50515,house,safety_justice,3,Post-Conviction Review for Veterans with PTSD or TBI,1,D,rules
+50516,house,education,3,ALLOW CHARTER SCHOOLS MORE THAN ONE ADDRESS,1,R,rules
+50517,house,safety_justice,1,Small Games of Chance Updates,1,R,rules
+50518,house,education,3,REMOVE CHARTER SCHOOL ENROLLMENT CAPS,1,R,rules
+50519,house,business_econ,3,Brewery Fairness in Licensing & Storage,1,R,rules
+50520,house,transport,3,Ensuring Reinstatement of CDL after Lifetime Ban: Giving Rehabilitated Commercial Truck Drivers a Second Chance,1,D,rules
+50521,house,env_energy,3,Agriculture Innovation Grant Program,1,R,rules
+50522,house,business_econ,1,Restroom Access for Pennsylvanians with Digestive Conditions in Retail Establishments,1,D,rules
+50523,house,education,1,Building a Better Future Grant Program,1,D,rules
+50524,house,env_energy,1,Protecting Pennsylvanians by Banning PFAS in Certain Products,5,DR,rules
+50525,house,labor,3,"Public Employees' Bill of Rights (prior HB 262 and HB 263, 2025-2026)",1,R,rules
+50526,house,labor,1,"Parity in Apprenticeship Ratios (HB 677, 2025-2026)",1,R,rules
+50527,senate,env_energy,3,Modernizing Electric Grid Infrastructure Through PennDOT and Turnpike Right-of-Way Co-Location,3,DR,rules
+50528,senate,env_energy,3,Abby’s Law – Electric Scooter Safety,1,D,rules
+50530,senate,housing_land,3,Transit-Oriented Housing,2,D,rules
+50531,house,safety_justice,1,Abolishing the Death Penalty,1,D,rules
+50532,house,env_energy,1,Child Abuse Prevention Month,1,R,rules
+50533,senate,safety_justice,3,Reporting Evidence of Sexual Crimes and Underaged Exploitation (RESCUE),1,R,rules
+50534,senate,tax_budget,3,Establishing Zero-Based Budgeting in Pennsylvania,4,R,rules
+50535,house,ceremonial,3,"Recognizing March 2027 as ""National Social Work Month"" in Pennsylvania",2,D,rules
+50536,senate,safety_justice,3,Prison Reform Package,1,D,rules
+50537,senate,safety_justice,1,8 Can't Wait,2,D,rules
+50538,senate,transport,3,Resolution Urging Congress to Pass American High Speed Rail Act,1,D,rules
+50539,senate,parks_arts,1,Commonwealth-Designated Cultural Districts,1,D,rules
+50540,house,ceremonial,3,"Recognizing August 21, 2027 as ""National Senior Citizen Day""",1,R,rules
+50541,house,labor,3,Equitable eligibility standards for Unemployment Compensation (prior HB 1692),1,R,rules
+50542,house,ceremonial,3,"Recognizing March 2027 as ""National Women's History Month"" in Pennsylvania",1,D,rules
+50543,house,parks_arts,3,State Parks and Forests Attempted Suicide Legislation,1,R,rules
+50544,house,ceremonial,3,"Recognizing April 2027 as ""Financial Literacy Month"" in Pennsylvania",1,D,rules
+50545,house,labor,3,"Amend the Child Labor Act (prior HB 2481, Gaydos)",1,R,rules
+50546,house,transport,1,Joey’s Law,1,R,rules
+50547,house,housing_land,3,Assisting Municipalities in Addressing Blight and Ensuring Revitalization,1,D,phv
+50548,house,env_energy,3,"MS4 Farm Exemption Legislation (Prior HB 234 & 235, 2025-2026)",1,R,rules
+50549,house,govt_ethics,1,Ensuring Concurrent Jurisdiction on Military Installations,1,D,phv
