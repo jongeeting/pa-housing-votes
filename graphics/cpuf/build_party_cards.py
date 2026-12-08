@@ -18,11 +18,11 @@ from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 # CPUF memos sheet (pull pa-legislature-data first); PA Housing Votes subject file for the same day
-MEMOS = os.path.expanduser("~/Projects/pa-legislature-data-2027/memos/2027")
-ASOF = "2026-12-04"
-SPAN = "Dec. 1–4, 2026"
-AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-04.csv")
-OUT = os.path.expanduser("~/Desktop")
+MEMOS = os.environ.get("CPUF_MEMOS", os.path.expanduser("~/Projects/pa-legislature-data-2027/memos/2027"))
+ASOF = "2026-12-07"
+SPAN = "Dec. 1–7, 2026"
+AREAS = os.path.join(ROOT, "src", "data", "memos", "memo-areas-2027-12-07.csv")
+OUT = os.environ.get("CARDS_OUT", os.path.expanduser("~/Desktop"))
 
 M = {}
 for f in glob.glob(os.path.join(MEMOS, "*.toml")):
@@ -63,7 +63,7 @@ card1 = f'''
 <section class="card" id="c1">
   <p class="kicker">PA co-sponsorship memos · {SPAN}</p>
   <h1>Democrats wrote nearly three in four memos</h1>
-  <p class="dek">{N:,} memos circulated in the first week of the 2027–28 session, counted by the party of the member who circulated each one.</p>
+  <p class="dek">{N:,} memos circulated Dec. 1–7, the first days of the 2027–28 session, counted by the party of the member who circulated each one.</p>
   <div class="big">
     <div><span class="n d-t">{tot["D"]}</span><span class="l">Democratic · {tot["D"] / N:.0%}</span></div>
     <div><span class="n r-t">{tot["R"]}</span><span class="l">Republican · {tot["R"] / N:.0%}</span></div>

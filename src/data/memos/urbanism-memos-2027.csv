@@ -55,3 +55,7 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50437,senate,street_safety,road_design,,no,2,jon 2026-12-05,Line paint standards on state roads (Brooks (R) Bartolotta (R))
 50405,house,roads_pricing_ev,road_funding,HB 1060,no,7,jon 2026-12-05,Highway transfer turnback incentives (Brennan + 6)
 50344,house,land_use_local,municipal_finance,,yes,2,jon 2026-12-05,Preventing municipal fiscal distress (Smith-Wade-El Flick (R))
+50538,senate,transit,high_speed_rail,,no,1,draft 2026-12-07,Resolution urging Congress to pass the American High Speed Rail Act (Street)
+50458,house,transit,automated_transit,,no,1,draft 2026-12-07,Study expanding public transit with automated systems (Webster)
+50463,house,roads_pricing_ev,ev_planning,,no,1,draft 2026-12-07,Transportation electrification planning (Webster)
+50530,senate,housing_supply,tod,,no,2,draft 2026-12-07,Transit-Oriented Housing (Kearney Saval)
