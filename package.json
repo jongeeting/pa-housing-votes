@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "type-check": "astro check"
+    "type-check": "astro check",
+    "dev:review": "bun db/dev-server.ts"
   },
   "dependencies": {
     "@astrojs/react": "^4.2.0",

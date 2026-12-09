@@ -46,6 +46,10 @@ import Layout from "@/layouts/Layout.astro";
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   let me = null;
   let items = [];
+  let catalog = [];
+  const loadCatalog = async () => {
+    if (!catalog.length) catalog = await (await fetch("/review/catalog.json")).json();
+  };
 
   async function api(path, opts = {}) {
     const res = await fetch("/api/" + path, {
@@ -118,6 +122,7 @@ import Layout from "@/layouts/Layout.astro";
 
   // ---------- admin ----------
   async function showAdmin() {
+    await loadCatalog();
     const { reviewers } = await api("admin/reviewers");
     const el = $("admin");
     el.hidden = false;
@@ -131,13 +136,16 @@ import Layout from "@/layouts/Layout.astro";
           <label><input type="checkbox" name="is_admin"> admin</label> <button>Add reviewer</button></p></form>
 
         <h3>Track an item</h3>
+        <p><small>Pick a bill or memo we already have, or type your own for a draft or concept memo.</small></p>
         <form id="track"><p>
+          <input name="pick" list="catalog-list" placeholder="Search bills and memos" size="40" autocomplete="off"><br>
           <select name="kind"><option value="bill">Bill</option><option value="memo">Memo</option><option value="draft">Our draft</option><option value="concept">Concept memo</option></select>
           <input name="ref" placeholder="HB2186 or drafts/adu.md" required>
           <input name="topic" placeholder="topic, e.g. adu" required>
           <input name="title" placeholder="Title" required size="30">
           <input name="doc_url" placeholder="Google Doc link (optional)" size="30">
-          <button>Track</button></p></form>
+          <button>Track</button></p>
+          <datalist id="catalog-list">${catalog.map((c) => `<option value="${esc(c.label)} — ${esc(c.title.replace(c.label + " — ", ""))}"></option>`).join("")}</datalist></form>
 
         <h3>Open a review round</h3>
         <form id="open-round"><p>
@@ -154,7 +162,13 @@ import Layout from "@/layouts/Layout.astro";
       done(() => api(`admin/reviewers/${b.dataset.toggle}/active`, { body: { active: b.dataset.active === "1" } }), "Updated.")));
     $("add-reviewer").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target);
       done(() => api("admin/reviewers", { body: { name: f.get("name"), email: f.get("email"), is_admin: f.get("is_admin") === "on" } }), "Reviewer added. They can sign in with their email."); });
-    $("track").addEventListener("submit", (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target));
+    $("track").elements.pick.addEventListener("change", (e) => {
+      const hit = catalog.find((c) => `${c.label} — ${c.title.replace(c.label + " — ", "")}` === e.target.value);
+      if (!hit) return;
+      const f = $("track").elements;
+      f.kind.value = hit.kind; f.ref.value = hit.ref; f.topic.value = hit.topic; f.title.value = hit.title;
+    });
+    $("track").addEventListener("submit", (e) => { e.preventDefault(); const { pick, ...f } = Object.fromEntries(new FormData(e.target));
       done(() => api("admin/track", { body: f }), "Tracked."); });
     $("open-round").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target);
       done(() => api("admin/rounds", { body: { item_id: Number(f.get("item_id")), closes_at: new Date(f.get("closes")).toISOString(), question: f.get("question") } }), "Round opened."); });
@@ -166,7 +180,19 @@ import Layout from "@/layouts/Layout.astro";
     $("admin").hidden = true;
     const el = $("round");
     el.hidden = false;
+    await loadCatalog();
     const { me: who, round, mine, results } = await api("rounds/" + id);
+    const facts = catalog.find((c) => c.ref === round.ref)?.facts;
+    const about = facts ? `<details open><summary><b>About this ${facts.status === "memo" ? "memo" : "bill"}</b></summary>
+      <p>${esc(facts.description)}</p>
+      <ul>
+        ${facts.sponsors ? `<li>Sponsors: ${esc(facts.sponsors)}</li>` : ""}
+        <li>${esc(facts.chamber)}${facts.session ? `, ${esc(facts.session)}` : ""}${facts.status ? ` · status: ${esc(String(facts.status).replace(/_/g, " "))}` : ""}${facts.committee ? ` · ${esc(facts.committee)}` : ""}</li>
+        ${facts.lastAction ? `<li>Latest: ${esc(facts.lastAction)}</li>` : ""}
+        ${facts.prior?.length ? `<li>Earlier versions: ${facts.prior.map(esc).join(", ")}</li>` : ""}
+        ${facts.billTextUrl ? `<li><a href="${esc(facts.billTextUrl)}" target="_blank" rel="noopener">Read the bill text (PDF)</a></li>` : ""}
+        ${facts.sourceUrl ? `<li><a href="${esc(facts.sourceUrl)}" target="_blank" rel="noopener">Bill page on palegis.us</a></li>` : ""}
+      </ul></details>` : "";
     me = who;
     $("me").textContent = `Signed in as ${me.name}${me.is_admin ? " (admin)" : ""}.`;
     const open = round.status === "open" && new Date(round.closes_at) > new Date();
@@ -175,6 +201,7 @@ import Layout from "@/layouts/Layout.astro";
       <p><a href="#">&larr; All items</a></p>
       <h2>${esc(round.title)} <small>${esc(round.ref)}</small></h2>
       ${round.question ? `<p><b>Decision needed:</b> ${esc(round.question)}</p>` : ""}
+      ${about}
       <p><small>${open ? "Closes " + new Date(round.closes_at).toLocaleString() : "Round " + round.status}</small></p>
       ${round.doc_url ? `<p><a href="${esc(round.doc_url)}" target="_blank" rel="noopener">Open the document to comment on lines</a></p>` : ""}
       ${round.outcome ? `<p><b>Decided: ${esc(POS[round.outcome])}.</b> ${esc(round.rationale ?? "")} ${esc(round.amendments ?? "")}</p>` : ""}

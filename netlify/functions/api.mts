@@ -78,7 +78,9 @@ export default async (req: Request) => {
           await sql`
             insert into login_codes (email, code_hash, expires_at)
             values (${email}, ${sha(`${email}:${code}`)}, now() + interval '10 minutes')`;
-          await sendCode(email, code);
+          // Local development only (db/dev-server.ts sets this; Netlify never does): print instead of emailing.
+          if (process.env.DEV_PRINT_CODES === "1") console.log(`[dev] sign-in code for ${email}: ${code}`);
+          else await sendCode(email, code);
         }
       }
       return json({ ok: true });
