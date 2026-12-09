@@ -40,9 +40,21 @@ export default async (req: Request, _ctx: Context) => {
   const body = method === "GET" ? {} : await req.json().catch(() => ({}));
 
   try {
+    // GET /api/health -> are the env vars present, and can we reach the database? (no values)
+    if (path[0] === "health") {
+      let db = "unreachable";
+      try { await sql`select 1`; db = "ok"; } catch { /* leave as unreachable */ }
+      return json({ database_url_set: !!process.env.DATABASE_URL, admin_key_set: !!process.env.ADMIN_KEY, db });
+    }
+
     // ---- admin ----
     if (path[0] === "admin") {
-      if (!isAdmin(req)) return json({ error: "admin key required" }, 401);
+      if (!isAdmin(req)) {
+        // Diagnostic (no secret values): why was the key refused?
+        const want = process.env.ADMIN_KEY ?? "";
+        const got = req.headers.get("x-admin-key") ?? "";
+        return json({ error: "admin key required", configured: want.length > 0, sent: got.length > 0, same_length: got.length === want.length }, 401);
+      }
 
       // POST /api/admin/reviewers {name, email} -> personal link token (shown once)
       if (path[1] === "reviewers" && method === "POST") {
