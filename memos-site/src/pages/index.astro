@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import MemoBrowser from "../../../src/components/MemoBrowser.astro";
+import feed from "../../../src/data/memos/memos-feed-2027.json";
+import { NAME } from "../site";
+
+const memos = feed as { date: string; housing: string }[];
+const nHousing = memos.filter((m) => !!m.housing).length;
+const latest = memos[0]?.date ?? "";
+const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+---
+
+<Layout>
+  <header class="page-header">
+    <div class="page-header__inner">
+      <h1>{NAME}</h1>
+      <p class="page-header__lede">
+        Before introducing a bill, a Pennsylvania legislator circulates a memo asking colleagues to sign on. It is the
+        first public sign of a bill. {memos.length.toLocaleString()} memos so far this session, through {fmt(latest)}.
+        Search by topic, sponsor or party. {nHousing} housing memos are reviewed by hand.
+      </p>
+    </div>
+  </header>
+  <MemoBrowser />
+</Layout>
