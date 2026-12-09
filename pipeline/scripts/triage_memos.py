@@ -18,6 +18,10 @@ Nothing here is fetched. For every memo CPUF has:
 
   urbanism  pipeline/data/urbanism/review-queue-<session>.csv, from classify_urbanism.py.
 
+  feed      src/data/memos/memos-feed-<session>.json
+            Every memo with its housing lane, urbanism lane and subject area, for the /memos page.
+            Rebuilt on every run from the files above; nothing in it is hand-edited.
+
 Run by .github/workflows/memo-triage.yml after each CPUF memo refresh. Standard library only.
 """
 from __future__ import annotations
@@ -26,6 +30,7 @@ import argparse
 import collections
 import csv
 import glob
+import json
 import os
 import re
 import subprocess
@@ -185,6 +190,39 @@ def housing_queue(memos: dict, session: str) -> tuple[list[dict], str]:
     return queue, check
 
 
+def read_rows(path: str) -> dict[str, dict]:
+    if not os.path.exists(path):
+        return {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        return {r["memo_id"]: r for r in csv.DictReader(fh)}
+
+
+def build_feed(cpuf: str, memos: dict, session: str) -> int:
+    """Write the memo list the /memos page filters: one row per memo, newest first."""
+    with open(os.path.join(cpuf, "taxonomy", "shared_areas.csv"), newline="", encoding="utf-8") as fh:
+        area_name = {r["area_id"]: r["area"] for r in csv.DictReader(fh)}
+    areas = read_rows(os.path.join(MEMOS_DIR, f"memo-areas-{session}.csv"))
+    housing = read_rows(os.path.join(MEMOS_DIR, f"housing-memos-{session}.csv"))
+    urbanism = read_rows(os.path.join(MEMOS_DIR, f"urbanism-memos-{session}.csv"))
+    rows = []
+    for i, m in memos.items():
+        sp = sorted(m.get("sponsors", []), key=lambda s: s.get("seq", 0))
+        area = areas.get(i, {}).get("area_id", "other")
+        rows.append({
+            "id": i, "ch": m["chamber"][0], "date": m.get("circulated_date", ""), "title": m["title"],
+            "sp": [[s.get("palegis_name", ""), s.get("party", "?")] for s in sp],
+            "area": area, "areaName": area_name.get(area, area),
+            "housing": housing[i]["lane"] if i in housing else "",
+            "urb": urbanism[i]["lane"] if i in urbanism else "",
+        })
+    rows.sort(key=lambda r: (r["date"], int(r["id"])), reverse=True)
+    out = os.path.join(MEMOS_DIR, f"memos-feed-{session}.json")
+    with open(out, "w", encoding="utf-8") as fh:
+        json.dump(rows, fh, ensure_ascii=False, separators=(",", ":"))
+        fh.write("\n")
+    return len(rows)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--cpuf", required=True, help="a checkout of phila-urban-future/pa-legislature-data")
@@ -194,12 +232,14 @@ def main():
 
     added = subject_areas(a.cpuf, memos, a.session)
     queue, check = housing_queue(memos, a.session)
+    n_feed = build_feed(a.cpuf, memos, a.session)
     urb = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "scripts", "classify_urbanism.py"),
                           "--memos", os.path.join(a.cpuf, "memos", a.session), "--session", a.session],
                          capture_output=True, text=True, check=True).stdout
 
     lines = [f"## Memo triage, session {a.session}", "",
              f"- {len(memos)} memos in CPUF; {len(added)} new, given a subject by rule",
+             f"- memo feed for the site: {n_feed} memos",
              f"- housing review queue: {len(queue)} memos ({check})",
              f"- urbanism: {next((l.strip() for l in urb.splitlines() if l.startswith("review queue")), "no output")}"]
     if queue:

@@ -3,7 +3,8 @@
 # CPUF's memos workflow (phila-urban-future/pa-legislature-data) harvests palegis at :17 past the
 # hour. Half an hour later this reads CPUF's committed memos, gives each new memo a subject by
 # CPUF's rules, and rewrites the housing and urbanism review queues (pipeline/scripts/triage_memos.py).
-# It commits only when something changed, with [skip netlify] since the site doesn't read these files.
+# It commits only when something changed. The /memos page reads src/data/memos/memos-feed-*.json, so
+# that commit deploys the site.
 #
 # Nothing here labels a memo as housing or urbanism: those calls are Jon's, made by moving a queued
 # memo into housing-memos / urbanism-memos (accept) or the matching exclusions file (reject).
@@ -64,7 +65,7 @@ jobs:
           fi
           git config user.name "phv-triage-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Memo triage $(date -u +%Y-%m-%dT%H:%MZ) [skip netlify]"
+          git commit -m "Memo triage $(date -u +%Y-%m-%dT%H:%MZ)"
           for attempt in 1 2 3; do
             git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
             sleep 10
