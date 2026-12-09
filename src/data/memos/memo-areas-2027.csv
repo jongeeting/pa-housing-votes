@@ -1141,7 +1141,7 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50557,house,tax_budget,3,Digital Advertising Tax,4,D,rules
 50558,house,tax_budget,1,Power of Attorney Exploitation Protection for Seniors,1,D,rules
 50559,house,housing_land,3,Amending the Taxpayer Relief Act relating to the Property Tax/Rent Rebate Program,1,D,rules
-50560,house,transport,1,Eliminating Sprinkler Stand-By Fees for Volunteer and Nonprofit First Responders,1,D,rules
+50560,house,safety_justice,1,Eliminating Sprinkler Stand-By Fees for Volunteer and Nonprofit First Responders,1,D,phv
 50561,house,env_energy,3,"Providing Public Utility Exemptions to Volunteer Fire Companies, EMS, Rescue Squads and Older Adult Centers",1,D,rules
 50562,house,other,0,Banning Chokeholds and Positional Asphyxia by Law Enforcement,1,D,rules
 50563,house,safety_justice,3,Banning Deceptive Tactics in Police Interrogations,1,D,rules
@@ -1151,8 +1151,8 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50567,senate,parks_arts,3,Clarifying Pa’s Fantasy Sports Law and Raise Minimum Age to Participate in Paid Fantasy Contests,1,D,rules
 50568,house,govt_ethics,1,Prohibiting Cryptocurrency Corruption,1,D,rules
 50569,house,ceremonial,3,Recognizing January 27 as “International Holocaust Remembrance Day”,1,D,rules
-50571,house,transport,3,Prohibiting Municipal Parking Minimums,2,D,rules
-50572,house,env_energy,2,Protecting the Family Farm and Home and Simplifying the Transfer of Real Property to Heirs,1,D,rules
+50571,house,housing_land,3,Prohibiting Municipal Parking Minimums,2,D,phv
+50572,house,housing_land,2,Protecting the Family Farm and Home and Simplifying the Transfer of Real Property to Heirs,1,D,phv
 50573,senate,tax_budget,1,Innovating PennDOT Project Delivery,1,R,rules
 50574,house,other,0,Protecting State Legislators’ Personal Information,2,D,rules
 50575,house,safety_justice,3,Requiring On-Site Physicians in Hospital Emergency Departments,1,D,rules

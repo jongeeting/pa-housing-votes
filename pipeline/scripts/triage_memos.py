@@ -52,9 +52,16 @@ HOUSING = {
     ],
     "subsidy": [
         r"affordable housing", r"first[- ]time home ?buyers?|homebuyers?|down ?payment", r"housing (?:trust|fund)",
-        r"property tax (?:relief|rebate|freeze)|homestead", r"home (?:repair|preservation)", r"housing authorit",
-        r"low[- ]income housing|\bLIHTC\b", r"tax increment|\bTRIDs?\b", r"land banks?", r"department of housing",
-        r"property tax", r"rent rebate", r"real estate tax", r"housing (?:affordability|commissioners?)", r"codes? enforcement",
+        r"home (?:repair|preservation)", r"housing authorit", r"low[- ]income housing|\bLIHTC\b", r"land banks?",
+        r"department of housing", r"housing (?:affordability|commissioners?)", r"codes? enforcement",
+    ],
+    "financing": [
+        r"tax increment|\bTRIDs?\b", r"(?:housing|home|mortgage|builders?) loans?",
+        r"homebuyers? savings",
+    ],
+    "property_tax": [
+        r"property tax (?:relief|rebate|freeze)|homestead", r"property tax", r"rent rebate", r"real estate tax",
+        r"reassess",
     ],
 }
 # Title words that look like housing but usually aren't: each hit subtracts 2.

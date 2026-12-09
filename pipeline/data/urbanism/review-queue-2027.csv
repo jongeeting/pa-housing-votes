@@ -1,12 +1,1 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
-50573,senate,roads_pricing_ev,4,transit,1.00,Innovating PennDOT Project Delivery
-50571,house,roads_pricing_ev,3,,1.00,Prohibiting Municipal Parking Minimums
-50580,house,transit,3,,1.00,Energy Efficient School Buses
-50602,house,transit,3,street_safety,1.00,School Bus Video Monitoring
-50486,senate,,2,roads_pricing_ev,0.93,Protecting Pennsylvania Roads Through Safety Notifications
-49985,house,,1,roads_pricing_ev,0.95,Fee Waivers for Victims of Domestic Violence
-50425,senate,,1,roads_pricing_ev,0.95,Fee Waivers for Victims of Domestic Violence
-50557,house,,1,land_use_local,1.00,Digital Advertising Tax
-50564,senate,,1,transit,1.00,County Transportation Funding Options
-50614,senate,,1,land_use_local,1.00,Residential Economic Development Grant Program
-50618,house,,1,land_use_local,0.94,Parade Insurance Indemnification for Elected Officials
