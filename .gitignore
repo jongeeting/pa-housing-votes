@@ -15,3 +15,4 @@ pipeline/data/cache/
 pipeline/data/scan-results/
 pipeline/uv.lock
 *.pyc
+.neon

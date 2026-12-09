@@ -1,0 +1,120 @@
+---
+import Layout from "@/layouts/Layout.astro";
+---
+
+<Layout title="Bill review tracker — PA Housing Votes">
+  <header class="page-header">
+    <div class="page-header__inner">
+      <h1>Bill review tracker</h1>
+      <p class="page-header__lede" id="who">Open this page from your personal link.</p>
+    </div>
+  </header>
+
+  <section class="page-notes" id="app" hidden>
+    <div id="list"></div>
+    <div id="round" hidden></div>
+  </section>
+  <p class="page-notes" id="msg"></p>
+</Layout>
+
+<script is:inline>
+  const POS = {
+    endorse: "Endorse",
+    amend: "Endorse with amendments",
+    oppose: "Oppose",
+    watch: "Keep watching",
+    not_sure: "Not sure",
+  };
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // Personal link: /review/?t=<token>. Keep it in localStorage, then strip it from the URL.
+  const q = new URLSearchParams(location.search);
+  if (q.get("t")) {
+    localStorage.setItem("review-token", q.get("t"));
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
+  const token = localStorage.getItem("review-token");
+
+  async function api(path, opts = {}) {
+    const res = await fetch("/api/" + path, {
+      ...opts,
+      headers: { authorization: "Bearer " + token, "content-type": "application/json" },
+      body: opts.body ? JSON.stringify(opts.body) : undefined,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw Object.assign(new Error(data.error || res.status), { status: res.status });
+    return data;
+  }
+
+  async function showList() {
+    $("round").hidden = true;
+    $("list").hidden = false;
+    const { me, items } = await api("tracker");
+    $("who").textContent = `Signed in as ${me.name}.`;
+    let topic = "";
+    $("list").innerHTML =
+      `<table><thead><tr><th>Item</th><th>Status</th><th>Closes</th><th>Votes</th><th>Decision</th></tr></thead><tbody>` +
+      items
+        .map((i) => {
+          const head = i.topic !== topic ? `<tr><th colspan="5">${esc((topic = i.topic).replace(/_/g, " "))}</th></tr>` : "";
+          const title = i.round_id ? `<a href="#r${i.round_id}">${esc(i.title)}</a>` : esc(i.title);
+          return `${head}<tr><td>${title}<br><small>${esc(i.ref)}</small></td><td>${esc(i.round_status ?? i.status)}</td>
+            <td>${i.closes_at ? new Date(i.closes_at).toLocaleDateString() : ""}</td><td>${i.votes ?? ""}</td><td>${esc(i.outcome ?? "")}</td></tr>`;
+        })
+        .join("") +
+      `</tbody></table>`;
+  }
+
+  async function showRound(id) {
+    $("list").hidden = true;
+    const el = $("round");
+    el.hidden = false;
+    const { round, mine, results } = await api("rounds/" + id);
+    const open = round.status === "open" && new Date(round.closes_at) > new Date();
+    const totals = results.totals.map((t) => `<li>${POS[t.position]}: <b>${t.n}</b></li>`).join("");
+    el.innerHTML = `
+      <p><a href="#">&larr; All items</a></p>
+      <h2>${esc(round.title)} <small>${esc(round.ref)}</small></h2>
+      ${round.question ? `<p><b>Decision needed:</b> ${esc(round.question)}</p>` : ""}
+      ${round.doc_url ? `<p><a href="${esc(round.doc_url)}" target="_blank" rel="noopener">Open the document to comment on lines</a></p>` : ""}
+      ${round.outcome ? `<p><b>Decided: ${esc(round.outcome)}.</b> ${esc(round.rationale ?? "")} ${esc(round.amendments ?? "")}</p>` : ""}
+      <h3>${open ? "Your vote" : "Round closed"}</h3>
+      <form id="vote">
+        ${Object.entries(POS).map(([k, v]) => `<label><input type="radio" name="position" value="${k}" ${mine?.position === k ? "checked" : ""} ${open ? "" : "disabled"}> ${v}</label><br>`).join("")}
+        <textarea name="note" rows="3" placeholder="Which amendment, or why?" ${open ? "" : "disabled"}>${esc(mine?.note ?? "")}</textarea>
+        <p id="saved"></p>
+      </form>
+      <h3>Live results</h3><ul>${totals || "<li>No votes yet.</li>"}</ul>
+      ${results.people.length ? `<ul>${results.people.map((p) => `<li>${esc(p.name)}: ${POS[p.position]}${p.note ? ` &mdash; ${esc(p.note)}` : ""}</li>`).join("")}</ul>` : ""}`;
+
+    const vote = $("vote");
+    let timer;
+    const save = () => {
+      clearTimeout(timer);
+      timer = setTimeout(async () => {
+        const f = new FormData(vote);
+        if (!f.get("position")) return;
+        try {
+          await api(`rounds/${id}/vote`, { method: "POST", body: { position: f.get("position"), note: f.get("note") || null } });
+          $("saved").textContent = "Saved. Answers save as you go; there is no submit button.";
+        } catch (e) { $("saved").textContent = e.message; }
+      }, 400);
+    };
+    vote.addEventListener("input", save);
+  }
+
+  async function route() {
+    try {
+      const m = location.hash.match(/^#r(\d+)$/);
+      m ? await showRound(m[1]) : await showList();
+      $("app").hidden = false;
+      $("msg").textContent = "";
+    } catch (e) {
+      $("app").hidden = true;
+      $("msg").textContent = e.status === 401 ? "That link didn't work. Ask an admin for a fresh personal link." : "Something went wrong: " + e.message;
+    }
+  }
+  if (!token) $("msg").textContent = "Open this page from your personal link.";
+  else { addEventListener("hashchange", route); route(); }
+</script>

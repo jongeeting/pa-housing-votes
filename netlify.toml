@@ -33,3 +33,15 @@
 
 # Bun.lockb at the repo root isn't useful to Netlify (uses Node tools)
 # but the bun.lock IS — leave the package manager autodetection alone.
+
+# Internal review tool: keep the page and API out of search engines and caches.
+[[headers]]
+  for = "/review/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
