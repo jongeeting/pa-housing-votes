@@ -6,13 +6,29 @@ import Layout from "@/layouts/Layout.astro";
   <header class="page-header">
     <div class="page-header__inner">
       <h1>Bill review tracker</h1>
-      <p class="page-header__lede" id="who">Open this page from your personal link.</p>
+      <p class="page-header__lede" id="who">For the PA housing brain trust.</p>
     </div>
   </header>
 
+  <section class="page-notes" id="signin" hidden>
+    <h2>Sign in</h2>
+    <form id="email-form">
+      <p><label>Your email <input type="email" name="email" required autocomplete="email"></label>
+      <button>Send me a code</button></p>
+    </form>
+    <form id="code-form" hidden>
+      <p>We sent a six-digit code to <b id="sent-to"></b>. It expires in 10 minutes.</p>
+      <p><label>Code <input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="8" required></label>
+      <button>Sign in</button></p>
+    </form>
+    <p id="signin-msg"></p>
+  </section>
+
   <section class="page-notes" id="app" hidden>
+    <p><small id="me"></small> <a href="#" id="logout">Sign out</a></p>
     <div id="list"></div>
     <div id="round" hidden></div>
+    <div id="admin" hidden></div>
   </section>
   <p class="page-notes" id="msg"></p>
 </Layout>
@@ -25,21 +41,17 @@ import Layout from "@/layouts/Layout.astro";
     watch: "Keep watching",
     not_sure: "Not sure",
   };
+  const OUTCOMES = ["endorse", "amend", "oppose", "watch"];
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-
-  // Personal link: /review/?t=<token>. Keep it in localStorage, then strip it from the URL.
-  const q = new URLSearchParams(location.search);
-  if (q.get("t")) {
-    localStorage.setItem("review-token", q.get("t"));
-    history.replaceState(null, "", location.pathname + location.hash);
-  }
-  const token = localStorage.getItem("review-token");
+  let me = null;
+  let items = [];
 
   async function api(path, opts = {}) {
     const res = await fetch("/api/" + path, {
-      ...opts,
-      headers: { authorization: "Bearer " + token, "content-type": "application/json" },
+      method: opts.method ?? (opts.body ? "POST" : "GET"),
+      headers: { "content-type": "application/json" },
+      credentials: "same-origin",
       body: opts.body ? JSON.stringify(opts.body) : undefined,
     });
     const data = await res.json().catch(() => ({}));
@@ -47,74 +59,175 @@ import Layout from "@/layouts/Layout.astro";
     return data;
   }
 
+  // ---------- sign in ----------
+  function showSignIn(message = "") {
+    $("app").hidden = true;
+    $("signin").hidden = false;
+    $("signin-msg").textContent = message;
+  }
+  $("email-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = new FormData(e.target).get("email");
+    await api("auth/request", { body: { email } });
+    $("sent-to").textContent = email;
+    e.target.hidden = true;
+    $("code-form").hidden = false;
+    $("code-form").dataset.email = email;
+    $("signin-msg").textContent = "If that email is on the reviewer list, a code is on its way.";
+  });
+  $("code-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    try {
+      await api("auth/verify", { body: { email: e.target.dataset.email, code: new FormData(e.target).get("code") } });
+      $("signin").hidden = true;
+      route();
+    } catch (err) {
+      $("signin-msg").textContent = err.message;
+    }
+  });
+  $("logout").addEventListener("click", async (e) => {
+    e.preventDefault();
+    await api("auth/logout", { method: "POST", body: {} });
+    location.hash = "";
+    showSignIn("Signed out.");
+  });
+
+  // ---------- tracker list ----------
   async function showList() {
     $("round").hidden = true;
     $("list").hidden = false;
-    const { me, items } = await api("tracker");
-    $("who").textContent = `Signed in as ${me.name}.`;
+    const data = await api("tracker");
+    me = data.me;
+    items = data.items;
+    $("me").textContent = `Signed in as ${me.name}${me.is_admin ? " (admin)" : ""}.`;
     let topic = "";
-    $("list").innerHTML =
-      `<table><thead><tr><th>Item</th><th>Status</th><th>Closes</th><th>Votes</th><th>Decision</th></tr></thead><tbody>` +
-      items
-        .map((i) => {
-          const head = i.topic !== topic ? `<tr><th colspan="5">${esc((topic = i.topic).replace(/_/g, " "))}</th></tr>` : "";
-          const title = i.round_id ? `<a href="#r${i.round_id}">${esc(i.title)}</a>` : esc(i.title);
-          return `${head}<tr><td>${title}<br><small>${esc(i.ref)}</small></td><td>${esc(i.round_status ?? i.status)}</td>
-            <td>${i.closes_at ? new Date(i.closes_at).toLocaleDateString() : ""}</td><td>${i.votes ?? ""}</td><td>${esc(i.outcome ?? "")}</td></tr>`;
-        })
-        .join("") +
-      `</tbody></table>`;
+    $("list").innerHTML = items.length
+      ? `<table><thead><tr><th>Item</th><th>Status</th><th>Closes</th><th>Votes</th><th>Decision</th></tr></thead><tbody>` +
+        items
+          .map((i) => {
+            const head = i.topic !== topic ? `<tr><th colspan="5">${esc((topic = i.topic).replace(/_/g, " "))}</th></tr>` : "";
+            const title = i.round_id ? `<a href="#r${i.round_id}">${esc(i.title)}</a>` : esc(i.title);
+            return `${head}<tr><td>${title}<br><small>${esc(i.ref)}</small></td><td>${esc(i.round_status ?? i.status)}</td>
+              <td>${i.closes_at ? new Date(i.closes_at).toLocaleDateString() : ""}</td><td>${i.votes ?? ""}</td><td>${esc(i.outcome ?? "")}</td></tr>`;
+          })
+          .join("") +
+        `</tbody></table>`
+      : "<p>Nothing is being reviewed yet.</p>";
+    if (me.is_admin) await showAdmin();
   }
 
+  // ---------- admin ----------
+  async function showAdmin() {
+    const { reviewers } = await api("admin/reviewers");
+    const el = $("admin");
+    el.hidden = false;
+    el.innerHTML = `
+      <details><summary><b>Admin</b></summary>
+        <h3>Reviewers</h3>
+        <table><tbody>${reviewers.map((r) => `<tr><td>${esc(r.name)}<br><small>${esc(r.email)}</small></td>
+          <td>${r.is_admin ? "admin" : ""}</td><td>${r.active ? "active" : "inactive"}</td>
+          <td>${r.id === me.id ? "" : `<button data-toggle="${r.id}" data-active="${r.active ? 0 : 1}">${r.active ? "Deactivate" : "Reactivate"}</button>`}</td></tr>`).join("")}</tbody></table>
+        <form id="add-reviewer"><p><input name="name" placeholder="Name" required> <input name="email" type="email" placeholder="Email" required>
+          <label><input type="checkbox" name="is_admin"> admin</label> <button>Add reviewer</button></p></form>
+
+        <h3>Track an item</h3>
+        <form id="track"><p>
+          <select name="kind"><option value="bill">Bill</option><option value="memo">Memo</option><option value="draft">Our draft</option><option value="concept">Concept memo</option></select>
+          <input name="ref" placeholder="HB2186 or drafts/adu.md" required>
+          <input name="topic" placeholder="topic, e.g. adu" required>
+          <input name="title" placeholder="Title" required size="30">
+          <input name="doc_url" placeholder="Google Doc link (optional)" size="30">
+          <button>Track</button></p></form>
+
+        <h3>Open a review round</h3>
+        <form id="open-round"><p>
+          <select name="item_id" required>${items.map((i) => `<option value="${i.id}">${esc(i.title)}</option>`).join("")}</select>
+          <label>Closes <input type="datetime-local" name="closes" required></label><br>
+          <input name="question" placeholder="What do we need decided?" size="60">
+          <button>Open round</button></p></form>
+        <p id="admin-msg"></p>
+      </details>`;
+    const done = async (fn, msg) => {
+      try { await fn(); $("admin-msg").textContent = msg; await showList(); } catch (err) { $("admin-msg").textContent = err.message; }
+    };
+    el.querySelectorAll("[data-toggle]").forEach((b) => b.addEventListener("click", () =>
+      done(() => api(`admin/reviewers/${b.dataset.toggle}/active`, { body: { active: b.dataset.active === "1" } }), "Updated.")));
+    $("add-reviewer").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target);
+      done(() => api("admin/reviewers", { body: { name: f.get("name"), email: f.get("email"), is_admin: f.get("is_admin") === "on" } }), "Reviewer added. They can sign in with their email."); });
+    $("track").addEventListener("submit", (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target));
+      done(() => api("admin/track", { body: f }), "Tracked."); });
+    $("open-round").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target);
+      done(() => api("admin/rounds", { body: { item_id: Number(f.get("item_id")), closes_at: new Date(f.get("closes")).toISOString(), question: f.get("question") } }), "Round opened."); });
+  }
+
+  // ---------- round ----------
   async function showRound(id) {
     $("list").hidden = true;
+    $("admin").hidden = true;
     const el = $("round");
     el.hidden = false;
-    const { round, mine, results } = await api("rounds/" + id);
+    const { me: who, round, mine, results } = await api("rounds/" + id);
+    me = who;
+    $("me").textContent = `Signed in as ${me.name}${me.is_admin ? " (admin)" : ""}.`;
     const open = round.status === "open" && new Date(round.closes_at) > new Date();
     const totals = results.totals.map((t) => `<li>${POS[t.position]}: <b>${t.n}</b></li>`).join("");
     el.innerHTML = `
       <p><a href="#">&larr; All items</a></p>
       <h2>${esc(round.title)} <small>${esc(round.ref)}</small></h2>
       ${round.question ? `<p><b>Decision needed:</b> ${esc(round.question)}</p>` : ""}
+      <p><small>${open ? "Closes " + new Date(round.closes_at).toLocaleString() : "Round " + round.status}</small></p>
       ${round.doc_url ? `<p><a href="${esc(round.doc_url)}" target="_blank" rel="noopener">Open the document to comment on lines</a></p>` : ""}
-      ${round.outcome ? `<p><b>Decided: ${esc(round.outcome)}.</b> ${esc(round.rationale ?? "")} ${esc(round.amendments ?? "")}</p>` : ""}
-      <h3>${open ? "Your vote" : "Round closed"}</h3>
+      ${round.outcome ? `<p><b>Decided: ${esc(POS[round.outcome])}.</b> ${esc(round.rationale ?? "")} ${esc(round.amendments ?? "")}</p>` : ""}
+      <h3>${open ? "Your vote" : "Voting is closed"}</h3>
       <form id="vote">
         ${Object.entries(POS).map(([k, v]) => `<label><input type="radio" name="position" value="${k}" ${mine?.position === k ? "checked" : ""} ${open ? "" : "disabled"}> ${v}</label><br>`).join("")}
         <textarea name="note" rows="3" placeholder="Which amendment, or why?" ${open ? "" : "disabled"}>${esc(mine?.note ?? "")}</textarea>
         <p id="saved"></p>
       </form>
       <h3>Live results</h3><ul>${totals || "<li>No votes yet.</li>"}</ul>
-      ${results.people.length ? `<ul>${results.people.map((p) => `<li>${esc(p.name)}: ${POS[p.position]}${p.note ? ` &mdash; ${esc(p.note)}` : ""}</li>`).join("")}</ul>` : ""}`;
+      ${results.people.length ? `<ul>${results.people.map((p) => `<li>${esc(p.name)}: ${POS[p.position]}${p.note ? ` &mdash; ${esc(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
+      ${me.is_admin ? `<h3>Admin</h3>
+        ${round.status === "open" ? `<p><button id="close-round">Close voting now</button></p>` : ""}
+        <form id="decide"><p><select name="outcome">${OUTCOMES.map((o) => `<option value="${o}" ${round.outcome === o ? "selected" : ""}>${POS[o]}</option>`).join("")}</select>
+          <input name="rationale" placeholder="Why" size="40" value="${esc(round.rationale ?? "")}"><br>
+          <input name="amendments" placeholder="Amendments we want (if any)" size="60" value="${esc(round.amendments ?? "")}">
+          <button>Record decision</button></p><p id="decide-msg"></p></form>` : ""}`;
 
-    const vote = $("vote");
     let timer;
-    const save = () => {
+    $("vote").addEventListener("input", () => {
       clearTimeout(timer);
       timer = setTimeout(async () => {
-        const f = new FormData(vote);
+        const f = new FormData($("vote"));
         if (!f.get("position")) return;
         try {
-          await api(`rounds/${id}/vote`, { method: "POST", body: { position: f.get("position"), note: f.get("note") || null } });
+          await api(`rounds/${id}/vote`, { body: { position: f.get("position"), note: f.get("note") || null } });
           $("saved").textContent = "Saved. Answers save as you go; there is no submit button.";
-        } catch (e) { $("saved").textContent = e.message; }
+        } catch (err) { $("saved").textContent = err.message; }
       }, 400);
-    };
-    vote.addEventListener("input", save);
+    });
+    $("close-round")?.addEventListener("click", async () => { await api(`admin/rounds/${id}/close`, { body: {} }); showRound(id); });
+    $("decide")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      try {
+        await api(`admin/rounds/${id}/decide`, { body: { outcome: f.get("outcome"), rationale: f.get("rationale"), amendments: f.get("amendments") } });
+        showRound(id);
+      } catch (err) { $("decide-msg").textContent = err.message; }
+    });
   }
 
   async function route() {
     try {
       const m = location.hash.match(/^#r(\d+)$/);
       m ? await showRound(m[1]) : await showList();
+      $("signin").hidden = true;
       $("app").hidden = false;
       $("msg").textContent = "";
     } catch (e) {
-      $("app").hidden = true;
-      $("msg").textContent = e.status === 401 ? "That link didn't work. Ask an admin for a fresh personal link." : "Something went wrong: " + e.message;
+      if (e.status === 401) showSignIn();
+      else $("msg").textContent = "Something went wrong: " + e.message;
     }
   }
-  if (!token) $("msg").textContent = "Open this page from your personal link.";
-  else { addEventListener("hashchange", route); route(); }
+  addEventListener("hashchange", route);
+  route();
 </script>

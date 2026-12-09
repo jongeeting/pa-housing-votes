@@ -5,9 +5,31 @@
 create table if not exists reviewers (
   id          serial primary key,
   name        text not null,
-  email       text not null unique,
-  token_hash  text not null unique,          -- sha256 of the personal-link token
+  email       text not null unique,          -- stored lowercase; only these emails can sign in
+  is_admin    boolean not null default false, -- admins manage reviewers, items, rounds, decisions
   active      boolean not null default true,
+  created_at  timestamptz not null default now()
+);
+-- Upgrades from the personal-link version:
+alter table reviewers add column if not exists is_admin boolean not null default false;
+alter table reviewers drop column if exists token_hash;
+
+-- One-time email codes (stored hashed) and browser sessions (token stored hashed).
+create table if not exists login_codes (
+  id          serial primary key,
+  email       text not null,
+  code_hash   text not null,
+  attempts    smallint not null default 0,
+  used_at     timestamptz,
+  expires_at  timestamptz not null,
+  created_at  timestamptz not null default now()
+);
+create index if not exists login_codes_email_idx on login_codes (email, created_at);
+
+create table if not exists sessions (
+  token_hash  text primary key,
+  reviewer_id integer not null references reviewers (id) on delete cascade,
+  expires_at  timestamptz not null,
   created_at  timestamptz not null default now()
 );
 
