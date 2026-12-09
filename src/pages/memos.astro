@@ -43,6 +43,7 @@ const nHousing = count((m) => !!m.housing);
 
 <Layout
   title="2027–28 co-sponsorship memos — PA Housing Votes"
+  image="/og-memos.png"
   description="Every co-sponsorship memo circulated in the Pennsylvania House and Senate this session, searchable and sorted by housing, transit and other topics."
 >
   <header class="page-header">
@@ -130,7 +131,7 @@ const nHousing = count((m) => !!m.housing);
 <style>
   .memos { max-width: var(--max-width); margin: 0 auto; padding: 24px 20px 56px; }
   .memos__filters { display: grid; grid-template-columns: 2fr 1.6fr 1fr 1fr 1fr; gap: 12px; align-items: end; }
-  .memos__filters label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; font-weight: 600; color: var(--fg-muted); }
+  .memos__filters label { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 0.8rem; font-weight: 600; color: var(--fg-muted); }
   .memos__filters input, .memos__filters select {
     font: inherit; font-weight: 400; color: var(--fg); padding: 8px 10px; border: 1px solid var(--border);
     border-radius: var(--radius); background: #fff; min-width: 0;
@@ -153,7 +154,7 @@ const nHousing = count((m) => !!m.housing);
   .tag--urb { background: #dbeafe; color: #1e40af; } .tag--urb:hover { background: #bfdbfe; }
   .memos__empty { padding: 24px 0; color: var(--fg-muted); }
   .memos__note { margin-top: 28px; font-size: 0.8rem; color: var(--fg-muted); max-width: 760px; }
-  @media (max-width: 760px) { .memos__filters { grid-template-columns: 1fr 1fr; } .memos__q { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .memos__filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } .memos__q { grid-column: 1 / -1; } .memos__filters select, .memos__filters input { width: 100%; } }
 </style>
 
 <script>
