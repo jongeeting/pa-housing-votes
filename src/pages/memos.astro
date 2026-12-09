@@ -1,0 +1,209 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import feed from "@/data/memos/memos-feed-2027.json";
+
+interface Memo {
+  id: string; ch: string; date: string; title: string; sp: [string, string][];
+  area: string; areaName: string; housing: string; urb: string;
+}
+const memos = feed as Memo[];
+
+const HOUSING: Record<string, string> = {
+  supply: "Supply: zoning and building rules", stability: "Stability: renters and homeowners",
+  subsidy: "Subsidy", financing: "Financing", property_tax: "Property tax",
+};
+const URBANISM: Record<string, string> = {
+  transit: "Transit", street_safety: "Street safety", roads_pricing_ev: "Roads, pricing and EVs", land_use_local: "Land use and local",
+};
+const CPUF = "https://phila-urban-future.github.io/pa-legislature-data/memos/2027";
+
+const areaCounts = new Map<string, { name: string; n: number }>();
+for (const m of memos) {
+  const a = areaCounts.get(m.area) ?? { name: m.areaName, n: 0 };
+  a.n++;
+  areaCounts.set(m.area, a);
+}
+const areas = [...areaCounts.entries()].filter(([id]) => id !== "ceremonial" && id !== "other")
+  .sort((a, b) => b[1].n - a[1].n);
+const count = (f: (m: Memo) => boolean) => memos.filter(f).length;
+
+const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+const latest = memos[0]?.date ?? "";
+const topics = (m: Memo) => [
+  ...(m.housing ? [`housing`, `housing:${m.housing}`] : []),
+  ...(m.urb ? [`urbanism`, `urbanism:${m.urb}`] : []),
+  `area:${m.area}`,
+].join(" ");
+const parties = (m: Memo) => {
+  const s = new Set(m.sp.map((x) => x[1]));
+  return s.has("D") && s.has("R") ? "both" : s.has("R") ? "R" : "D";
+};
+const nHousing = count((m) => !!m.housing);
+---
+
+<Layout
+  title="2027–28 co-sponsorship memos — PA Housing Votes"
+  description="Every co-sponsorship memo circulated in the Pennsylvania House and Senate this session, searchable and sorted by housing, transit and other topics."
+>
+  <header class="page-header">
+    <div class="page-header__inner">
+      <h1>Co-sponsorship memos, 2027–28</h1>
+      <p class="page-header__lede">
+        Before introducing a bill, a legislator circulates a memo asking colleagues to sign on. It is the first public
+        sign of a bill. {memos.length.toLocaleString()} memos so far, through {fmt(latest)}.
+        {nHousing} are housing memos we have reviewed.
+      </p>
+    </div>
+  </header>
+
+  <section class="memos" id="memos">
+    <form class="memos__filters" id="filters" role="search" onsubmit="return false">
+      <label class="memos__q">Search
+        <input type="search" id="q" placeholder="Title or sponsor, e.g. zoning, Kinkead" autocomplete="off" />
+      </label>
+      <label>Topic
+        <select id="topic">
+          <option value="">All topics</option>
+          <optgroup label="Housing (reviewed)">
+            <option value="housing">All housing ({nHousing})</option>
+            {Object.entries(HOUSING).map(([k, v]) => <option value={`housing:${k}`}>{v} ({count((m) => m.housing === k)})</option>)}
+          </optgroup>
+          <optgroup label="Urbanism (reviewed)">
+            <option value="urbanism">All urbanism ({count((m) => !!m.urb)})</option>
+            {Object.entries(URBANISM).map(([k, v]) => <option value={`urbanism:${k}`}>{v} ({count((m) => m.urb === k)})</option>)}
+          </optgroup>
+          <optgroup label="Subject area (by rules)">
+            {areas.map(([id, a]) => <option value={`area:${id}`}>{a.name} ({a.n})</option>)}
+          </optgroup>
+        </select>
+      </label>
+      <label>Chamber
+        <select id="chamber">
+          <option value="">Both</option><option value="h">House</option><option value="s">Senate</option>
+        </select>
+      </label>
+      <label>Signers
+        <select id="party">
+          <option value="">Any party</option>
+          <option value="both">Both parties</option>
+          <option value="R">Republicans only</option>
+          <option value="D">Democrats only</option>
+        </select>
+      </label>
+      <label>Circulated
+        <select id="since">
+          <option value="">Any time</option><option value="1">Last day</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option>
+        </select>
+      </label>
+    </form>
+    <p class="memos__count" id="count" aria-live="polite">Showing {memos.length.toLocaleString()} of {memos.length.toLocaleString()}</p>
+
+    <ol class="memos__list" id="list" data-latest={latest}>
+      {memos.map((m) => (
+        <li class="memo" data-ch={m.ch} data-party={parties(m)} data-date={m.date} data-topics={topics(m)}
+            data-text={(m.title + " " + m.sp.map((s) => s[0]).join(" ")).toLowerCase()}>
+          <a class="memo__title" href={`${CPUF}/${m.id}/`} target="_blank" rel="noopener">{m.title}</a>
+          <p class="memo__meta">
+            {m.ch === "h" ? "House" : "Senate"} · {fmt(m.date)} ·
+            {m.sp.map(([name, party], i) => (
+              <>{i > 0 && ", "}<button type="button" class="memo__sp" data-sponsor={name}>{name}</button> <span class={`pty pty--${party}`}>{party}</span></>
+            ))}
+          </p>
+          <p class="memo__tags">
+            {m.housing && <button type="button" class="tag tag--housing" data-topic={`housing:${m.housing}`}>Housing: {HOUSING[m.housing]?.split(":")[0]}</button>}
+            {m.urb && <button type="button" class="tag tag--urb" data-topic={`urbanism:${m.urb}`}>Urbanism: {URBANISM[m.urb] ?? m.urb}</button>}
+            <button type="button" class="tag" data-topic={`area:${m.area}`}>{m.areaName}</button>
+          </p>
+        </li>
+      ))}
+    </ol>
+    <p class="memos__empty" id="empty" hidden>No memos match. Try fewer filters.</p>
+    <p class="memos__note">
+      Memos come from <a href="https://www.palegis.us/house/co-sponsorship" target="_blank" rel="noopener">palegis.us</a>
+      via the <a href="https://phila-urban-future.github.io/pa-legislature-data/memos/" target="_blank" rel="noopener">Philadelphia Urban Future open data</a>
+      and refresh each morning. Housing and urbanism labels are reviewed by hand; subject areas are assigned by rules and
+      are sometimes wrong. A memo link opens the full text.
+    </p>
+  </section>
+</Layout>
+
+<style>
+  .memos { max-width: var(--max-width); margin: 0 auto; padding: 24px 20px 56px; }
+  .memos__filters { display: grid; grid-template-columns: 2fr 1.6fr 1fr 1fr 1fr; gap: 12px; align-items: end; }
+  .memos__filters label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; font-weight: 600; color: var(--fg-muted); }
+  .memos__filters input, .memos__filters select {
+    font: inherit; font-weight: 400; color: var(--fg); padding: 8px 10px; border: 1px solid var(--border);
+    border-radius: var(--radius); background: #fff; min-width: 0;
+  }
+  .memos__count { margin: 14px 0 6px; font-size: 0.85rem; color: var(--fg-muted); }
+  .memos__list { list-style: none; margin: 0; padding: 0; }
+  .memo { padding: 12px 0; border-top: 1px solid var(--border); }
+  .memo[hidden] { display: none; }
+  .memo__title { font-weight: 600; color: var(--fg); text-decoration: none; }
+  .memo__title:hover { color: var(--accent); text-decoration: underline; }
+  .memo__meta { margin: 2px 0 0; font-size: 0.85rem; color: var(--fg-muted); }
+  .memo__tags { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .memo__sp { all: unset; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 2px; }
+  .memo__sp:hover { color: var(--accent); }
+  .pty { font-size: 0.7rem; font-weight: 700; }
+  .pty--D { color: #1d4ed8; } .pty--R { color: #b91c1c; } .pty--I { color: #6b7280; }
+  .tag { all: unset; cursor: pointer; font-size: 0.72rem; padding: 2px 9px; border-radius: 999px; background: #e2e8f0; color: var(--fg-muted); }
+  .tag:hover { background: #cbd5e1; }
+  .tag--housing { background: #d1fae5; color: #065f46; } .tag--housing:hover { background: #a7f3d0; }
+  .tag--urb { background: #dbeafe; color: #1e40af; } .tag--urb:hover { background: #bfdbfe; }
+  .memos__empty { padding: 24px 0; color: var(--fg-muted); }
+  .memos__note { margin-top: 28px; font-size: 0.8rem; color: var(--fg-muted); max-width: 760px; }
+  @media (max-width: 760px) { .memos__filters { grid-template-columns: 1fr 1fr; } .memos__q { grid-column: 1 / -1; } }
+</style>
+
+<script>
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const q = $<HTMLInputElement>("q"), topic = $<HTMLSelectElement>("topic"), chamber = $<HTMLSelectElement>("chamber");
+  const party = $<HTMLSelectElement>("party"), since = $<HTMLSelectElement>("since");
+  const list = $("list"), count = $("count"), empty = $("empty");
+  const items = [...list.querySelectorAll<HTMLElement>(".memo")];
+  const latest = new Date(list.dataset.latest + "T12:00:00").getTime();
+  const fields: [string, HTMLInputElement | HTMLSelectElement][] = [["q", q], ["topic", topic], ["chamber", chamber], ["party", party], ["since", since]];
+
+  function apply(push: boolean) {
+    const needle = q.value.trim().toLowerCase();
+    const days = since.value ? Number(since.value) : 0;
+    let shown = 0;
+    for (const li of items) {
+      const d = li.dataset;
+      const ok =
+        (!needle || needle.split(/\s+/).every((w) => d.text!.includes(w))) &&
+        (!topic.value || d.topics!.split(" ").includes(topic.value)) &&
+        (!chamber.value || d.ch === chamber.value) &&
+        (!party.value || d.party === party.value) &&
+        (!days || latest - new Date(d.date + "T12:00:00").getTime() < days * 86400000);
+      li.hidden = !ok;
+      if (ok) shown++;
+    }
+    count.textContent = `Showing ${shown.toLocaleString()} of ${items.length.toLocaleString()}`;
+    empty.hidden = shown > 0;
+    if (push) {
+      const p = new URLSearchParams();
+      for (const [k, el] of fields) if (el.value) p.set(k, el.value);
+      history.replaceState(null, "", p.size ? `?${p}` : location.pathname);
+    }
+  }
+
+  const params = new URLSearchParams(location.search);
+  for (const [k, el] of fields) {
+    const v = params.get(k);
+    if (v !== null) el.value = v;
+    if (el.value !== (v ?? el.value)) el.value = ""; // a topic that no longer exists
+  }
+  for (const [, el] of fields) el.addEventListener("input", () => apply(true));
+
+  list.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>("[data-sponsor],[data-topic]");
+    if (!b) return;
+    if (b.dataset.sponsor) q.value = b.dataset.sponsor;
+    else topic.value = b.dataset.topic!;
+    apply(true);
+    window.scrollTo({ top: $("filters").offsetTop - 70, behavior: "smooth" });
+  });
+  apply(false);
+</script>
