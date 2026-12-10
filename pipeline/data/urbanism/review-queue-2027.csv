@@ -1,12 +1,1 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
-50743,senate,roads_pricing_ev,5,street_safety,1.00,Parking-Protected Bike Lanes
-50761,house,housing_supply,5,housing_supply,1.00,Single-Exit Stairwell Study Resolution
-50763,house,transit,5,transit,1.00,Protecting Transit Operators
-50721,house,transit,4,transit,1.00,Pennsylvania Transit Local Match
-50701,house,land_use_local,3,land_use_local,1.00,"MS4 Data & Testing Expansion – Encouraging Accurate Watershed Storm Water Plans (Prior HB958, 2025-26)"
-50724,house,land_use_local,3,housing_supply,0.79,Expanding the Use and Scope of Specific Plans
-50744,house,housing_supply,3,,1.00,Improve Municipal Zoning Enforcement Notices
-50650,house,,1,street_safety,0.97,Improving E-Bike Safety and Infrastructure
-50698,house,,1,land_use_local,0.97,Authorizing the Auditor General to audit Municipal Authorities
-50741,house,,1,land_use_local,1.00,Green Roof Tax Credit
-50769,house,,1,street_safety,1.00,Intelligence Speed Assistance (ISA)
