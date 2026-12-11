@@ -1,0 +1,21 @@
+# Render blueprint: PA Housing Votes as a Render Static Site (pa-housing-votes.buildphillynow.org).
+# Mirrors netlify.toml. Netlify ignores this file, so it is safe to merge before the move.
+#
+# Build: the repo has a bun.lock, so the build fetches a pinned Bun through npx (no global install).
+# This exact command was run from a clean checkout (no node_modules, no dist) and produced the site.
+services:
+  - type: web
+    name: pa-housing-votes
+    runtime: static
+    buildCommand: npx --yes bun@1.4.4 install --frozen-lockfile && npx --yes bun@1.4.4 run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+    headers:
+      # Data files keep stable names, so keep the short cache from netlify.toml: returning visitors
+      # see a new data push within about a minute.
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=60, stale-while-revalidate=86400, must-revalidate
+    # Custom domain (pa-housing-votes.buildphillynow.org) is added in the Render dashboard.
