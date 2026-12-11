@@ -1,6 +1,1 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
-50839,house,roads_pricing_ev,6,roads_pricing_ev,0.60,Establishing ADA-compliant parking at public EV charging stations (Former HB 1592)
-50841,house,roads_pricing_ev,3,transit,1.00,U.S. Route 222 Corridor Planning Study
-50857,house,roads_pricing_ev,3,,1.00,Considering New Environmental Laws or Regulations Prior to Highway Construction Projects
-50810,senate,,1,street_safety,1.00,CRIME PACKAGE: DUI Homicide Sentence Enhancements
-50861,house,,1,transit,0.96,Ensuring Municipalities Have a Voice in Transportation Planning

@@ -72,3 +72,10 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50701,house,land_use_local,stormwater,,no,1,jon 2026-12-09,MS4 stormwater data and testing expansion (Gleim R)
 50724,house,land_use_local,planning,,no,1,jon 2026-12-09,Expanding specific plans (Freeman)
 50741,house,land_use_local,tax_credit,,no,1,jon 2026-12-09,Green roof tax credit (Steele)
+50839,house,roads_pricing_ev,ev_charging,,no,1,jon 2026-12-10,Establishing ADA-compliant parking at public EV charging stations (Former HB 1592)
+50841,house,roads_pricing_ev,corridor_study,,no,1,jon 2026-12-10,U.S. Route 222 Corridor Planning Study
+50857,house,roads_pricing_ev,highway_review,,no,1,jon 2026-12-10,Considering New Environmental Laws or Regulations Prior to Highway Construction Projects
+50861,house,transit,transit_planning,,no,1,jon 2026-12-10,Ensuring Municipalities Have a Voice in Transportation Planning
+50858,house,land_use_local,commuter_impact,,no,1,jon 2026-12-10,Establishing a Commuter Impact Zone Program to Mitigate the Impacts of Commuter Traffic
+50810,senate,street_safety,dui,,no,1,jon 2026-12-10,CRIME PACKAGE: DUI Homicide Sentence Enhancements
+50787,house,roads_pricing_ev,road_privacy,,no,2,jon 2026-12-10,Safeguarding Privacy on Pennsylvania Roads

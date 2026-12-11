@@ -13,18 +13,21 @@ from playwright.sync_api import sync_playwright
 HERE = pathlib.Path(__file__).resolve().parent
 SRC = pathlib.Path.home() / ".claude/skills/bpn-social-graphics/instagram.html"
 OUT = pathlib.Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
-WHEN = sys.argv[2] if len(sys.argv) > 2 else "Dec. 1 to 9, 2026"
+WHEN = sys.argv[2] if len(sys.argv) > 2 else "Dec. 1 to 10, 2026"
 
 CARDS = {
     "housing": dict(block="t08b-memo-grid-pt", file="cpuf-pa-memos-housing-grid",
         title="99 housing memos, led by property taxes and renter protections",
         dek="Housing co-sponsorship memos, " + WHEN + ". The number is how many legislators signed; D+R means both parties.",
         colors=["#6A1A49", "#A74F39", "#528F6C", "#000000", "#D77A32"]),
-    "urbanism": dict(block="t09-urbanism-grid-pt",
-        extra=".r{font-size:19px;line-height:1.36}.lane{padding:8px 14px 6px 16px;margin-bottom:7px}.lt{font-size:21px;margin-bottom:2px}", file="cpuf-pa-memos-urbanism-grid",
-        title="73 memos on housing supply, transit, streets and land use",
-        dek="Co-sponsorship memos, " + WHEN + ". The number is how many legislators signed. D+R means both parties.",
-        colors=["#6A1A49", "#528F6C", "#A74F39", "#000000", "#D77A32"]),
+    "urbanism-transport": dict(block="t09-urbanism-grid-pt", extra=".lane{padding:12px 14px 10px 16px;margin-bottom:16px}.lt{font-size:28px;margin-bottom:6px}.r{line-height:1.5;padding:2px 0}", as_="urbanism", pick=[1, 3], lanes_feed=("transit", "roads_pricing_ev"), file="cpuf-pa-memos-transport-grid",
+        title="{n} memos on transit, roads and EVs",
+        dek="Co-sponsorship memos on transportation, " + WHEN + ". The number is how many legislators signed; D+R means both parties.",
+        colors=["#528F6C", "#000000", "#6A1A49", "#A74F39", "#D77A32"]),
+    "urbanism-places": dict(block="t09-urbanism-grid-pt", as_="urbanism", pick=[2, 0, 4], lanes_feed=("street_safety", "housing_supply", "land_use_local"), file="cpuf-pa-memos-streets-land-use-grid",
+        title="{n} memos on street safety, housing supply and land use",
+        dek="Co-sponsorship memos on streets and places, " + WHEN + ". The number is how many legislators signed; D+R means both parties.",
+        colors=["#A74F39", "#6A1A49", "#D77A32", "#000000", "#528F6C"]),
 }
 
 # Rows for memos accepted after the BPN grids were last hand-edited (Dec. 9 calls). (lane index, side 0 = Senate / 1 = House,
@@ -36,7 +39,10 @@ EXTRA = {
     "urbanism": [(0, 1, "Single-exit stairwell study", "1"), (0, 1, "Zoning enforcement notices", "3"),
                  (1, 1, "Protecting transit operators", "1"), (1, 1, "Transit local match", "1"),
                  (2, 0, "Parking-protected bike lanes", "5"), (2, 1, "E-bike safety and infrastructure", "1"), (2, 1, "Intelligent speed assistance", "1"),
-                 (4, 1, "Specific plans expansion", "1"), (4, 1, "Green roof tax credit", "1")],
+                 (4, 1, "Specific plans expansion", "1"), (4, 1, "Green roof tax credit", "1"),
+                 (1, 1, "Municipal voice in transit planning", "1"), (2, 0, "DUI homicide sentencing", "1"),
+                 (3, 1, "ADA parking at EV chargers", "1"), (3, 1, "Route 222 corridor study", "1"), (3, 1, "Environmental review before highways", "1"), (3, 1, "Road privacy", "2"),
+                 (4, 1, "Commuter Impact Zone program", "1")],
 }
 RENAME = {"housing": {"Other property tax memos (17)": "Other property tax memos (19)"}, "urbanism": {"Stormwater memos (5)": "Stormwater memos (6)"}}
 
@@ -111,15 +117,21 @@ def page(spec, lanes):
 src = SRC.read_text()
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2)
+    import json
+    feed = json.load(open(HERE.parent.parent / "src/data/memos/memos-feed-2027.json")); feed = feed if isinstance(feed, list) else feed["memos"]
     for key, spec in CARDS.items():
+        as_ = spec.get("as_", key)
         lanes = parse(block(src, spec["block"]))
-        for li, side, name, n in EXTRA[key]:
+        for li, side, name, n in EXTRA[as_]:
             lanes[li][1][side].append((name, [("c", n)]))
         for title_, (l_, r_) in lanes:
             for rows in (l_, r_):
                 for i, (nm, tg) in enumerate(rows):
-                    rows[i] = (RENAME[key].get(nm, nm), tg)
-        fs = 19.0 if key == "urbanism" else 17.5
+                    rows[i] = (RENAME[as_].get(nm, nm), tg)
+        if "pick" in spec:
+            lanes = [lanes[i] for i in spec["pick"]]
+            spec["title"] = spec["title"].format(n=sum(1 for m in feed if m["urb"] in spec["lanes_feed"]))
+        fs = 28.0 if "pick" in spec else 17.5
         while True:
             h = page(spec, lanes).replace("</style>", f".r{{font-size:{fs}px}}</style>", 1)
             pg.set_content(h, wait_until="networkidle"); pg.evaluate("document.fonts.ready")
