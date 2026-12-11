@@ -1350,3 +1350,100 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50769,house,business_econ,1,Intelligence Speed Assistance (ISA),1,D,rules
 50770,house,housing_land,1,Allowing Home Improvement Contractors to Seek Attorney Fees,1,D,rules
 50771,house,other,0,Pennsylvania Open Markets Act,3,D,rules
+50772,house,other,0,Pennsylvania Legal Aid Network Support,1,D,rules
+50773,house,health_human,1,Protect Access to FDA Accelerated Approval Drugs,3,DR,rules
+50774,house,labor,3,Protections for Municipal Workers,2,DR,rules
+50775,house,tax_budget,3,Saving Lives and Taxpayer Dollars with Generic Naloxone (former HB 2731),2,DR,rules
+50776,house,ceremonial,3,Honoring the life of Charlie Kirk,1,R,rules
+50777,house,education,3,Returning employment decisions to local school boards,1,R,rules
+50778,house,safety_justice,1,Closing the surrogacy loophole for sex offenders,1,R,rules
+50779,house,education,1,Administrative Department Immigration Customs Enforcement Reporting,1,R,rules
+50780,house,safety_justice,1,Ending Sanctuary Cities,1,R,rules
+50781,senate,health_human,3,For Profit Healthcare Reform: Protecting Pennsylvania Healthcare from Corporate Abuse,4,D,rules
+50782,senate,health_human,3,For-Profit Healthcare Reform: Minimum Severance for Mass Layoffs,4,D,rules
+50783,senate,health_human,3,For-Profit Healthcare Reform: Prohibit For-Profit Healthcare Facilities,4,D,rules
+50784,house,govt_ethics,3,Making Improvements to Pennsylvania's Election Process,1,R,rules
+50785,house,tax_budget,1,Repeated Violations of Protection From Abuse Orders and Agreements,3,D,rules
+50786,house,tax_budget,1,Repeated Violations of Protection From Abuse Orders and Agreements,3,D,rules
+50787,house,transport,3,Safeguarding Privacy on Pennsylvania Roads,2,D,rules
+50788,senate,env_energy,3,Advancing Geothermal Energy Development,1,D,rules
+50789,senate,health_human,3,Regulation of the Use of Artificial Intelligence in Healthcare,1,D,rules
+50790,house,safety_justice,1,Markie's Law,2,R,rules
+50791,house,tax_budget,3,Taxpayer-funded Lobbyist Prohibition Act,1,R,rules
+50792,house,education,1,Incentivizing Families to invest in their Children,1,R,rules
+50793,house,business_econ,3,Classifying Drag Performances as an Adult Oriented Business,1,R,rules
+50794,house,labor,3,Project Labor Agreement Transparency Act,1,R,rules
+50795,house,health_human,1,Child Abuse Registry,1,R,rules
+50796,house,labor,3,UC for Striking Workers,2,D,rules
+50797,house,housing_land,1,Increasing Transparency Through Public Expense Records for Legislators,2,D,rules
+50798,house,ceremonial,3,"Designating April 10-16, 2027, as the ""Week of the Young Child"" in Pennsylvania",1,D,rules
+50799,house,housing_land,1,Parental Rights Reinstatement,2,D,rules
+50800,house,labor,1,Same-Day Work and Pay Pilot Program,1,D,rules
+50801,house,env_energy,1,Requiring Tracer Fluids in Hydraulic Fracturing Operations,1,D,rules
+50802,house,govt_ethics,1,Studying Online Platforms that Encourage Suicide (HR 65),1,D,rules
+50803,house,safety_justice,3,"Designating the week of May 16-22, 2027, as ""Emergency Medical Services (EMS) Week"" in Pennsylvania",2,DR,rules
+50804,house,other,0,Pay Range Disclosures on Job Postings,1,D,rules
+50805,house,business_econ,3,Optician Certification and Consumer Vision Protection Act (former HB 2386),1,D,rules
+50806,house,ceremonial,3,"Recognizing June 19, 2027, as ""Juneteenth"" in Pennsylvania",1,D,rules
+50807,house,business_econ,1,Advanced Practice Registered Nurse (APRN) Compact (Former HB 2030),1,D,rules
+50808,senate,health_human,3,Pharmacy Prescription Transfer,1,D,rules
+50809,senate,safety_justice,3,CRIME PACKAGE: Catalytic Converter Theft,1,R,rules
+50810,senate,safety_justice,3,CRIME PACKAGE: DUI Homicide Sentence Enhancements,1,R,rules
+50811,senate,safety_justice,3,CRIME PACKAGE: Expanding DNA Samples,1,R,rules
+50812,house,env_energy,3,Increasing Testing for PFAS in Public Water Systems,1,D,rules
+50813,senate,safety_justice,3,CRIME PACKAGE: Gun Store Robberies,1,R,rules
+50814,senate,safety_justice,2,CRIME PACKAGE: Increased Penalties for Riot Organizers,1,R,rules
+50815,house,health_human,1,Improving Standby Guardianship Protections for Pennsylvania Families,1,D,rules
+50817,house,tax_budget,1,Elimination of Outdated NETS Reporting Requirements,1,D,rules
+50818,senate,safety_justice,3,CRIME PACKAGE: Mandatory Jail Time for Illegal Possession of a Firearm,1,R,rules
+50819,house,safety_justice,1,Enhancing Classroom security,1,R,rules
+50820,senate,labor,3,Construction Labor Broker Registration Act,2,D,rules
+50821,senate,safety_justice,3,CRIME PACKAGE: Rioting Sentencing Enhancement,1,R,rules
+50822,senate,transport,1,Mandatory Community Service for Repeat Underage Distracted Driving Violators,1,R,rules
+50823,house,tax_budget,1,Modernizing Rules for Real Estate Appraisers (Former HB 30),1,D,rules
+50824,senate,transport,3,CRIME PACKAGE: Increased Protections for Delivery Drivers,1,R,rules
+50825,house,transport,3,Allowing for Digital Vehicle Registration Cards (Former HB 2210),1,D,rules
+50826,senate,business_econ,1,Protecting Parenthood After Cancer – Coverage for Fertility Preservation,2,DR,rules
+50827,house,business_econ,3,Free Hunting and Fishing Licenses for Indigenous Pennsylvanians,1,D,rules
+50828,senate,education,3,Community Engaged Schools for Success Program,1,R,rules
+50829,house,safety_justice,1,Prohibition on Fee to remove booking photographs,1,R,rules
+50830,house,labor,3,Amending the Pennsylvania County Pension Law,1,R,rules
+50831,senate,labor,3,Strengthening the Wage Payment and Collection Law,2,D,rules
+50832,house,business_econ,3,Certified Registered Nurse Practitioner to Supervise Professional Wrestling Exhibitions and Contests (Former HB 1161),1,D,rules
+50833,senate,education,3,Pennsylvania School Grant Clearinghouse and Assistance Program,1,D,rules
+50834,house,safety_justice,1,Reduce Recidivism by Ensuring Adherence to the Probation Reform Act of 2023,1,D,rules
+50835,house,parks_arts,3,Designating the Month of July as Culinary Arts Month in Pennsylvania,1,D,rules
+50836,house,education,3,Interstate Compact for School Psychologists (Former HB 2107),1,D,rules
+50837,house,business_econ,1,Transparent Payment Fees Act (Former HB 1780),1,D,rules
+50838,senate,education,3,Early Human Life Development Education,1,R,rules
+50839,house,transport,3,Establishing ADA-compliant parking at public EV charging stations (Former HB 1592),1,D,rules
+50840,house,business_econ,3,Unlicensed Liquor Sales and Municipal Enforcement,1,D,rules
+50841,house,transport,1,U.S. Route 222 Corridor Planning Study,1,D,rules
+50842,senate,labor,1,Redevelopment Assistance Capital Project (RACP) Transparency Improvements,1,D,rules
+50843,senate,business_econ,3,Pet Cremation Consumer Protection Act for Companion Animals,1,D,rules
+50844,senate,business_econ,3,Click to Cancel and Consumer Protections for Recurring Subscriptions,1,D,rules
+50845,senate,labor,3,Protecting the Safety of Hotel Workers,1,D,rules
+50846,senate,labor,3,Expanding Workers’ Compensation for Permanent Disfigurement,1,D,rules
+50847,senate,business_econ,1,Prohibiting Additional Paper Account Statement Fees,1,D,rules
+50848,senate,housing_land,1,Expanding Workforce Flexibility in Childcare,1,R,rules
+50849,senate,business_econ,1,Algorithmic Price-Fixing Prevention,2,D,rules
+50850,senate,other,0,Prohibiting Dynamic Pricing on Essential Goods,1,D,rules
+50851,senate,transport,1,"Fueling Opportunities for the Revitalization, Growth, and Efficiency of Steel (FORGES)",2,D,rules
+50852,senate,housing_land,3,Protections for Homeowners Entering Shared Equity Agreements,2,D,rules
+50853,senate,tax_budget,3,Cutting Taxes for Early IRA Withdrawals,1,D,rules
+50854,senate,labor,3,Establishing the Office of Employee Ownership,1,D,rules
+50855,senate,business_econ,1,Pennsylvania Open Markets Act,1,D,rules
+50856,house,tax_budget,1,Allowing More Time for an IEP Evaluation,1,D,rules
+50857,house,env_energy,3,Considering New Environmental Laws or Regulations Prior to Highway Construction Projects,1,D,rules
+50858,house,transport,3,Establishing a Commuter Impact Zone Program to Mitigate the Impacts of Commuter Traffic,1,D,rules
+50859,house,env_energy,1,Ensuring Wetland Replacement Efforts Stay Local,1,D,rules
+50860,house,business_econ,1,Reforming Eminent Domain Compensation,1,D,rules
+50861,house,govt_ethics,3,Ensuring Municipalities Have a Voice in Transportation Planning,1,D,rules
+50862,senate,housing_land,1,Pay the Price You See - Junk Fee Transparency,1,D,rules
+50863,senate,env_energy,3,Getting New Energy on the Grid Faster,1,D,rules
+50864,house,env_energy,1,Prohibiting Weather Normalization Adjustments,1,D,rules
+50865,senate,health_human,3,Hospital Closure Reform,1,D,rules
+50866,house,business_econ,3,Medical Marijuana Physician Registry Program_ DOH Oversight,2,R,rules
+50867,senate,env_energy,3,Improving Electronic Waste Recycling,1,D,rules
+50868,senate,education,3,"January 2027 as ""School Directors Recognition Month""",1,D,rules
+50869,house,business_econ,1,Protecting Working Pennsylvanians from Corporate AI Price-Fixing,7,D,rules
