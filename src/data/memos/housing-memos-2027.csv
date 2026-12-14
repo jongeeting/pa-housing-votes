@@ -101,3 +101,5 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 50906,house,subsidy,funding,,no,"PHARE: raises the realty transfer tax cap on PHARE funding to $150 million from FY 2027-28 (Powell)"
 50915,senate,supply,building_code,SB 267,no,"Exempts small home improvements (low decks, small attached rooms, patio covers) from the building code; reintroduces SB 267 (Brooks, R)"
 50930,senate,subsidy,funding,,no,"Act 137 local housing trust funds: raises and indexes the county recording-fee cap, adds reporting (Cappelletti)"
+50870,house,supply,redevelopment,HB 2541,no,"Local tax incentives to redevelop deteriorating churches, hospitals and schools (Madsen Kinkead)"
+50852,senate,stability,consumer_protection,SB 1402; HB 2120,no,"Shared equity agreement licensing and protections (Pisciottano Saval); Senate companion to 49858; HB 2120 passed House 190-11"
