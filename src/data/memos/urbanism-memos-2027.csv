@@ -84,3 +84,6 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50875,house,roads_pricing_ev,parking,,no,1,jon 2026-12-14,Parking placards for people with temporary disabilities
 50926,house,roads_pricing_ev,road_pricing,,no,1,jon 2026-12-14,Turnpike Commission text messages
 50915,senate,housing_supply,building_code,,no,1,jon 2026-12-14,Exempt small home improvement projects from the building code
+50960,house,housing_supply,tod,,no,9,jon 2026-12-14,Homes near transit stops (Mazzocco)
+50961,house,housing_supply,zoning_incentive,,no,5,jon 2026-12-14,Multi-family housing in office-zoned areas (Mazzocco)
+50975,senate,roads_pricing_ev,ev_charging,,no,1,jon 2026-12-14,Residential EV charging stations (Kane)

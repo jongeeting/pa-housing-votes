@@ -105,3 +105,5 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 50930,senate,subsidy,funding,,no,"Act 137 local housing trust funds: raises and indexes the county recording-fee cap, adds reporting (Cappelletti)"
 50870,house,supply,redevelopment,HB 2541,no,"Local tax incentives to redevelop deteriorating churches, hospitals and schools (Madsen Kinkead)"
 50852,senate,stability,consumer_protection,SB 1402; HB 2120,no,"Shared equity agreement licensing and protections (Pisciottano Saval); Senate companion to 49858; HB 2120 passed House 190-11"
+50960,house,supply,tod,,no,Homes near transit stops (Mazzocco)
+50961,house,supply,zoning_incentive,,no,Multi-family housing in office-zoned areas (Mazzocco)
