@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 OUT = pathlib.Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
-WHEN = sys.argv[2] if len(sys.argv) > 2 else "Dec. 1 to 9, 2026"
+WHEN = sys.argv[2] if len(sys.argv) > 2 else "Dec. 1 to 14, 2026"
 
 # Shared template: take cell() and CSS from build_grid_cards.py without running its render loop.
 _src = (HERE / "build_grid_cards.py").read_text()
