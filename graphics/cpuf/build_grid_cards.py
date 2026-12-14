@@ -44,7 +44,9 @@ EXTRA = {
                 (2, 1, "Land bank liability exemption", "1"),
                 (1, 1, "Tenant access to utility bills", "1"), (1, 1, "Relocating tenants from unsafe housing", "1"),
                 (2, 0, "Affordable housing trust fund changes", "1"), (2, 1, "PHARE funding increase", "1"),
-                (0, 0, "Small-project building code exemption", "1")],
+                (0, 0, "Small-project building code exemption", "1"),
+                (0, 1, "Homes near transit stops", "9"), (0, 1, "Multi-family in office-zoned areas", "5"),
+                (0, 1, "Redeveloping churches, hospitals, schools", "1"), (1, 0, "Shared equity agreements", "1")],
     "urbanism": [(0, 1, "Single-exit stairwell study", "1"), (0, 1, "Zoning enforcement notices", "3"),
                  (1, 1, "Protecting transit operators", "1"), (1, 1, "Transit local match", "1"),
                  (2, 0, "Parking-protected bike lanes", "5"), (2, 1, "E-bike safety and infrastructure", "1"), (2, 1, "Intelligent speed assistance", "1"),
@@ -53,7 +55,8 @@ EXTRA = {
                  (3, 1, "ADA parking at EV chargers", "1"), (3, 1, "Route 222 corridor study", "1"), (3, 1, "Environmental review before highways", "1"), (3, 1, "Road privacy", "2"),
                  (4, 1, "Commuter Impact Zone program", "1"),
                  (1, 0, "Transit police funding", "1"), (3, 0, "State highway law revision", "1"), (3, 1, "Disability parking placards", "1"),
-                 (3, 1, "Turnpike text messages", "1"), (0, 0, "Small-project building code exemption", "1")],
+                 (3, 1, "Turnpike text messages", "1"), (0, 0, "Small-project building code exemption", "1"),
+                 (0, 1, "Homes near transit stops", "9"), (0, 1, "Multi-family in office-zoned areas", "5"), (3, 0, "Residential EV charging", "1")],
 }
 RENAME = {"housing": {"Other property tax memos (17)": "Other property tax memos (19)", "Parking minimums ban": "Off-street parking flexibility"},
           "urbanism": {"Stormwater memos (5)": "Stormwater memos (6)", "Parking minimums ban": "Off-street parking flexibility"}}

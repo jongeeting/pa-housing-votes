@@ -48,6 +48,8 @@ HOUSING = {
         r"duplex|triplex|fourplex", r"single[- ](?:exit|stair)", r"unrelated (?:persons|individuals|roommates)|golden girls",
         r"minimum lot", r"parking minimums?", r"construction code|building code", r"sprinklers?", r"elevators?",
         r"land development|subdivision", r"housing (?:supply|production|shortage)", r"\bdensity\b",
+        r"transit[- ]oriented|\bTOD\b", r"multi[- ]?family", r"mixed[- ]use", r"homes? (?:near|within|close to)",
+        r"(?:convert|conversion|repurpos)\w*.{0,50}(?:residential|housing|homes|apartments)", r"residential (?:use|development|conversion)",
     ],
     "stability": [
         r"\bevict", r"\btenants?\b", r"\blandlords?\b", r"\brenters?\b", r"\brent (?:stabiliz|control|increase|price)",
