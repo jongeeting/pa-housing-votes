@@ -1,1 +1,9 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
+50875,house,roads_pricing_ev,4,roads_pricing_ev,1.00,Helping People with Temporary Disabilities Obtain Parking Placards
+50896,senate,transit,4,transit,1.00,Jacky's Law: Funding for Transit Police
+50900,senate,roads_pricing_ev,4,land_use_local,1.00,State Highway Law Revision
+50899,senate,,1,land_use_local,0.95,PENNVEST Refinancing Reform
+50915,senate,,1,housing_supply,1.00,Exempting Small Home Improvement Projects from the Building Code
+50920,house,,1,land_use_local,1.00,State Land Tax Fairness
+50926,house,,1,roads_pricing_ev,1.00,Prohibiting Certain Text Messages from the PA Turnpike Commission and Other Agencies
+50951,house,,1,land_use_local,1.00,Improving Representation on the Game Commission’s Board

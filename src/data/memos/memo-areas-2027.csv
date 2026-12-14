@@ -1447,3 +1447,91 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50867,senate,env_energy,3,Improving Electronic Waste Recycling,1,D,rules
 50868,senate,education,3,"January 2027 as ""School Directors Recognition Month""",1,D,rules
 50869,house,business_econ,1,Protecting Working Pennsylvanians from Corporate AI Price-Fixing,7,D,rules
+50870,house,health_human,3,"Redeveloping Deteriorating Churches, Hospitals, and Schools",2,D,rules
+50871,house,govt_ethics,1,Strengthening Pennsylvania’s Sore Loser Law,4,D,rules
+50873,house,safety_justice,3,Expanding Grant Opportunities for Veterans’ Service Organizations,1,D,rules
+50874,house,labor,3,Notification of Employee Monitoring,1,D,rules
+50875,house,transport,3,Helping People with Temporary Disabilities Obtain Parking Placards,1,D,rules
+50876,house,health_human,1,Protecting Patients from Network Changes,1,D,rules
+50877,house,env_energy,3,Requiring Utilities to Report on Energy Storage Capabilities,1,D,rules
+50878,house,business_econ,3,Health Care Price Transparency to Protect Consumers,1,D,rules
+50879,house,safety_justice,3,Supporting Veterans Exiting Incarceration,1,D,rules
+50880,house,safety_justice,1,Screening Youth for Signs of Commercial Sexual Exploitation,1,D,rules
+50881,house,env_energy,3,Permitting Battery Energy Storage and Wind Energy Systems as Accessory Uses,1,D,rules
+50882,house,health_human,3,Antitrust Protections for Health Care Transactions,1,D,rules
+50883,house,health_human,3,Lowering Health Care Costs by Prohibiting Excess Fees,1,D,rules
+50884,house,safety_justice,3,Constitutional Carry of a Firearm,1,R,rules
+50885,senate,tax_budget,3,Improving Program Integrity in Taxpayer Funded Healthcare,4,R,rules
+50886,house,safety_justice,3,Ensuring Mental Health Services for Police Communications Operators,2,D,rules
+50887,house,housing_land,3,Allowing Access to Utility Bills for Tenants,1,D,rules
+50888,house,govt_ethics,3,Prohibiting Political Contributions through the Government Payroll System,1,R,rules
+50889,house,education,3,Establishing Career and Technical Education Teacher Certification Programs,1,D,rules
+50890,house,housing_land,3,"Helping Tenants to Relocate to Safe, Clean and Habitable Housing when their Rental Property is Condemned",1,D,rules
+50891,house,safety_justice,1,Alternatives to Arrest,1,D,rules
+50892,house,tax_budget,1,Shining a Light on Dark Money in Campaigns,2,D,rules
+50893,house,env_energy,1,Neonicotinoid Ban,1,D,rules
+50894,house,business_econ,1,Community Choice Aggregation,1,D,rules
+50895,senate,safety_justice,1,Increased Penalties for Drug Delivery around Recovery Houses,1,R,rules
+50896,senate,transport,3,Jacky's Law: Funding for Transit Police,1,R,rules
+50897,senate,tax_budget,3,Gun Safety Box Tax Exemption,1,R,rules
+50898,senate,health_human,3,Association Health Plans,1,R,rules
+50899,senate,env_energy,1,PENNVEST Refinancing Reform,1,R,rules
+50900,senate,transport,3,State Highway Law Revision,1,R,rules
+50901,house,business_econ,1,Biological Safety Act,1,D,rules
+50902,senate,govt_ethics,3,Increasing Voter Participation by Creating Election Day Holidays,1,D,rules
+50903,senate,health_human,3,Prohibiting Public Employers from Suspending Healthcare Benefits During a Strike,1,D,rules
+50904,house,tax_budget,1,PASSHE Reform Package,7,DR,rules
+50905,senate,labor,3,Updating the Poll Worker Oath in the Election Code,2,D,rules
+50906,house,housing_land,1,PHARE Funding Increase,1,D,rules
+50907,house,transport,1,Banked Use for Maternity Protection Act (BUMP Act),2,D,rules
+50908,senate,health_human,3,Ensuring Transparency and Accountability in Hospital Acquisitions,2,R,rules
+50909,house,business_econ,1,Improving Access to Psychiatric Care,2,DR,rules
+50910,senate,business_econ,3,Exempting Nonprofits from Retail Food Facility Licensing if Operate Less than 12 Days per Year,1,R,rules
+50911,house,tax_budget,3,Pass through Entity “SALT” Workaround to Help Small Business Owners - No Impact on PA Tax Revenues,1,R,rules
+50912,senate,env_energy,3,Dam Safety and Encroachments Act Exemption for Farmers,1,R,rules
+50913,house,education,1,PARENTAL NOTIFICATION OF INVESTIGATIONS & NOT PASSING THE TRASH,1,R,rules
+50914,senate,tax_budget,3,Tax Return Donations to the Office of the State Fire Commissioner,1,R,rules
+50915,senate,housing_land,1,Exempting Small Home Improvement Projects from the Building Code,1,R,rules
+50916,house,business_econ,1,Banning Running for Multiple Public Offices,1,R,rules
+50917,house,business_econ,1,Protecting Cash Transactions,1,R,rules
+50918,house,transport,3,Protecting Victims of Vehicle Theft from Financial Burden (Former HB 2815),1,D,rules
+50919,house,health_human,3,Supporting the Child Mental Health Workforce,1,D,rules
+50920,house,tax_budget,3,State Land Tax Fairness,1,R,rules
+50921,senate,other,0,Creating a “Birthday Rule” for Medicare Supplement Plans,1,D,rules
+50922,house,govt_ethics,3,Capping Big Money Influence on Pennsylvania Elections,2,D,rules
+50923,senate,education,3,Lowering School District Costs Through Shared Service Agreements,1,D,rules
+50925,house,health_human,3,Establishing Health Care as a Constitutional Right in Pennsylvania,10,D,rules
+50926,house,business_econ,1,Prohibiting Certain Text Messages from the PA Turnpike Commission and Other Agencies,1,D,rules
+50927,senate,health_human,1,Prohibiting the Internet Sale of Human Breast Milk,1,D,rules
+50928,senate,business_econ,3,Insurance Coverage of Obesity Treatment,1,D,rules
+50929,senate,other,0,Campaign Finance Reform,1,D,rules
+50930,senate,housing_land,3,Optional Affordable Housing Trust Funds (Act 137) Enhancements,1,D,rules
+50931,senate,health_human,1,Protecting the Privacy of Insured Dependents,2,D,rules
+50932,senate,tax_budget,3,Preventing Corporate Tax Avoidance in Pennsylvania,1,D,rules
+50933,house,business_econ,3,Medicolegal Death Investigation Professionals (“Last Responders”) Week,1,D,rules
+50934,house,education,3,Requiring School Libraries,1,D,rules
+50935,house,education,1,Class Size Regulation,1,D,rules
+50936,house,education,3,Survey on School Infrastructure Capital Costs,1,D,rules
+50937,house,tax_budget,3,Pennsylvania Work Opportunity Tax Credit,1,D,rules
+50938,house,education,3,Keeping our Youngest Students in School,1,D,rules
+50939,house,education,3,Burden of Proof in Special Education Due Process Hearings,2,D,rules
+50940,house,education,3,Let Teachers Teach – Regulation of Administrative Meetings,1,D,rules
+50941,house,education,3,Replacement of Keystone Exam with the American College Testing (ACT) Test,1,D,rules
+50942,house,tax_budget,3,Keystone State Apprenticeship Tax Credits,1,D,rules
+50943,house,education,3,Temporarily Raising Maximum School Age Due to COVID-19,1,D,rules
+50944,house,education,3,Study on JROTC Programs in Schools,1,D,rules
+50945,house,health_human,3,"Child Care Provider Appreciation Day – May 7, 2027",3,D,rules
+50946,house,education,3,Protecting the Learning Climate (AC In Every School),1,D,rules
+50947,house,education,3,School Board Member Training,1,D,rules
+50948,house,health_human,3,Addressing Healthcare Worker Shortages by Expanding PA-TIP,1,D,rules
+50949,house,business_econ,3,Educator Professional Development Cooperation and Support,1,D,rules
+50950,house,education,3,School Transportation Consolidation Study,1,D,rules
+50951,house,env_energy,3,Improving Representation on the Game Commission’s Board,1,D,rules
+50952,house,education,1,Learning Loss Mitigation,1,D,rules
+50953,house,business_econ,1,Allowing Limited Wineries to Partner with BYOBs,1,D,rules
+50954,house,education,3,Civics Education Graduation Requirement,2,D,rules
+50955,house,govt_ethics,3,Fairness in County Borough Association Dues,1,D,rules
+50956,house,education,3,Requiring Classroom-to-Workplace Coordinators in School Districts,1,D,rules
+50957,house,education,3,Free Tuition at PASSHE Institutions for School Board Members,1,D,rules
+50958,house,education,3,Compensation for School Board Members,1,D,rules
+50959,house,education,3,Requiring Holocaust Education in Schools,1,D,rules
