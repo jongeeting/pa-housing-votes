@@ -1535,3 +1535,21 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50957,house,education,3,Free Tuition at PASSHE Institutions for School Board Members,1,D,rules
 50958,house,education,3,Compensation for School Board Members,1,D,rules
 50959,house,education,3,Requiring Holocaust Education in Schools,1,D,rules
+50960,house,transport,3,Building More Homes Near Transit Stops,9,D,rules
+50961,house,housing_land,3,Multi-Family Housing in Areas Zoned for Office Space,5,D,rules
+50962,senate,safety_justice,3,Ensuring Police Animals Receive Emergency Medical Care,1,R,rules
+50963,house,tax_budget,1,Ensuring Newspaper Advertising Transparency,1,R,rules
+50964,house,safety_justice,1,"Phoebe’s Law, Public Animal Abuse Offender List",1,R,rules
+50965,senate,health_human,3,Ensuring Access to Non-Opioid Pain Treatment,1,D,rules
+50966,senate,health_human,3,Providing Healthy Spaces for Nursing Parents in Pennsylvania,1,D,rules
+50967,house,safety_justice,3,Strengthening Bail Decisions Through Criminal History Review,3,R,rules
+50968,house,housing_land,1,Requiring Disclosure of Flood Risks,1,D,rules
+50969,house,education,3,Civics Education Graduation Requirement,2,D,rules
+50970,house,ceremonial,3,"Designating November 1, 2027, as “State Correctional Institution Day” In Pennsylvania",2,D,rules
+50971,house,health_human,3,Maintaining Access to Preventive Health Care,1,D,rules
+50972,senate,business_econ,3,Establishing a Green Star Families License Plate,3,R,rules
+50973,senate,env_energy,1,Ensuring more Transparency of PJM votes,2,D,rules
+50974,senate,health_human,1,Restricting Retail Sales of Nitrous Oxide to Prevent Illicit Use,1,D,rules
+50975,senate,env_energy,3,Residential Electric Car Charging Stations,1,D,rules
+50976,senate,safety_justice,3,Veteran Access to Breakthrough Mental Health Therapies,3,R,rules
+50977,senate,safety_justice,3,Veteran Suicide Prevention Task Force,3,R,rules

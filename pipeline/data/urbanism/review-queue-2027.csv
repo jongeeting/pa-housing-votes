@@ -1,1 +1,4 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
+50975,senate,roads_pricing_ev,4,roads_pricing_ev,1.00,Residential Electric Car Charging Stations
+50960,house,transit,3,housing_supply,1.00,Building More Homes Near Transit Stops
+50961,house,,1,housing_supply,1.00,Multi-Family Housing in Areas Zoned for Office Space
