@@ -55,7 +55,8 @@ EXTRA = {
                  (1, 0, "Transit police funding", "1"), (3, 0, "State highway law revision", "1"), (3, 1, "Disability parking placards", "1"),
                  (3, 1, "Turnpike text messages", "1"), (0, 0, "Small-project building code exemption", "1")],
 }
-RENAME = {"housing": {"Other property tax memos (17)": "Other property tax memos (19)"}, "urbanism": {"Stormwater memos (5)": "Stormwater memos (6)"}}
+RENAME = {"housing": {"Other property tax memos (17)": "Other property tax memos (19)", "Parking minimums ban": "Off-street parking flexibility"},
+          "urbanism": {"Stormwater memos (5)": "Stormwater memos (6)", "Parking minimums ban": "Off-street parking flexibility"}}
 
 def block(src, bid):
     i = src.index(f'id="{bid}"'); j = src.index("<!-- T", i) if "<!-- T" in src[i:] else len(src)
