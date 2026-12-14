@@ -98,3 +98,6 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,note
 50718,house,subsidy,land_bank,,no,Environmental liability exemption for land banks (Freeman)
 50679,house,property_tax,property_tax,,no,Veteran property tax and rent rebate program (Hill-Evans)
 50723,house,property_tax,property_tax,,no,Property tax circuit breakers (Freeman)
+50906,house,subsidy,funding,,no,"PHARE: raises the realty transfer tax cap on PHARE funding to $150 million from FY 2027-28 (Powell)"
+50915,senate,supply,building_code,SB 267,no,"Exempts small home improvements (low decks, small attached rooms, patio covers) from the building code; reintroduces SB 267 (Brooks, R)"
+50930,senate,subsidy,funding,,no,"Act 137 local housing trust funds: raises and indexes the county recording-fee cap, adds reporting (Cappelletti)"
