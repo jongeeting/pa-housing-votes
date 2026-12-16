@@ -1553,3 +1553,24 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50975,senate,env_energy,3,Residential Electric Car Charging Stations,1,D,rules
 50976,senate,safety_justice,3,Veteran Access to Breakthrough Mental Health Therapies,3,R,rules
 50977,senate,safety_justice,3,Veteran Suicide Prevention Task Force,3,R,rules
+50978,senate,parks_arts,3,Military Discount for State Parks,1,R,rules
+50980,senate,safety_justice,1,Pregnancy and Pretrial Justice Act,1,D,rules
+50981,senate,tax_budget,1,Automatic Three-Year Review of Economically Significant Regulations,1,R,rules
+50982,senate,transport,3,Temporary Disability Parking Placards in Legislative Offices & Authorized Organizations,1,R,rules
+50983,senate,tax_budget,3,Clarifying the Tax-Exempt Status of VFWs and American Legions,1,R,rules
+50984,house,business_econ,1,Bringing Film Production Back to Pennsylvania,1,D,rules
+50986,house,env_energy,1,Voting Transparency in Regional Transmission Organizations,1,D,rules
+50987,house,business_econ,3,Consumer Data Collection Tax,2,D,rules
+50988,house,business_econ,1,Strengthening Pennsylvania’s Wineries and Vineyards,2,DR,rules
+50989,house,labor,3,Preserving the Tipped-Minimum Wage to Support Tipped Workers,1,R,rules
+50990,house,housing_land,1,Domestic Violence Shelter Funding,5,DR,rules
+50991,house,safety_justice,3,Statewide Gun Buyback Program,1,D,rules
+50992,house,health_human,3,Drug Take Back and Disposal by Pharmacies,1,D,rules
+50993,senate,business_econ,3,Home Improvement Consumer Protection Act Amendments,2,R,rules
+50994,house,other,0,AI Transparency Legislation,2,DR,rules
+50995,house,env_energy,1,Protections Against Warrantless Searches on Private Property by PFBC,1,R,rules
+50996,senate,tax_budget,1,Keystone Saves Program,1,D,rules
+50997,senate,business_econ,1,Regulatory Framework for Frontier Artificial Intelligence Systems,1,D,rules
+50998,house,govt_ethics,3,Study on Ballot Rotation to Promote Election Fairness,2,DR,rules
+50999,house,ceremonial,3,Designating the Mountain Lion as the State Cat,1,D,rules
+51000,senate,business_econ,3,Small Business Minimum Wage Tax Credit,1,D,rules
