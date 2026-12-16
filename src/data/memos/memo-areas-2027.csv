@@ -1574,3 +1574,60 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 50998,house,govt_ethics,3,Study on Ballot Rotation to Promote Election Fairness,2,DR,rules
 50999,house,ceremonial,3,Designating the Mountain Lion as the State Cat,1,D,rules
 51000,senate,business_econ,3,Small Business Minimum Wage Tax Credit,1,D,rules
+51001,house,business_econ,1,Safe Online Ordering and Local Delivery of Beer and Wine,1,R,rules
+51002,house,env_energy,1,Ensuring Safety at Pennsylvania's Nuclear Plants,2,DR,rules
+51004,house,health_human,3,Improving and Expediting the Process for Credentialling Medical Providers (Prior HB 544),1,R,rules
+51005,senate,business_econ,1,Direct EMS Reimbursement,2,DR,rules
+51006,house,transport,1,Safer Asphalt Sealants,1,D,rules
+51007,house,business_econ,1,Holding Corporate Polluters Accountable,1,D,rules
+51008,house,tax_budget,3,Tax Credits for Volunteer First Responders,1,D,rules
+51009,house,safety_justice,1,Protection from Abuse Hearings – Unpaid Leave,1,D,rules
+51010,senate,health_human,3,Safeguarding Medicaid Home Care Integrity and Preventing Program Abuse,2,R,rules
+51011,house,housing_land,1,Prohibiting Home Appraisal Discrimination,1,D,rules
+51012,house,business_econ,1,Increased Protections for Journalists,1,D,rules
+51013,house,health_human,3,Video Monitoring in Child Care Centers,1,D,rules
+51014,house,other,0,Staff-to-Patient Ratios for Dialysis Caregivers,1,D,rules
+51015,senate,business_econ,1,Improved Access to Wine and Beer at Grocery Stores,1,R,rules
+51016,house,env_energy,1,Snow Goose Conservation Season - Unplugged Shotguns,1,R,rules
+51017,house,business_econ,3,PA Game Commission License Modernization Bill,1,R,rules
+51018,house,env_energy,1,Deer Baiting Permissions Under Special Circumstances,1,R,rules
+51019,house,business_econ,3,Expanding Access to Medical Marijuana,1,D,rules
+51020,house,health_human,1,Expanding Deer Hunting Opportunities for Senior Hunters,1,R,rules
+51021,senate,health_human,3,Opioid Antagonists in High Schools,2,D,rules
+51022,senate,transport,3,Organized Motorcycle Processions,1,R,rules
+51023,senate,tax_budget,1,Avoiding a Repeat of the 2016 DNC Convention - Ensuring Effective Use of State Grants,1,R,rules
+51024,senate,business_econ,3,"Reduced Hunting and Fishing License Fees for Volunteer Firefighters, EMS Technicians and Special Fire Police",1,R,rules
+51025,house,other,0,Capping Fees on Ticket Resellers,1,D,rules
+51026,senate,safety_justice,3,Machine Gun Conversion Device Ban,1,D,rules
+51027,senate,safety_justice,3,Lost and Stolen Gun Reporting,1,D,rules
+51028,house,housing_land,1,Safeguarding Renters from Predatory Pet Deposits,1,D,rules
+51029,house,education,3,Display of the POW/MIA Flag at Schools,1,D,rules
+51030,senate,tax_budget,3,Creating a Fair Tax System: Uniformity Clause Repeal,2,D,rules
+51031,house,other,0,"National Stuttering Week – May 9, 2027 through May 15, 2027",1,D,rules
+51032,house,transport,3,Helping Drivers with Communication Barriers,1,D,rules
+51033,house,business_econ,3,Insurance Coverage for Childhood Apraxia of Speech,1,D,rules
+51034,house,business_econ,3,Requiring Warning Labels on Liquor and Wine Packaging,1,D,rules
+51035,senate,tax_budget,1,CRIZ Program Property Transfers,1,R,rules
+51036,house,other,0,Urging Congress to Provide Greater Access to Blood Transfusions for Hospice Patients,2,D,rules
+51037,house,env_energy,3,Safeguarding Pennsylvania’s Consumers and Fishing Industry from Harmful Microplastics (Prior 1547),4,D,rules
+51038,house,safety_justice,3,Legislative Package: Instituting Term Limits for U.S. Supreme Court Justices and Members of Congress,1,D,rules
+51039,house,health_human,1,Update Flu Vaccine Offering to Patients 50 and Older (Prior HB 2378),2,D,rules
+51040,house,safety_justice,1,Grandfamily Assistance (Prior 1528),4,DR,rules
+51041,senate,business_econ,3,Cutting Costs for Small Businesses,1,D,rules
+51042,senate,env_energy,3,Local Control for Non-Agricultural Pesticide Spraying,3,D,rules
+51043,senate,health_human,3,Safeguarding Medicaid Home Care Integrity and Preventing Program Abuse,3,R,rules
+51044,house,health_human,3,Preventing Predatory Business Practices in the Child Care Industry,1,D,rules
+51045,senate,education,3,"Resolution Designating January 31 through February 6, 2027, as “Catholic Schools Week” in Pennsylvania",3,R,rules
+51046,house,education,3,School Facilities and Energy Efficiency Program,1,D,rules
+51047,house,labor,3,Crystal's Cause - Promoting the Employment of Both Spouses Following a Divorce,1,R,rules
+51048,house,tax_budget,3,Realty Transfer Tax Exclusion for First Time Homebuyers,1,R,rules
+51049,house,business_econ,1,mRNA Vaccines in Domestic Animals,1,R,rules
+51050,house,safety_justice,3,Mandatory Sentences for Fentanyl Delivery,1,R,rules
+51051,house,safety_justice,1,Modernizing Record Based Juror Pool Exclusion,1,D,rules
+51052,house,safety_justice,3,Ensuring the Protection of Victims of Sex Trafficking and Children at Risk of Sexual Abuse and Exploitation,1,R,rules
+51053,senate,tax_budget,1,Providing Local Input for Certain Land Acquisitions,1,R,rules
+51054,senate,tax_budget,3,Realty Transfer Tax Fairness for Local Governments,1,R,rules
+51055,house,health_human,1,Protecting the Privacy of Insured Dependents,2,D,rules
+51056,house,health_human,1,Grand Jury Recommendations for MA Fraud,1,R,rules
+51057,house,business_econ,3,Net Operating Loss for Small Business,1,R,rules
+51058,house,safety_justice,1,Reviewal Process for ICE Agents Transferring to Law Enforcement Agencies,2,D,rules
