@@ -87,3 +87,4 @@ memo_id,chamber,lane,theme,prior_bills,bipartisan,sponsors,reviewed,note
 50960,house,housing_supply,tod,,no,9,jon 2026-12-14,Homes near transit stops (Mazzocco)
 50961,house,housing_supply,zoning_incentive,,no,5,jon 2026-12-14,Multi-family housing in office-zoned areas (Mazzocco)
 50975,senate,roads_pricing_ev,ev_charging,,no,1,jon 2026-12-14,Residential EV charging stations (Kane)
+50981,senate,roads_pricing_ev,regulatory_review,,no,1,jon 2026-12-17,Automatic three-year review of economically significant regulations (Brooks (R)); cross-cuts several urbanism areas
