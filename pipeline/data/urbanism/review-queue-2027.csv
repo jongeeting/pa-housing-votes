@@ -1,3 +1,6 @@
 memo_id,chamber,rules_lane,rules_score,model_lane,model_p,title
 50982,senate,roads_pricing_ev,4,roads_pricing_ev,1.00,Temporary Disability Parking Placards in Legislative Offices & Authorized Organizations
+51073,senate,roads_pricing_ev,4,roads_pricing_ev,1.00,Port Freight Reimbursement Program for Turnpike Tolls
+51084,house,,2,roads_pricing_ev,1.00,Turnpike Text Notification Ban
 50981,senate,,1,roads_pricing_ev,1.00,Automatic Three-Year Review of Economically Significant Regulations
+51075,senate,,1,housing_supply,1.00,Unlocking Housing Attainability
