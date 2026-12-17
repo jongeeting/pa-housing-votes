@@ -1631,3 +1631,4 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 51056,house,health_human,1,Grand Jury Recommendations for MA Fraud,1,R,rules
 51057,house,business_econ,3,Net Operating Loss for Small Business,1,R,rules
 51058,house,safety_justice,1,Reviewal Process for ICE Agents Transferring to Law Enforcement Agencies,2,D,rules
+51059,senate,safety_justice,1,Enhancing Safe Harbor Laws for Sexually Exploited Children,3,R,rules
