@@ -1679,3 +1679,21 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 51104,house,education,1,Wildlife Rehabilitation Grant Program,1,D,rules
 51105,house,education,3,Creating a 988 Public Education Campaign,1,D,rules
 51106,house,business_econ,1,Accessible Fertility Coverage for All Pennsylvanians,3,D,rules
+51107,senate,transport,1,Carbon Monoxide Detectors,2,D,rules
+51108,house,tax_budget,3,Returning Surplus Taxpayer Money Back to the Taxpayers as a Dividend,1,R,rules
+51109,senate,safety_justice,1,Creating the Offense of Child Torture,3,D,rules
+51110,senate,business_econ,3,Streamlining Licensure for Addiction Treatment Providers,2,DR,rules
+51111,house,transport,3,Vehicle Open Carry Legislation - Former HB 2599,1,R,rules
+51112,senate,env_energy,3,Lightning Plan: Community Energy,1,D,rules
+51113,senate,env_energy,3,Strengthening Enforcement Provisions Related to Fishing & Boating Regulations,1,R,rules
+51114,senate,env_energy,3,Updating Personal Watercraft Safety Requirements in Pennsylvania,1,D,rules
+51115,house,safety_justice,1,Assault of a First Responder (Former HB 1363),1,R,rules
+51116,house,govt_ethics,3,Establishing a Constitutional Right to Food,2,D,rules
+51117,house,business_econ,1,Expansion of non-Real ID,7,D,rules
+51118,senate,business_econ,1,Expansion of Non-REAL ID,2,D,rules
+51119,house,labor,3,Reforming Statutory Employer Immunity to Protect Construction Workers,3,D,rules
+51120,senate,education,3,Lifesaving Donation Education in our Schools,1,D,rules
+51122,senate,tax_budget,1,Ensuring Transparency for SEPTA,1,R,rules
+51123,house,business_econ,3,Insurance Coverage for Prostate Cancer Screenings,1,D,rules
+51124,house,education,1,Public Playground Safety Standards Act,2,D,rules
+51125,senate,safety_justice,3,LED Emergency Warning Devices,1,R,rules
