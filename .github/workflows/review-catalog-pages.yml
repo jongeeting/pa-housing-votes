@@ -1,0 +1,54 @@
+# Publish /review-catalog.json (the accepted housing memos) on GitHub Pages for the review tool.
+#
+# The review tool (review.buildphillynow.org) fetches this file every ~10 minutes via CATALOG_URLS, so each memo
+# accepted into housing-memos-2027.csv reaches its "new bills and memos" list without a manual refresh.
+# Only that one file is published (public memo data from palegis.us); nothing else from this repo goes to Pages.
+#
+# Runs when memo data or the endpoint changes, hourly after the memo triage (which commits with the default
+# token and so does not trigger push workflows), and on demand.
+name: review-catalog-pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/data/memos/**
+      - src/pages/review-catalog.json.ts
+      - .github/workflows/review-catalog-pages.yml
+  schedule:
+    - cron: "55 12-23 * * 1-5"   # eight minutes after memo-triage (:47), 7am to 6pm Eastern (EST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: review-catalog-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+      - name: Keep only the catalog
+        run: |
+          mkdir catalog-site
+          cp dist/review-catalog.json catalog-site/review-catalog.json
+          touch catalog-site/.nojekyll
+          python3 -c "import json; d=json.load(open('catalog-site/review-catalog.json')); assert len(d) > 0, 'empty catalog'; print(len(d), 'memos')"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: catalog-site
+      - id: deployment
+        uses: actions/deploy-pages@v4
