@@ -2,11 +2,16 @@
 import type { Bill, BillStatus } from "@/lib/types";
 import { COSPONSORSHIPS_BY_BILL } from "@/data/cosponsors";
 import { BILLS_BY_ID } from "@/data/bills/all-bills";
+import { POSITIONS_BY_REF, OUTCOME_LABEL } from "@/lib/coalitionPositions";
 
 interface Props {
   bill: Bill;
 }
 const { bill } = Astro.props;
+const position = POSITIONS_BY_REF.get(bill.id);
+const decidedOn = position
+  ? new Date(position.decidedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" })
+  : null;
 const successor = bill.succeededBy ? BILLS_BY_ID.get(bill.succeededBy) : null;
 
 // Originating memos that the card should credit ("Originally circulated
@@ -106,6 +111,19 @@ const anchorId = `bill-${bill.id.toLowerCase()}`;
       </span>
     </div>
   </header>
+  {position && (
+    <div class={`bill-card__position bill-card__position--${position.outcome}`}>
+      <p class="bill-card__position-head">
+        <span class="bill-card__position-label">Coalition position</span>
+        <strong>{OUTCOME_LABEL[position.outcome]}</strong>
+        <span class="bill-card__position-date">decided {decidedOn}</span>
+      </p>
+      {position.rationale && <p class="bill-card__position-text">{position.rationale}</p>}
+      {position.amendments && (
+        <p class="bill-card__position-text"><strong>Amendments we want:</strong> {position.amendments}</p>
+      )}
+    </div>
+  )}
   <p class="bill-card__description">{bill.description}</p>
   {priorMemos.length > 0 && (
     <p class="bill-card__lineage">
