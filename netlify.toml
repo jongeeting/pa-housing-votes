@@ -33,3 +33,9 @@
 
 # Bun.lockb at the repo root isn't useful to Netlify (uses Node tools)
 # but the bun.lock IS — leave the package manager autodetection alone.
+
+# The review tool (review.buildphillynow.org) fetches this every ~10 minutes; keep the edge copy short-lived.
+[[headers]]
+  for = "/review-catalog.json"
+  [headers.values]
+    Cache-Control = "public, max-age=60, stale-while-revalidate=600"
