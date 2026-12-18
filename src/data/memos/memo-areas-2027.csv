@@ -1697,3 +1697,21 @@ memo_id,chamber,area_id,score,title,sponsors,parties,basis
 51123,house,business_econ,3,Insurance Coverage for Prostate Cancer Screenings,1,D,rules
 51124,house,education,1,Public Playground Safety Standards Act,2,D,rules
 51125,senate,safety_justice,3,LED Emergency Warning Devices,1,R,rules
+51126,house,transport,1,Protecting Access to Courthouses and Commonwealth Properties (former HB 2259 and HB 2260),5,D,rules
+51127,house,labor,3,Prevailing Wage - Broadband Development,1,R,rules
+51128,house,ceremonial,3,"Recognizing June 21-27, 2027, as “Amateur Radio Week” in Pennsylvania",1,R,rules
+51129,house,education,1,Dads Defending Daughters Act,6,R,rules
+51131,house,business_econ,1,Victoria's Law,1,D,rules
+51132,house,tax_budget,1,Career and Technology Program Waitlist Reporting,2,D,rules
+51133,house,safety_justice,3,Disabled Veteran Hunting Event Permits,1,R,rules
+51134,house,safety_justice,3,Allowing Local Police to Use Radar,2,D,rules
+51135,house,health_human,3,Pharmacy Access to Recovery Treatment,1,D,rules
+51136,house,safety_justice,3,Criminalization of Homelessness Cost Study,2,D,rules
+51137,house,env_energy,1,Reducing Standardized Testing Time to Prioritize Classroom Instruction,1,D,rules
+51138,senate,govt_ethics,3,Constitutional Amendment Providing for Voter Identification,2,R,rules
+51139,senate,labor,1,Electronic Payroll,2,DR,rules
+51140,house,ceremonial,3,Recognizing April 2027 as “Celebrate Diversity Month”,1,D,rules
+51141,senate,env_energy,1,Cover Crop Incentive,2,D,rules
+51142,house,health_human,1,Pennsylvania No Suprises Act,1,D,rules
+51143,house,safety_justice,1,Protecting Patients with a Backup Power Source for Dialysis Centers,1,D,rules
+51144,house,health_human,3,Ensuring Our Students Receive Effective Eye Health Exams,2,DR,rules
